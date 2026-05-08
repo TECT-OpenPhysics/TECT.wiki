@@ -1,28 +1,33 @@
 # Pillar 1 — Mass m*
 
-**Tier**: T6 — PROVED CONDITIONAL
+**Tier**: T6 — PROVED CONDITIONAL  
 **Last sync**: 2026-05-08
 
 ## Statement
 
-Brazovskii spectral gap m*² as analytic eigenvalue of the BCC-condensate fluctuation operator.
+Brazovskii spectral gap $m^{*2}$ as analytic eigenvalue of the BCC-condensate fluctuation operator.
 
 ## Status semantics
 
 This pillar is currently classified at tier **T6** (PROVED CONDITIONAL) per the canonical TOE-FACT-SHEET.
 
-## Linked Math notes
+**Conditional on**:
+- Brazovskii uniqueness (Math66)
+- BCC ground state (Math1-v2)
 
-See [[Math-notes]] for the chronological index. Pillar-specific Math notes are linked from the canonical TOE-FACT-SHEET row for Pillar 1.
+## Key Math notes
+
+- [`Math37`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math37)
+- [`Math82`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math82)
 
 ## Open questions
 
-See [[Open-questions]] for active items tagged with this pillar.
+See [[Open-questions]] for active items tagged with **P1**. GitHub Issues with the same label provide discussion threads:
+[issues with `P1` label](https://github.com/TECT-OpenPhysics/TECT/issues?q=is%3Aissue+label%3AP1).
 
 ## Source of truth
 
-`Docs/status/TOE-FACT-SHEET.md` Stage-1 scorecard, Pillar 1 row ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/TOE-FACT-SHEET.md)).
-
-This page is auto-generated; promotion-tier changes flow from
-the canonical TOE-FACT-SHEET via `Codes/tools/github_publish_meta.py --wiki`.
+Canonical pillar tier: `Codes/config/pillar_status.json` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/code/config/pillar_status.json)).
+Per-pillar narrative: `Docs/status/TOE-FACT-SHEET.md` Stage-1 scorecard ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/TOE-FACT-SHEET.md)).
+Updates propagate through the cascade pipeline (CLAUDE.md §18) — do not edit this wiki page directly.
 

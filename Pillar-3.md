@@ -1,6 +1,6 @@
 # Pillar 3 — One-loop renormalisation
 
-**Tier**: T5 — CLOSED@1-LOOP
+**Tier**: T5 — CLOSED@1-LOOP  
 **Last sync**: 2026-05-08
 
 ## Statement
@@ -11,18 +11,22 @@ One-loop fixed-point convergence of the TECT Lagrangian under Wilson-cycle RGE.
 
 This pillar is currently classified at tier **T5** (CLOSED@1-LOOP) per the canonical TOE-FACT-SHEET.
 
-## Linked Math notes
+**Conditional on**:
+- 1-loop matching (Math200-AddC §2)
 
-See [[Math-notes]] for the chronological index. Pillar-specific Math notes are linked from the canonical TOE-FACT-SHEET row for Pillar 3.
+## Key Math notes
+
+- [`Math200-AddC`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math200-AddC)
+- [`Math163`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math163)
 
 ## Open questions
 
-See [[Open-questions]] for active items tagged with this pillar.
+See [[Open-questions]] for active items tagged with **P3**. GitHub Issues with the same label provide discussion threads:
+[issues with `P3` label](https://github.com/TECT-OpenPhysics/TECT/issues?q=is%3Aissue+label%3AP3).
 
 ## Source of truth
 
-`Docs/status/TOE-FACT-SHEET.md` Stage-1 scorecard, Pillar 3 row ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/TOE-FACT-SHEET.md)).
-
-This page is auto-generated; promotion-tier changes flow from
-the canonical TOE-FACT-SHEET via `Codes/tools/github_publish_meta.py --wiki`.
+Canonical pillar tier: `Codes/config/pillar_status.json` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/code/config/pillar_status.json)).
+Per-pillar narrative: `Docs/status/TOE-FACT-SHEET.md` Stage-1 scorecard ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/TOE-FACT-SHEET.md)).
+Updates propagate through the cascade pipeline (CLAUDE.md §18) — do not edit this wiki page directly.
 

@@ -1,6 +1,6 @@
 # Pillar 2 — Brazovskii fluctuations
 
-**Tier**: T6 — PROVED CONDITIONAL
+**Tier**: T6 — PROVED CONDITIONAL  
 **Last sync**: 2026-05-08
 
 ## Statement
@@ -11,18 +11,22 @@ Quasi-Goldstone fluctuation spectrum of the BCC condensate; linear-response reno
 
 This pillar is currently classified at tier **T6** (PROVED CONDITIONAL) per the canonical TOE-FACT-SHEET.
 
-## Linked Math notes
+**Conditional on**:
+- Spectral gap closure (Math82)
 
-See [[Math-notes]] for the chronological index. Pillar-specific Math notes are linked from the canonical TOE-FACT-SHEET row for Pillar 2.
+## Key Math notes
+
+- [`Math37`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math37)
+- [`Math97`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math97)
 
 ## Open questions
 
-See [[Open-questions]] for active items tagged with this pillar.
+See [[Open-questions]] for active items tagged with **P2**. GitHub Issues with the same label provide discussion threads:
+[issues with `P2` label](https://github.com/TECT-OpenPhysics/TECT/issues?q=is%3Aissue+label%3AP2).
 
 ## Source of truth
 
-`Docs/status/TOE-FACT-SHEET.md` Stage-1 scorecard, Pillar 2 row ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/TOE-FACT-SHEET.md)).
-
-This page is auto-generated; promotion-tier changes flow from
-the canonical TOE-FACT-SHEET via `Codes/tools/github_publish_meta.py --wiki`.
+Canonical pillar tier: `Codes/config/pillar_status.json` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/code/config/pillar_status.json)).
+Per-pillar narrative: `Docs/status/TOE-FACT-SHEET.md` Stage-1 scorecard ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/TOE-FACT-SHEET.md)).
+Updates propagate through the cascade pipeline (CLAUDE.md §18) — do not edit this wiki page directly.
 

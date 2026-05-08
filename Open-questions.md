@@ -1,11 +1,14 @@
 # Open questions
 
-*Auto-synced 2026-05-08 UTC. 114 active items.*
+*Auto-synced 2026-05-08 UTC. 114 active, 19 archived. Newest first.*
 
-Source: `Docs/status/OPEN-QUESTIONS.md` Active section ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/OPEN-QUESTIONS.md)). Each item also exists as a GitHub Issue (search by title prefix `[OQ-NNN]`).
+Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/OPEN-QUESTIONS.md)). Each active item also exists as an open GitHub Issue with prefix `[Q-...]`. Archived items have their issues closed.
+
+## Active
 
 | ID | Pillar | Tier | Summary |
 |---|---|---|---|
+| **Q-2026-05-14-Task156-Falsification-Gate-Fire** | P4 | T4 | Execute F-GAP4-DEFECT-MASS numerical test (Pillar 4 sub-task 2 closure gate) — **OPENED 2026-05-01 TURN 59 (Math288 §5 critical-path dependencies)** |
 | **Q-2026-05-02-Pillar11-Lambda-Numerical-Repair** | P11 | — | Paper-11 internal numerical-vs-gate inconsistency resolution — **OPENED 2026-05-02 (Math314-AddD Paper-11 [INTERNAL_INCONSISTENCY_REPAIRED] flag)** |
 | **Q-2026-05-02-Paper16-PTA-Band-Repair** | — | — | Paper-16 Ω_GW peak frequency re-derivation from first principles — **OPENED 2026-05-02 (Math314-AddD Paper-16 [EXTERNAL_USE_FORBIDDEN] flag)** |
 | **Q-2026-05-02-Paper12-Stage2-Successor-Draft** | P6 | T3 | Paper-12 successor draft using current canonical GAP-1/2/3/4 + verdict-shell bookkeeping — **OPENED 2026-05-02 (Math314-AddD Paper-12 [EXTERNAL_USE_FORBIDDEN] flag)** |
@@ -15,7 +18,7 @@ Source: `Docs/status/OPEN-QUESTIONS.md` Active section ([raw](https://github.com
 | **Q-2026-05-02-Math195-TDGL-Reversibility-Patch** | — | — | Retroactive patch of Math195 to remove time-reversibility invocation — **OPENED 2026-05-02 (Math314-AddB Objection β UPHELD follow-up)** |
 | **Q-2026-05-02-Wave7-Independent-Audit** | P6 | — | Independent external peer review of all 14 Wave-6/7 paper drafts before next public snapshot — **OPENED 2026-05-02 (Math314-AddA Objection γ UPHELD follow-up)** |
 | **Q-2026-05-01-Math288-Proposition-4-3-1-Rigorous-Proof** | — | T0 | Rigorous Hodge-theoretic derivation of Proposition 4.3.1 (Bogomolov-type eigenvalue bound for bundle Laplacian) — **OPENED 2026-05-01 TURN 59 (Math288 §7 objection α mitigation)** |
-| **Q-2026-05-14-Task156-Falsification-Gate-Fire** | P4 | T4 | Execute F-GAP4-DEFECT-MASS numerical test (Pillar 4 sub-task 2 closure gate) — **OPENED 2026-05-01 TURN 59 (Math288 §5 critical-path dependencies)** |
+| **Q-2026-05-01-Math270-Sigma0-Moduli-Closure** | P4 | T6 | Secondary audit of simultaneous moduli closure on $\Sigma_0$ (Task #156(g), 20-turn defence programme cross-base coherence mitigation) — **OPENED 2026-05-01 TURN 41 (Math270)** |
 | **Q-2026-04-30-Math260-Route-A-H6-Tier-Qualification** | P4 | T4 | Verify H6 (ℏ matching functional) tier qualification for Route A composite T6 claim (Tasks #156a.3b, #147/#148 RGE closure) — **PARTIALLY DISCHARGED 2026-04-30 TURN 31 (Math260 H5 closure), H6 deferred 2026-05-14** |
 | **Q-2026-04-30-Math259-Next10TurnProgramme** | P4 | T4 | 10-turn programme (Turns 31–40) parallel research execution (Pillar 4 Route A critical path + Pillar 6 EW-bridge numerical) — **OPENED 2026-04-30 TURN 30 (Math259 dispatch recommendation)** |
 | **Q-2026-04-30-Math249-20Turn-Programme-Consolidation** | P6 | T4 | 20-turn autonomous research synthesis (Turns 5–20) — **COMPLETED 2026-04-30 TURN 20** |
@@ -25,7 +28,6 @@ Source: `Docs/status/OPEN-QUESTIONS.md` Active section ([raw](https://github.com
 | **Q-2026-04-30-Math238-Cubic-Sublattice-Energy** | P4 | — | ~~Derive intermediate SU(5) breaking scale $v_3$ from cubic-sublattice energy difference~~ **REINTERPRETED & DISCHARGED 2026-04-30 TURN 13 (Math242)** |
 | **Q-2026-04-30-Math257-Continuum-Limit-Dependency** | P6 | T6 | Verify continuum limit validity (Math250 product structure) for Route A H7 hypothesis (Task #156a.3a, #156a.3b numerical verification) — **OPENED 2026-04-30 TURN 28 (Math257), due 2026-05-14** |
 | **Q-2026-04-30-Math250-Route-A-H-Gaps** | P4 | T3 | Verification of three hypothesis-set items for Route A T6 closure (Tasks #156a.2–#156a.4, Turn 23 target) — **UPDATED 2026-04-30 TURN 24 (H-GAP-1.a CLOSED)** |
-| **Q-2026-05-01-Math270-Sigma0-Moduli-Closure** | P4 | T6 | Secondary audit of simultaneous moduli closure on $\Sigma_0$ (Task #156(g), 20-turn defence programme cross-base coherence mitigation) — **OPENED 2026-05-01 TURN 41 (Math270)** |
 | **Q-2026-04-30-Math246-Pillar4-Recovery-Routes-A-D** | P4 | T4 | Recovery of Pillar 4 sub-task 2 via alternative 4D Kähler bases and flat U(1)$_\chi$ structures (Task #156, Turn 17 discharge) — **OPENED 2026-04-30 TURN 17 (Math246)** |
 | **Q-2026-04-30-Pillar4-Alternative-Realisations** | P4 | — | Task #156: Alternative geometric realisations for Pillar 4 sub-task 2 (16 chiral zero modes) — **OPENED 2026-04-30 TURN 16 (Math245 audit-rollback)** |
 | **Q-2026-04-29-Math229-Higgs-mechanism-closure** | P6 | T4 | Derive Higgs scalar potential from TECT + compute electroweak-breaking scale (Task #170, Pillar 6 completion) — **REOPENED PARTIAL 2026-04-29 Turn 4 (canonical)** |
@@ -35,8 +37,6 @@ Source: `Docs/status/OPEN-QUESTIONS.md` Active section ([raw](https://github.com
 | **Q-2026-04-29-Math234-OPEN-GAP** | P6 | T2 | β — Extract physical wave-function amplitude $f_{\rm phys}$ from continuum limit and RG running (Task #115) — **ANALYTICAL PRE-FLIGHT COMPLETE 2026-04-30 (Math236, Turn 7), operator-driven execution queued** |
 | **Q-2026-04-29-Math234-OPEN-GAP** | P8 | T6 | γ — Incorporate fermion-bilinear mixing and composite-Higgs resummation (Task #127) — **OPEN (MEDIUM PRIORITY, post-Pillar-8), gates full SM Higgs identification** |
 | **Q-2026-04-29-Math221-AddC-Lemma-A-explicit-nontriviality** | P4 | — | Prove explicit U(1)_χ × SU(5) nontrivial action on BCC shell modes for Lemma A (Task #168) |
-| **Q-2026-04-26-Math160-Berry-phase-non-triviality** | P4 | — | Establish that the BRST Faddeev–Popov Berry-phase prefactor is non-trivial on physically relevant TECT configurations |
-| **Q-2026-04-26-GAP4-Kibble-Zurek-defect-spectrum** | — | — | Quantitative defect-density and post-condensation matter-power spectrum predictions on the rescoped Kibble–Zurek branch |
 | **Q-2026-04-27-Math181-Rigorous-C1-Computation** | P4 | — | Compute c_1(U(1)_χ) on Math162 CP² base by direct curvature integration |
 | **Q-2026-04-27-Math162-SU5-Instanton-Status** | P4 | — | Establish c_2(E_SU(5)) on Math162 bundle |
 | **Q-2026-04-27-Pillar4-U1chi-topology** | P4 | — | Determine whether the BCC condensate's emergent U(1)_χ holonomy is flat (Scenario B, ind=16 RESCUED) or non-trivial (Scenario A, ind=56 FALSIFIED) |
@@ -44,9 +44,11 @@ Source: `Docs/status/OPEN-QUESTIONS.md` Active section ([raw](https://github.com
 | **Q-2026-04-27-Math181-Rigorous-C1-Computation** | P4 | — | Compute the first Chern class $c_1(\mathrm{U}(1)_\chi)$ of the Math162 bundle via explicit curvature integral on the $\mathbb{CP}^2$ base |
 | **Q-2026-04-27-Math162-SU5-Instanton-Status** | P4 | — | Determine whether the SU(5) part of the Math162 bundle carries zero instanton number or non-zero $c_2(\mathrm{SU}(5))$ |
 | **Q-2026-04-27-Alternative-Scenario-B-Proof** | P4 | — | If explicit c₁ computation on Math162 yields non-trivial U(1)_χ holonomy, explore alternative base manifolds (K3, Hirzebruch, del Pezzo) for Scenario B rescue |
-| **Q-2026-04-26-Math166-rigorous-AS-index** | P4 | — | Re-derive the twisted-Dirac Atiyah-Singer index on the Math162 BCC defect bundle from first principles |
 | **Q-2026-04-27-Math172-defect-mass-evolution** | P4 | — | Compute defect-mass evolution from GUT to BBN scales using SO(10) coupling constants |
 | **Q-2026-04-27-Math172-BCC-defect-topology** | P4 | — | Classify BCC defect topology (disclinations vs. dislocations) and compute network GW spectrum for each topological class |
+| **Q-2026-04-26-Math160-Berry-phase-non-triviality** | P4 | — | Establish that the BRST Faddeev–Popov Berry-phase prefactor is non-trivial on physically relevant TECT configurations |
+| **Q-2026-04-26-GAP4-Kibble-Zurek-defect-spectrum** | — | — | Quantitative defect-density and post-condensation matter-power spectrum predictions on the rescoped Kibble–Zurek branch |
+| **Q-2026-04-26-Math166-rigorous-AS-index** | P4 | — | Re-derive the twisted-Dirac Atiyah-Singer index on the Math162 BCC defect bundle from first principles |
 | **Q-2026-04-26-Math162-3-patch-cover** | P4 | — | Extend the BCC fibre-bundle construction to a three-patch cover with full Čech-cocycle verification |
 | **Q-2026-04-26-Math163-scale-clarification** | P10 | — | Clarify the energy scale of the GAP-1 boson-loop ratio R_boson/fermion ≈ 0.12 |
 | **Q-2026-04-26-Math164-Higher-form-Berry-topology** | P4 | — | Identify a genuine TECT-specific topological signature on the BRST FP determinant beyond the trivial Berry phase |
@@ -77,12 +79,27 @@ Source: `Docs/status/OPEN-QUESTIONS.md` Active section ([raw](https://github.com
 | **Q-2026-04-21-S2D** | P6 | — | Math60-D phenomenology closure / observable map $\Phi$ in SI units — [OPEN 2026-04-21] |
 | **Q-2026-04-21-S2E** | P8 | — | Math60-E falsifiability package ($|\mathcal{P}|\ge 3$ pre-registered predictions) — [OPEN 2026-04-21] |
 | **Q-2026-04-21-S3** | — | — | Stage-3 phenomenological TOE qualification ledger — [OPEN 2026-04-21] |
-| **Q-2026-04-20-X5** | — | — | [RESOLVED 2026-04-20] $\phi_0$-convention discrepancy between Math37-AddA §A.3 and Math56-Addendum §F |
+| **Q-2026-04-21-CG-ZeroT** | P11 | — | Zero-temperature rigorous limit of the 3-dimensional monopole Coulomb-gas free energy |
+| **Q-2026-04-21-CALLIAS** | P11 | — | Callias-type index for vortex/BCC pairing in the TECT condensate |
+| **Q-2026-04-21-YUKAWA-TECT** | P5 | — | TECT-native fermion-mass mechanism in place of Yukawa-to-BCC |
+| **Q-2026-04-20-X5** | — | — | $\phi_0$-convention discrepancy between Math37-AddA §A.3 and Math56-Addendum §F |
 | **Q-2026-04-20-X6** | — | — | [OPEN 2026-04-20] Quantify the Phase-0 cushion $\delta$ from measured RMS fluctuation |
 | **Q-2026-04-20-X7** | — | — | [OPEN 2026-04-20] First-principles derivation of the Class-II abort factor $\kappa$ |
-| **Q-2026-04-20-Q-HESS-JUMP** | P1 | — | [RESOLVED 2026-04-20] Projected-Lanczos eigenvalue exhibits a $\times 17$ jump between $N=32$ and $N=64$ in the Newton-Krylov Phase-2 pipeline |
+| **Q-2026-04-20-Q-HESS-JUMP** | P1 | — | Projected-Lanczos eigenvalue exhibits a $\times 17$ jump between $N=32$ and $N=64$ in the Newton-Krylov Phase-2 pipeline |
 | **Q-2026-04-20-Q-HESS-JUMP-ORIGINAL-TEXT** | P1 | — | (archival, retained for audit trail) |
 | **Q-2026-04-20-Q-GM-TRIPLET** | — | — | Does the $(\mathbf{1},\mathbf{3})_{+1}$ weak-triplet isotype realise a physical Higgs-triplet in the TECT IR spectrum? |
+| **Q-2026-04-20-XX** | — | — | Yukawa mass hierarchy and flavor-diagonal lepton/quark masses |
+| **Q-2026-04-20-YY** | — | — | Numerical verification of Lorentz-violation SME coefficients from converged BCC condensate |
+| **Q-2026-04-20-ZZ-A** | P6 | — | Rigorous index-theoretic proof of $\dim(H_L) = 3$ on $\text{Gr}(2,5)/G_{\text{SM}}$   [RESOLVED NEGATIVE 2026-04-20 → FALSIFIED-ANSATZ; SEE Q-2026-04-20-R3] |
+| **Q-2026-04-20-ZZ-B** | — | — | Rigorous triangle-anomaly proof with full 15-Weyl enumeration   [CLOSED 2026-04-20 → Math49b-rigorous-v2] |
+| **Q-2026-04-20-ZZ-C** | — | — | Lemma: BCC disclination topological charge $\equiv$ generator of $\pi_1(\text{SO}(3)/G_{\text{pt}})$   [CLOSED 2026-04-20 → Math49c-rigorous-v2] |
+| **Q-2026-04-20-ZZ-D** | — | — | Dynamical proof that $m_I = m_G$ from the BCC defect–geodesic limit   [CLOSED 2026-04-20 → Math_EP-rigorous-v2 scalar + Dirac] |
+| **Q-2026-04-20-ZZ-E** | — | — | Rigorous Wilsonian RG bound for BCC cubic anisotropy with 1-loop $\eta$   [PARTIAL 2026-04-20 → Math_IR_Bound-rigorous-v2, OUTLINE] |
+| **Q-2026-04-20-R1** | — | — | Schur-functor irreducible subbundle refinement of the three-generation index (Pillar 6, refinement R1) |
+| **Q-2026-04-20-R3** | — | — | $\mathbb{Z}_6$-equivariant Lefschetz-index refinement of the three-generation count (Pillar 6, refinement R3)   [CLOSED 2026-04-20 — PROVED@GEOMETRIC; see archive] |
+| **Q-2026-04-20-R4** | — | — | Partial flag $\mathrm{Fl}(2,3;5)$ alternative index route (Pillar 6, refinement R4) |
+| **Q-2026-04-20-v3-IR** | P2 | — | Full Callan–Symanzik RG at Brazovskii FP with numerical BZ integrals for $\eta^{(c)}$ |
+| **Q-2026-04-20-YK** | — | — | Three-family universality of hypercharge assignments and the Yukawa mass hierarchy |
 | **Q-2026-04-15-01** | — | — | Step C numerical convergence to $m^{*2}_{\mathrm{num,corr}} \to 9.0 \pm \delta$ |
 | **Q-2026-04-15-02** | — | — | Gate 1–4 coefficient certificate (Project IV) |
 | **Q-2026-04-15-03** | — | — | Flavor Gram matrix $G_{IJ}$ positive-definiteness (Project V) |
@@ -105,18 +122,29 @@ Source: `Docs/status/OPEN-QUESTIONS.md` Active section ([raw](https://github.com
 | **Q-2026-04-15-16** | — | — | Math17 longitudinal primitive odd singlet $\theta'^{3}\sigma_{3}$ |
 | **Q-2026-04-15-17** | — | — | Math35 $(m_{\parallel} u_{\parallel})_{\mathrm{corr}}$ numerical value |
 | **Q-2026-04-15-18** | — | — | $q_{0}$ / $k_{\min}$ / $|G|$ commensurability |
-| **Q-2026-04-20-XX** | — | — | Yukawa mass hierarchy and flavor-diagonal lepton/quark masses |
-| **Q-2026-04-20-YY** | — | — | Numerical verification of Lorentz-violation SME coefficients from converged BCC condensate |
-| **Q-2026-04-20-ZZ-A** | P6 | — | Rigorous index-theoretic proof of $\dim(H_L) = 3$ on $\text{Gr}(2,5)/G_{\text{SM}}$   [RESOLVED NEGATIVE 2026-04-20 → FALSIFIED-ANSATZ; SEE Q-2026-04-20-R3] |
-| **Q-2026-04-20-ZZ-B** | — | — | Rigorous triangle-anomaly proof with full 15-Weyl enumeration   [CLOSED 2026-04-20 → Math49b-rigorous-v2] |
-| **Q-2026-04-20-ZZ-C** | — | — | Lemma: BCC disclination topological charge $\equiv$ generator of $\pi_1(\text{SO}(3)/G_{\text{pt}})$   [CLOSED 2026-04-20 → Math49c-rigorous-v2] |
-| **Q-2026-04-20-ZZ-D** | — | — | Dynamical proof that $m_I = m_G$ from the BCC defect–geodesic limit   [CLOSED 2026-04-20 → Math_EP-rigorous-v2 scalar + Dirac] |
-| **Q-2026-04-20-ZZ-E** | — | — | Rigorous Wilsonian RG bound for BCC cubic anisotropy with 1-loop $\eta$   [PARTIAL 2026-04-20 → Math_IR_Bound-rigorous-v2, OUTLINE] |
-| **Q-2026-04-20-R1** | — | — | Schur-functor irreducible subbundle refinement of the three-generation index (Pillar 6, refinement R1) |
-| **Q-2026-04-20-R3** | — | — | $\mathbb{Z}_6$-equivariant Lefschetz-index refinement of the three-generation count (Pillar 6, refinement R3)   [CLOSED 2026-04-20 — PROVED@GEOMETRIC; see archive] |
-| **Q-2026-04-20-R4** | — | — | Partial flag $\mathrm{Fl}(2,3;5)$ alternative index route (Pillar 6, refinement R4) |
-| **Q-2026-04-20-v3-IR** | P2 | — | Full Callan–Symanzik RG at Brazovskii FP with numerical BZ integrals for $\eta^{(c)}$ |
-| **Q-2026-04-20-YK** | — | — | Three-family universality of hypercharge assignments and the Yukawa mass hierarchy |
-| **Q-2026-04-21-CG-ZeroT** | P11 | — | Zero-temperature rigorous limit of the 3-dimensional monopole Coulomb-gas free energy |
-| **Q-2026-04-21-CALLIAS** | P11 | — | Callias-type index for vortex/BCC pairing in the TECT condensate |
-| **Q-2026-04-21-YUKAWA-TECT** | P5 | — | TECT-native fermion-mass mechanism in place of Yukawa-to-BCC |
+
+## Archive (recently resolved)
+
+Last 30 entries; full archive in source file. Each entry's issue is closed on GitHub.
+
+| ID | Resolution | Pillar | Summary |
+|---|---|---|---|
+| **Q-2026-05-01-Math290-Striped-Seed** | RESOLVED | P6 | Validation (NEW HIGH PRIORITY) — empirical validation of Bug C trivial-saddle diagnosis |
+| **Q-2026-04-28-Math204-Cartan** | RESOLVED | P4 | reduction (Task #151, HIGH PRIORITY) |
+| **Q-2026-04-28-Math208-Equivariance** | RESOLVED | — | Type (Task #150-revised, REOPENED, NOW SPLIT) |
+| **Q-2026-04-28-RR1a-base** | RESOLVED | — | antiholomorphism (Task #150-revised PART A) — [CLOSED 2026-04-28 late+1 by Math207 + Math208-AddA] |
+| **Q-2026-04-28-RR1b-bundle-lift** | RESOLVED | — | type (Task #150-revised PART B) — [CLOSED 2026-04-28 late+2 by Math209 with NEGATIVE forcing verdict: Type B confirmed via Math162 explicit transition; c_1=0 from σ_I-equivariance FALSIFIED] |
+| **Q-2026-04-28-Math208-Equivariance** | RESOLVED | — | Type (Task #150-revised, REOPENED, HIGHEST PRIORITY) — original wording (superseded by split above) |
+| **Q-2026-04-28-Math208-Pi3** | RESOLVED | — | Dynkin (Task #151-revised, REOPENED) |
+| **Q-2026-04-28-Math208-PontrjaginChern** | RESOLVED | — | Sign (Task #152, NEW) |
+| **Q-2026-04-28-Math208-yt-RGE** | RESOLVED | — | rerun (Task #153, NEW) |
+| **Q-2026-04-28-Math208-RouteB** | RESOLVED | P4 | DimRepair (Task #154, NEW) |
+| **Q-2026-04-28-Math210-AddA** | RESOLVED | P4 | Anomaly (Task #155, candidate dispatch) |
+| **Q-2026-04-28-Math210-AddA** | RESOLVED | — | Index (Task #156, candidate dispatch) |
+| **Q-2026-04-28-Math210-AddA-BCC** | RESOLVED | — | decomposition (Task #157) — [REOPENED 2026-04-28 late+8 — Math211 closure FALSIFIED by Math213; previous PARTIAL POSITIVE verdict: $c_1 \in 2\mathbb Z$ from BCC reality, $c_1 = 0$ canonical; full forcing of $c_1 = 0$ NOT closed] |
+| **Q-2026-04-28-Math212-2Z-extension** | RESOLVED | — | preference (Task #158) — [REOPENED 2026-04-28 late+8 — Math212 forcing claim DEMOTED to index-selection by Math213; previous POSITIVE forcing verdict via index theorem: $\mathrm{ind}=16+40b^2 \Rightarrow b=0$ uniquely; Pillar 4 sub-task 2 P |
+| **Q-2026-04-26-Math157-RHN-singlet-documentation** | RESOLVED 2026-04-27 | — | Document the right-handed neutrino N singlet in the Math157 SO(10) anomaly cancellation explicitly |
+| **Q-2026-04-21-IV-shell-adaptive** | RESOLVED 2026-04-21 late | P8 | Shell-adaptive interval-arithmetic certificate for $c_4(\epsilon)>0$ |
+| **Q-2026-04-20-PR1** | RESOLVED 2026-04-21 later | P6 | Replacement bundle for Pillar 6 after Math49d-R3-v2 physical retraction |
+| **Q-2026-04-15-11** | RESOLVED | — | Topological proof that $\dim(H_L) = 3$ uniquely from BCC/Grassmannian structure   [REOPENED 2026-04-20 — closure claim DOWNGRADED to SCAFFOLD; see active section] |
+| **Q-2026-04-15** | RESOLVED | P7 | 12/13 — Triangle anomaly cancellation across 3 generations   [REOPENED 2026-04-20 — closure claim DOWNGRADED to SCAFFOLD] |

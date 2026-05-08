@@ -1,7 +1,8 @@
 # Pillar 4 — Mass-spectrum closure
 
-**Tier**: T6 — PROVED CONDITIONAL
+**Tier**: T6 — PROVED CONDITIONAL  
 **Last sync**: 2026-05-08
+**⚠ CRITICAL BLOCKER**: Stage-1 sealed milestone gates on this pillar.
 
 ## Statement
 
@@ -11,18 +12,24 @@ SM fermion mass hierarchy as eigenvalues of the Dirac operator on the BCC conden
 
 This pillar is currently classified at tier **T6** (PROVED CONDITIONAL) per the canonical TOE-FACT-SHEET.
 
-## Linked Math notes
+**Conditional on**:
+- Lemma B constant-bound (Math220-AddB T3)
+- Lemma E_3' Hubble-scale gate (Math218-AddA T2)
 
-See [[Math-notes]] for the chronological index. Pillar-specific Math notes are linked from the canonical TOE-FACT-SHEET row for Pillar 4.
+## Key Math notes
+
+- [`Math220-AddB`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math220-AddB)
+- [`Math221-AddC`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math221-AddC)
+- [`Math218-AddA`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math218-AddA)
 
 ## Open questions
 
-See [[Open-questions]] for active items tagged with this pillar.
+See [[Open-questions]] for active items tagged with **P4**. GitHub Issues with the same label provide discussion threads:
+[issues with `P4` label](https://github.com/TECT-OpenPhysics/TECT/issues?q=is%3Aissue+label%3AP4).
 
 ## Source of truth
 
-`Docs/status/TOE-FACT-SHEET.md` Stage-1 scorecard, Pillar 4 row ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/TOE-FACT-SHEET.md)).
-
-This page is auto-generated; promotion-tier changes flow from
-the canonical TOE-FACT-SHEET via `Codes/tools/github_publish_meta.py --wiki`.
+Canonical pillar tier: `Codes/config/pillar_status.json` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/code/config/pillar_status.json)).
+Per-pillar narrative: `Docs/status/TOE-FACT-SHEET.md` Stage-1 scorecard ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/TOE-FACT-SHEET.md)).
+Updates propagate through the cascade pipeline (CLAUDE.md §18) — do not edit this wiki page directly.
 

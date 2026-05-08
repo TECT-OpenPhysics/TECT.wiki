@@ -17,9 +17,9 @@ Source: `Docs/status/NEGATIVE-RESULTS.md` ([raw](https://github.com/TECT-OpenPhy
 | **AUDIT-2026-04-28-Math200-Proxy-Defect** | AUDIT- | (downgrade of overreach R-tag from earlier today) |
 | **R-2026-04-27-Math181-Scenario-B-Rescue-Unproven** | R- | Math181 "three independent paths" do not prove U(1)_χ flatness; Scenario B rescue claim DOWNGRADED to unproven conjecture |
 | **R-2026-04-27-Math162-Bundle-SO10-Spinor-Index** | R- | Pillar 4 sub-task 2 falsified: canonical SU(5) branching does not yield 16 chiral zero modes |
+| **R-2026-04-27-Math173-AuditMissDegreeError** | R- | Math173 R3 cross-turn audit ACCEPTED Math171 despite a degree-arithmetic error in §3.3 |
 | **R-2026-04-26-Math151-InflationaryBranch** | R- | Math151 mapping of Brazovskii $\epsilon_s$ to slow-roll $\epsilon$ is a category error; inflationary cosmology branch retracted in favour of Kibble–Zurek |
 | **R-2026-04-26-Math160-FPSignError** | R- | Math160 supplementary lattice script produced spurious all-negative eigenvalues from a Laplacian sign-convention error; corrected at audit |
-| **R-2026-04-27-Math173-AuditMissDegreeError** | R- | Math173 R3 cross-turn audit ACCEPTED Math171 despite a degree-arithmetic error in §3.3 |
 | **R-2026-04-26-Math166-IndexByAnsatz** | R- | Math166 Atiyah-Singer index value of 16 was asserted by ansatz, not derived from first principles |
 | **R-2026-04-26-Math160-BerrySignatureTrivial** | R- | Math160 TECT-specific Berry-phase signature is empty on the simply-connected BCC moduli space |
 | **R-2026-04-26-Math148-FalsePositive** | R- | Math148 chiral-anomaly closure is a false positive; replaced by Math157 rigorous trace method |
@@ -27,6 +27,6 @@ Source: `Docs/status/NEGATIVE-RESULTS.md` ([raw](https://github.com/TECT-OpenPhy
 | **R-2026-04-26-Math150-AuditMiss** | R- | Math150 V1-V2 cross-turn audit failed to catch the Math148 false positive and Math149 route non-independence |
 | **R-2026-04-26-Math155-Optimistic-Bias** | R- | Math155 "internally rigorous and unobstructed" synthesis is over-claim |
 | **R-2026-04-24-RoundOverclaim** | R- | Three Round 9 (2026-04-24) pillar-closure declarations retracted by reviewer audit |
+| **R-2026-04-20-01** | R- | Math49c-rigorous-v2 spin-statistics argument retracted as circular (v3 replacement already in tree) |
 | **R-2026-04-15-01** | R- | Legacy target $m^{*} = 0.3138$ |
 | **R-2026-04-15-02** | R- | v3.0 solver run with seed=17 (silent GL regime) |
-| **R-2026-04-20-01** | R- | Math49c-rigorous-v2 spin-statistics argument retracted as circular (v3 replacement already in tree) |

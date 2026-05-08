@@ -1,28 +1,28 @@
 # Pillar 8 — Cosmological constant suppression
 
-**Tier**: T7 — PROVED
+**Tier**: T7 — PROVED  
 **Last sync**: 2026-05-08
 
 ## Statement
 
-Cosmological-constant suppression by ~120 orders of magnitude via BCC zero-point cancellation.
+Cosmological-constant suppression by $\sim 120$ orders of magnitude via BCC zero-point cancellation.
 
 ## Status semantics
 
 This pillar is currently classified at tier **T7** (PROVED) per the canonical TOE-FACT-SHEET.
 
-## Linked Math notes
+## Key Math notes
 
-See [[Math-notes]] for the chronological index. Pillar-specific Math notes are linked from the canonical TOE-FACT-SHEET row for Pillar 8.
+- [`Math147`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math147)
 
 ## Open questions
 
-See [[Open-questions]] for active items tagged with this pillar.
+See [[Open-questions]] for active items tagged with **P8**. GitHub Issues with the same label provide discussion threads:
+[issues with `P8` label](https://github.com/TECT-OpenPhysics/TECT/issues?q=is%3Aissue+label%3AP8).
 
 ## Source of truth
 
-`Docs/status/TOE-FACT-SHEET.md` Stage-1 scorecard, Pillar 8 row ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/TOE-FACT-SHEET.md)).
-
-This page is auto-generated; promotion-tier changes flow from
-the canonical TOE-FACT-SHEET via `Codes/tools/github_publish_meta.py --wiki`.
+Canonical pillar tier: `Codes/config/pillar_status.json` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/code/config/pillar_status.json)).
+Per-pillar narrative: `Docs/status/TOE-FACT-SHEET.md` Stage-1 scorecard ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/TOE-FACT-SHEET.md)).
+Updates propagate through the cascade pipeline (CLAUDE.md §18) — do not edit this wiki page directly.
 

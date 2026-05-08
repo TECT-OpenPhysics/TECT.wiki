@@ -1,6 +1,6 @@
 # Pillar 7 — Lorentz emergence
 
-**Tier**: T7 — PROVED
+**Tier**: T7 — PROVED  
 **Last sync**: 2026-05-08
 
 ## Statement
@@ -11,18 +11,18 @@ Lorentz invariance as IR fixed-point of BCC anisotropic flow; light-cone emerges
 
 This pillar is currently classified at tier **T7** (PROVED) per the canonical TOE-FACT-SHEET.
 
-## Linked Math notes
+## Key Math notes
 
-See [[Math-notes]] for the chronological index. Pillar-specific Math notes are linked from the canonical TOE-FACT-SHEET row for Pillar 7.
+- [`Math60-D`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math60-D)
 
 ## Open questions
 
-See [[Open-questions]] for active items tagged with this pillar.
+See [[Open-questions]] for active items tagged with **P7**. GitHub Issues with the same label provide discussion threads:
+[issues with `P7` label](https://github.com/TECT-OpenPhysics/TECT/issues?q=is%3Aissue+label%3AP7).
 
 ## Source of truth
 
-`Docs/status/TOE-FACT-SHEET.md` Stage-1 scorecard, Pillar 7 row ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/TOE-FACT-SHEET.md)).
-
-This page is auto-generated; promotion-tier changes flow from
-the canonical TOE-FACT-SHEET via `Codes/tools/github_publish_meta.py --wiki`.
+Canonical pillar tier: `Codes/config/pillar_status.json` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/code/config/pillar_status.json)).
+Per-pillar narrative: `Docs/status/TOE-FACT-SHEET.md` Stage-1 scorecard ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/TOE-FACT-SHEET.md)).
+Updates propagate through the cascade pipeline (CLAUDE.md §18) — do not edit this wiki page directly.
 

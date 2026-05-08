@@ -1,6 +1,6 @@
 # Pillar 11 — Dark-sector phenomenology
 
-**Tier**: T6 — PROVED CONDITIONAL
+**Tier**: T6 — PROVED CONDITIONAL  
 **Last sync**: 2026-05-08
 
 ## Statement
@@ -11,18 +11,21 @@ Dark-sector phenomenology from BCC topological defect spectrum; relic abundance 
 
 This pillar is currently classified at tier **T6** (PROVED CONDITIONAL) per the canonical TOE-FACT-SHEET.
 
-## Linked Math notes
+**Conditional on**:
+- Internal Λ inconsistency repair (Q-2026-05-02-Pillar11-Lambda-Numerical-Repair)
 
-See [[Math-notes]] for the chronological index. Pillar-specific Math notes are linked from the canonical TOE-FACT-SHEET row for Pillar 11.
+## Key Math notes
+
+- [`Math147`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math147)
 
 ## Open questions
 
-See [[Open-questions]] for active items tagged with this pillar.
+See [[Open-questions]] for active items tagged with **P11**. GitHub Issues with the same label provide discussion threads:
+[issues with `P11` label](https://github.com/TECT-OpenPhysics/TECT/issues?q=is%3Aissue+label%3AP11).
 
 ## Source of truth
 
-`Docs/status/TOE-FACT-SHEET.md` Stage-1 scorecard, Pillar 11 row ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/TOE-FACT-SHEET.md)).
-
-This page is auto-generated; promotion-tier changes flow from
-the canonical TOE-FACT-SHEET via `Codes/tools/github_publish_meta.py --wiki`.
+Canonical pillar tier: `Codes/config/pillar_status.json` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/code/config/pillar_status.json)).
+Per-pillar narrative: `Docs/status/TOE-FACT-SHEET.md` Stage-1 scorecard ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/TOE-FACT-SHEET.md)).
+Updates propagate through the cascade pipeline (CLAUDE.md §18) — do not edit this wiki page directly.
 
