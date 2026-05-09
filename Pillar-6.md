@@ -1,7 +1,7 @@
 # Pillar 6 — Gauge-group emergence
 
 **Tier**: T4 — STRONG EVIDENCE  
-**Last sync**: 2026-05-08
+**Last sync**: 2026-05-09
 
 ## Statement
 

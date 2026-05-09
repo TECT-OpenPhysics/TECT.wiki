@@ -1,7 +1,7 @@
 # Pillar 8 — Cosmological constant suppression
 
 **Tier**: T7 — PROVED  
-**Last sync**: 2026-05-08
+**Last sync**: 2026-05-09
 
 ## Statement
 

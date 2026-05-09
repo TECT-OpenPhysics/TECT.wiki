@@ -1,6 +1,6 @@
 # Negative results
 
-*Auto-synced 2026-05-08 UTC. 24 entries.*
+*Auto-synced 2026-05-09 UTC. 24 entries.*
 
 Source: `Docs/status/NEGATIVE-RESULTS.md` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/NEGATIVE-RESULTS.md)). `R-` = retracted result; `AUDIT-` = audit-flagged (retained as warning).
 

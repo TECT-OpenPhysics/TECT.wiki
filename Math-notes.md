@@ -1,11 +1,28 @@
 # Math notes — chronological index
 
-*Auto-synced 2026-05-08 UTC. 489 notes total.*
+*Auto-synced 2026-05-09 UTC. 506 notes total.*
 
 Each entry links to the canonical source in `note/` (the public mirror of `Docs/math/`). The full content is at [TECT-OpenPhysics/TECT/tree/main/note](https://github.com/TECT-OpenPhysics/TECT/tree/main/note).
 
 | # | Slug | Source |
 |---|---|---|
+| Math372 | Brazovskii-Sign-Convention-Audit | [TECT-Math372-Brazovskii-Sign-Convention-Audit.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math372-Brazovskii-Sign-Convention-Audit.tex.txt) |
+| Math369 | Operator-Audit-Acceptance-and-Actual-Lanczos | [TECT-Math369-Operator-Audit-Acceptance-and-Actual-Lanczos.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math369-Operator-Audit-Acceptance-and-Actual-Lanczos.tex.txt) |
+| Math368 | Final-Consolidation-Pillar4-Complete | [TECT-Math368-Final-Consolidation-Pillar4-Complete.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math368-Final-Consolidation-Pillar4-Complete.tex.txt) |
+| Math367 | Next-Cycle-Roadmap | [TECT-Math367-Next-Cycle-Roadmap.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math367-Next-Cycle-Roadmap.tex.txt) |
+| Math366 | Pillar4-Quantitative-Sanity-and-Adversarial | [TECT-Math366-Pillar4-Quantitative-Sanity-and-Adversarial.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math366-Pillar4-Quantitative-Sanity-and-Adversarial.tex.txt) |
+| Math365 | Pillar4-Final-Synthesis | [TECT-Math365-Pillar4-Final-Synthesis.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math365-Pillar4-Final-Synthesis.tex.txt) |
+| Math364 | Devils-Advocate-Audit-Turns4-9 | [TECT-Math364-Devils-Advocate-Audit-Turns4-9.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math364-Devils-Advocate-Audit-Turns4-9.tex.txt) |
+| Math363 | Numerical-Verification-Pending | [TECT-Math363-Numerical-Verification-Pending.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math363-Numerical-Verification-Pending.tex.txt) |
+| Math362 | Independent-E3-Verification-Math60D | [TECT-Math362-Independent-E3-Verification-Math60D.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math362-Independent-E3-Verification-Math60D.tex.txt) |
+| Math361 | Lemma-E3-Final-Verdict | [TECT-Math361-Lemma-E3-Final-Verdict.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math361-Lemma-E3-Final-Verdict.tex.txt) |
+| Math360 | Hubble-Friction-Defect-Annihilation | [TECT-Math360-Hubble-Friction-Defect-Annihilation.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math360-Hubble-Friction-Defect-Annihilation.tex.txt) |
+| Math359 | Soft-Modes-Defect-Coupling-KZ | [TECT-Math359-Soft-Modes-Defect-Coupling-KZ.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math359-Soft-Modes-Defect-Coupling-KZ.tex.txt) |
+| Math358 | Lanczos-Hessian-Eigenvalues-BCC | [TECT-Math358-Lanczos-Hessian-Eigenvalues-BCC.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math358-Lanczos-Hessian-Eigenvalues-BCC.tex.txt) |
+| Math357 | Hessian-Stability-Framework-BCC-Vacuum | [TECT-Math357-Hessian-Stability-Framework-BCC-Vacuum.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math357-Hessian-Stability-Framework-BCC-Vacuum.tex.txt) |
+| Math356 | Turn3-Infrastructure-Sync-Pillar4 | [TECT-Math356-Turn3-Infrastructure-Sync-Pillar4.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math356-Turn3-Infrastructure-Sync-Pillar4.tex.txt) |
+| Math355 | Turn2-Independent-Audit-Math221-AddC | [TECT-Math355-Turn2-Independent-Audit-Math221-AddC.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math355-Turn2-Independent-Audit-Math221-AddC.tex.txt) |
+| Math354 | Pillar4-Subtask2-Status-Diagnostic | [TECT-Math354-Pillar4-Subtask2-Status-Diagnostic.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math354-Pillar4-Subtask2-Status-Diagnostic.tex.txt) |
 | Math353 | AddA-Snapshot-v2.1-Fix-and-Phase-B-C-Inventory | [TECT-Math353-AddA-Snapshot-v2.1-Fix-and-Phase-B-C-Inventory.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math353-AddA-Snapshot-v2.1-Fix-and-Phase-B-C-Inventory.tex.txt) |
 | Math353 | AddB-Phase-B-Implementation-Report | [TECT-Math353-AddB-Phase-B-Implementation-Report.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math353-AddB-Phase-B-Implementation-Report.tex.txt) |
 | Math353 | AddC-Phase-B-Epsilon-and-C-Gamma | [TECT-Math353-AddC-Phase-B-Epsilon-and-C-Gamma.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math353-AddC-Phase-B-Epsilon-and-C-Gamma.tex.txt) |

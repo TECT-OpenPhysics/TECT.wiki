@@ -1,6 +1,6 @@
 # Open questions
 
-*Auto-synced 2026-05-08 UTC. 114 active, 18 archived. Newest first.*
+*Auto-synced 2026-05-09 UTC. 114 active, 18 archived. Newest first.*
 
 Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/OPEN-QUESTIONS.md)). Each active item also exists as an open GitHub Issue with prefix `[Q-...]`. Archived items have their issues closed.
 

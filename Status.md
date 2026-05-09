@@ -1,6 +1,6 @@
 # Status — TECT Stage-1 scorecard
 
-*Last sync: 2026-05-08 UTC.*
+*Last sync: 2026-05-09 UTC.*
 
 ## Per-pillar tier (canonical)
 
@@ -9,7 +9,7 @@
 | 1 | [[Pillar-1]] — Mass m* | **T6** | PROVED CONDITIONAL |
 | 2 | [[Pillar-2]] — Brazovskii fluctuations | **T6** | PROVED CONDITIONAL |
 | 3 | [[Pillar-3]] — One-loop renormalisation | **T5** | CLOSED@1-LOOP |
-| 4 | [[Pillar-4]] — Mass-spectrum closure | **T6** | PROVED CONDITIONAL |
+| 4 | [[Pillar-4]] — Mass-spectrum closure | **T2** | CONJECTURE (rate-limited by Lemma E_3') |
 | 5 | [[Pillar-5]] — Topological charge quantisation | **T7** | PROVED |
 | 6 | [[Pillar-6]] — Gauge-group emergence | **T4** | STRONG EVIDENCE |
 | 7 | [[Pillar-7]] — Lorentz emergence | **T7** | PROVED |

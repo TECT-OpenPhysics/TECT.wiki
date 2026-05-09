@@ -1,7 +1,7 @@
 # Pillar 4 — Mass-spectrum closure
 
-**Tier**: T6 — PROVED CONDITIONAL  
-**Last sync**: 2026-05-08
+**Tier**: T2 — CONJECTURE (rate-limited by Lemma E_3')  
+**Last sync**: 2026-05-09
 **⚠ CRITICAL BLOCKER**: Stage-1 sealed milestone gates on this pillar.
 
 ## Statement
@@ -10,11 +10,13 @@ SM fermion mass hierarchy as eigenvalues of the Dirac operator on the BCC conden
 
 ## Status semantics
 
-This pillar is currently classified at tier **T6** (PROVED CONDITIONAL) per the canonical TOE-FACT-SHEET.
+This pillar is currently classified at tier **T2** (CONJECTURE (rate-limited by Lemma E_3')) per the canonical TOE-FACT-SHEET.
 
 **Conditional on**:
-- Lemma B constant-bound (Math220-AddB T3)
-- Lemma E_3' Hubble-scale gate (Math218-AddA T2)
+- Lemma A (Math221-AddC): T6 PROVED CONDITIONAL — Math355 audit-confirmed 2026-05-09 ✓
+- Lemma B (Math220-AddB): T6 PROVED CONDITIONAL — Math277 audit-confirmed 2026-05-01 ✓
+- Lemma E_3' (Math218-AddA): T2 CONJECTURE — STILL OPEN. Math361/362 confirm both Mechanism (I) suppressed defect production AND Mechanism (II) Hubble friction are INSUFFICIENT to remove Kibble-Zurek defect population. Mechanism (III) unknown.
+- Pillar 4 physical closure: requires actual Dirac eigenvalue extraction from BCC background; Math358/359 numerical promises NOT yet executed (Math363 admits deferred to GPU).
 
 ## Key Math notes
 
