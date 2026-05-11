@@ -1,7 +1,7 @@
 # Pillar 1 — Mass m*
 
 **Tier**: T6 — PROVED CONDITIONAL  
-**Last sync**: 2026-05-09
+**Last sync**: 2026-05-11
 
 ## Statement
 

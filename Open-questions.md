@@ -1,6 +1,6 @@
 # Open questions
 
-*Auto-synced 2026-05-09 UTC. 114 active, 18 archived. Newest first.*
+*Auto-synced 2026-05-11 UTC. 117 active, 18 archived. Newest first.*
 
 Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/OPEN-QUESTIONS.md)). Each active item also exists as an open GitHub Issue with prefix `[Q-...]`. Archived items have their issues closed.
 
@@ -9,6 +9,9 @@ Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysi
 | ID | Pillar | Tier | Summary |
 |---|---|---|---|
 | **Q-2026-05-14-Task156-Falsification-Gate-Fire** | P4 | T4 | Execute F-GAP4-DEFECT-MASS numerical test (Pillar 4 sub-task 2 closure gate) — **OPENED 2026-05-01 TURN 59 (Math288 §5 critical-path dependencies)** |
+| **Q-2026-05-11-Math400-AddE-AddA-Two-Loop-CrossCheck** | P4 | T6 | Two-loop Brazovskii self-consistency at TECT canonical params for Reading H fortification — **OPENED 2026-05-11 (Math400-AddE Path α confirmation)** |
+| **Q-2026-05-11-Math402-Kibble-Zurek-Dilution** | P11 | T2 | Pillar 11 DM density excess from Kibble-Zurek frozen defects of Brazovskii fluctuation regime requires dilution mechanism — **OPENED 2026-05-11 (Math400-AddC §6 Kibble-Zurek estimate)** |
+| **Q-2026-05-09-Supplementary-Hamiltonian-Audit** | — | — | Audit all Codes/supplementary/Math*.py for canonical-vs-toy Brazovskii free-energy consistency — **OPENED 2026-05-09 (Math373 §6 devil's-advocate β VALID-with-mitigation)** |
 | **Q-2026-05-02-Pillar11-Lambda-Numerical-Repair** | P11 | — | Paper-11 internal numerical-vs-gate inconsistency resolution — **OPENED 2026-05-02 (Math314-AddD Paper-11 [INTERNAL_INCONSISTENCY_REPAIRED] flag)** |
 | **Q-2026-05-02-Paper16-PTA-Band-Repair** | — | — | Paper-16 Ω_GW peak frequency re-derivation from first principles — **OPENED 2026-05-02 (Math314-AddD Paper-16 [EXTERNAL_USE_FORBIDDEN] flag)** |
 | **Q-2026-05-02-Paper12-Stage2-Successor-Draft** | P6 | T3 | Paper-12 successor draft using current canonical GAP-1/2/3/4 + verdict-shell bookkeeping — **OPENED 2026-05-02 (Math314-AddD Paper-12 [EXTERNAL_USE_FORBIDDEN] flag)** |

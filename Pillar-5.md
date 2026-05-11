@@ -1,7 +1,7 @@
 # Pillar 5 — Topological charge quantisation
 
 **Tier**: T7 — PROVED  
-**Last sync**: 2026-05-09
+**Last sync**: 2026-05-11
 
 ## Statement
 

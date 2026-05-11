@@ -1,7 +1,7 @@
 # Pillar 9 — Newton G derivation
 
 **Tier**: T7 — PROVED  
-**Last sync**: 2026-05-09
+**Last sync**: 2026-05-11
 
 ## Statement
 

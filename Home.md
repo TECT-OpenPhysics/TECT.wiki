@@ -8,7 +8,7 @@ based on a body-centred-cubic (BCC) topological condensate.
 | Tier | Count | Pillars |
 |---|---|---|
 | **T7 — PROVED**             | 4 | 5, 7, 8, 9 |
-| **T6 — PROVED CONDITIONAL** | 3 | 1, 2, 11 |
+| **T6 — PROVED CONDITIONAL** | 4 | 1, 2, 4, 11 |
 | **T5 — CLOSED@1-LOOP**      | 1 | 3 |
 | **T4 — STRONG EVIDENCE**    | 1 | 6 |
 | **T0+T2 hybrid**            | 1 | 10 (classical no-go T0 + phase-origin T2) |
@@ -24,7 +24,7 @@ unresolved, **[[How-to-read]]** for the recommended reading order.
 1. **[[Pillar-1]]** — Mass m* (T6)
 2. **[[Pillar-2]]** — Brazovskii fluctuations (T6)
 3. **[[Pillar-3]]** — One-loop renormalisation (T5)
-4. **[[Pillar-4]]** — Mass-spectrum closure (T2)
+4. **[[Pillar-4]]** — Mass-spectrum closure (T6)
 5. **[[Pillar-5]]** — Topological charge quantisation (T7)
 6. **[[Pillar-6]]** — Gauge-group emergence (T4)
 7. **[[Pillar-7]]** — Lorentz emergence (T7)
@@ -49,4 +49,4 @@ unresolved, **[[How-to-read]]** for the recommended reading order.
 - ⚙️ **Numerical code**: `code/pde/`, `code/supplementary/`
 
 ---
-*Maintained by Jusang Lee (jtkor@outlook.com). Last sync: 2026-05-09.*
+*Maintained by Jusang Lee (jtkor@outlook.com). Last sync: 2026-05-11.*

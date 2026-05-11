@@ -1,7 +1,7 @@
 # Pillar 6 — Gauge-group emergence
 
 **Tier**: T4 — STRONG EVIDENCE  
-**Last sync**: 2026-05-09
+**Last sync**: 2026-05-11
 
 ## Statement
 
@@ -13,6 +13,7 @@ This pillar is currently classified at tier **T4** (STRONG EVIDENCE) per the can
 
 **Conditional on**:
 - Pillar-4 SO(10) emergence (gates GAP-2 + GAP-3 simultaneously)
+- Reading H reinterpretation (post-Math400-AddE/AddF, 2026-05-11): in the fluctuation-stabilized disordered vacuum (Reading H), no spontaneously broken continuous symmetry — exact Goldstones replaced by quasi-Goldstones at the q_0 shell with mass sqrt(r_R) ~ 0.65. Math6 spectroscopic match programme requires reinterpretation as small-mass-mode prediction (Math403 queued).
 
 ## Key Math notes
 
