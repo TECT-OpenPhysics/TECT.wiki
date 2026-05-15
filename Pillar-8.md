@@ -1,11 +1,11 @@
 # Pillar 8 — Cosmological constant suppression
 
 **Tier**: T7 — PROVED  
-**Last sync**: 2026-05-11
+**Last sync**: 2026-05-15
 
 ## Statement
 
-Cosmological-constant suppression by $\sim 120$ orders of magnitude via BCC zero-point cancellation.
+Cosmological-constant suppression by $\sim 120$ orders of magnitude via condensate zero-point (Reading H: averaging over fluctuation channels) cancellation.
 
 ## Status semantics
 

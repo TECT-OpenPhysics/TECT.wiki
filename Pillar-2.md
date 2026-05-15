@@ -1,11 +1,11 @@
 # Pillar 2 — Brazovskii fluctuations
 
 **Tier**: T6 — PROVED CONDITIONAL  
-**Last sync**: 2026-05-11
+**Last sync**: 2026-05-15
 
 ## Statement
 
-Quasi-Goldstone fluctuation spectrum of the BCC condensate; linear-response renormalisation closure.
+Quasi-Goldstone fluctuation spectrum of the BCC fluctuation channel (Reading H); linear-response renormalisation closure.
 
 ## Status semantics
 

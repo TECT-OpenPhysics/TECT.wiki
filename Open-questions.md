@@ -1,6 +1,6 @@
 # Open questions
 
-*Auto-synced 2026-05-11 UTC. 117 active, 18 archived. Newest first.*
+*Auto-synced 2026-05-15 UTC. 121 active, 18 archived. Newest first.*
 
 Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/OPEN-QUESTIONS.md)). Each active item also exists as an open GitHub Issue with prefix `[Q-...]`. Archived items have their issues closed.
 
@@ -9,6 +9,10 @@ Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysi
 | ID | Pillar | Tier | Summary |
 |---|---|---|---|
 | **Q-2026-05-14-Task156-Falsification-Gate-Fire** | P4 | T4 | Execute F-GAP4-DEFECT-MASS numerical test (Pillar 4 sub-task 2 closure gate) — **OPENED 2026-05-01 TURN 59 (Math288 §5 critical-path dependencies)** |
+| **Q-2026-05-12-Wall-DM-Bias-Mechanism** | P11 | T3 | Can a TECT-natural bias mechanism allow walls to escape the wall-DM CMB constraint while saturating $\Omega_{\rm DM}$? — **OPENED 2026-05-12 (Math409-AddD §8 objection 2)** |
+| **Q-2026-05-12-KZ-Applicability-Under-Reading-H** | — | — | Does the BCC order-disorder transition admit a non-equilibrium quench, or is Reading H reached adiabatically? — **CLOSED 2026-05-12 by Math409-AddD: Brazovskii weak first-order; KZ applies in bubble-nucleation form** |
+| **Q-2026-05-12-KZ-Applicability-Under-Reading-H** | P11 | — | Does the BCC order-disorder transition admit a non-equilibrium quench, or is Reading H reached adiabatically? — **OPENED 2026-05-12 (Math407-AddA binding decision 2; HIGHEST PRIORITY for Pillar 11)** |
+| **Q-2026-05-12-Pillar-11-Hawking-Stability** | P11 | T6 | What is the stable mass scale that admits both KZ-mechanism formation AND $\sim$Hubble-time stability? — **OPENED 2026-05-12 (Math407-AddA binding decision 3)** |
 | **Q-2026-05-11-Math400-AddE-AddA-Two-Loop-CrossCheck** | P4 | T6 | Two-loop Brazovskii self-consistency at TECT canonical params for Reading H fortification — **OPENED 2026-05-11 (Math400-AddE Path α confirmation)** |
 | **Q-2026-05-11-Math402-Kibble-Zurek-Dilution** | P11 | T2 | Pillar 11 DM density excess from Kibble-Zurek frozen defects of Brazovskii fluctuation regime requires dilution mechanism — **OPENED 2026-05-11 (Math400-AddC §6 Kibble-Zurek estimate)** |
 | **Q-2026-05-09-Supplementary-Hamiltonian-Audit** | — | — | Audit all Codes/supplementary/Math*.py for canonical-vs-toy Brazovskii free-energy consistency — **OPENED 2026-05-09 (Math373 §6 devil's-advocate β VALID-with-mitigation)** |

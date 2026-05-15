@@ -1,11 +1,11 @@
 # Pillar 7 — Lorentz emergence
 
 **Tier**: T7 — PROVED  
-**Last sync**: 2026-05-11
+**Last sync**: 2026-05-15
 
 ## Statement
 
-Lorentz invariance as IR fixed-point of BCC anisotropic flow; light-cone emerges below condensate scale.
+Lorentz invariance as IR fixed-point of BCC-channel anisotropic (Reading H) flow; light-cone emerges below condensate scale.
 
 ## Status semantics
 

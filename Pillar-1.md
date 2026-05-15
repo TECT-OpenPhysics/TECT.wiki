@@ -1,11 +1,11 @@
 # Pillar 1 — Mass m*
 
 **Tier**: T6 — PROVED CONDITIONAL  
-**Last sync**: 2026-05-11
+**Last sync**: 2026-05-15
 
 ## Statement
 
-Brazovskii spectral gap $m^{*2}$ as analytic eigenvalue of the BCC-condensate fluctuation operator.
+Brazovskii spectral gap $m^{*2}$ as analytic eigenvalue of the fluctuation operator on the BCC fluctuation channel within the Brazovskii fluctuation-stabilised disordered vacuum (Reading H).
 
 ## Status semantics
 
@@ -13,7 +13,7 @@ This pillar is currently classified at tier **T6** (PROVED CONDITIONAL) per the 
 
 **Conditional on**:
 - Brazovskii uniqueness (Math66)
-- BCC ground state (Math1-v2)
+- BCC fluctuation channel (Math1-v2) [post-Math401: reformulated under Reading H — channel, not ground state]
 
 ## Key Math notes
 

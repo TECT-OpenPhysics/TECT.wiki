@@ -8,7 +8,7 @@ based on a body-centred-cubic (BCC) topological condensate.
 | Tier | Count | Pillars |
 |---|---|---|
 | **T7 — PROVED**             | 4 | 5, 7, 8, 9 |
-| **T6 — PROVED CONDITIONAL** | 4 | 1, 2, 4, 11 |
+| **T6 — PROVED CONDITIONAL** | 3 | 1, 2, 4 |
 | **T5 — CLOSED@1-LOOP**      | 1 | 3 |
 | **T4 — STRONG EVIDENCE**    | 1 | 6 |
 | **T0+T2 hybrid**            | 1 | 10 (classical no-go T0 + phase-origin T2) |
@@ -31,7 +31,7 @@ unresolved, **[[How-to-read]]** for the recommended reading order.
 8. **[[Pillar-8]]** — Cosmological constant suppression (T7)
 9. **[[Pillar-9]]** — Newton G derivation (T7)
 10. **[[Pillar-10]]** — Planck constant origin (T0+T2)
-11. **[[Pillar-11]]** — Dark-sector phenomenology (T6)
+11. **[[Pillar-11]]** — Dark-sector phenomenology (T4|T2-split)
 
 ## Reading entry points
 
@@ -49,4 +49,4 @@ unresolved, **[[How-to-read]]** for the recommended reading order.
 - ⚙️ **Numerical code**: `code/pde/`, `code/supplementary/`
 
 ---
-*Maintained by Jusang Lee (jtkor@outlook.com). Last sync: 2026-05-11.*
+*Maintained by Jusang Lee (jtkor@outlook.com). Last sync: 2026-05-15.*

@@ -1,21 +1,25 @@
 # Pillar 9 — Newton G derivation
 
 **Tier**: T7 — PROVED  
-**Last sync**: 2026-05-11
+**Last sync**: 2026-05-15
 
 ## Statement
 
-Newton constant $G$ derived from BCC elastic modulus $\rho_{\rm cond} = c^4/(16\pi G a_{\rm BCC}^2)$.
+Newton constant $G$ derived from condensate elastic (Reading H) modulus $\rho_{\rm cond} = c^4/(16\pi G a_{\rm condensate}^2)$.
 
 ## Status semantics
 
 This pillar is currently classified at tier **T7** (PROVED) per the canonical TOE-FACT-SHEET.
+
+**Conditional on**:
+- Math404 TECT canonical scale identification (post-Math401, 2026-05-12): Pillar 9 a_condensate = sqrt(16π) ℓ_Pl = 7.09 ℓ_Pl = 1.146×10^-34 m. 1 TECT length unit = 0.77 ℓ_Pl, 1 TECT energy unit = 1.30 M_Pl c^2 = 1.59×10^19 GeV. TECT canonical scale = Planck scale within O(1) factor. Provides quantitative anchor for Pillar 6 mass band (~10^17 GeV per Math406) and Pillar 11 KZ defect density (~10^114 excess per Math402 update).
 
 ## Key Math notes
 
 - [`Math110-AddG`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math110-AddG)
 - [`Math110-AddH`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math110-AddH)
 - [`Math110-AddI`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math110-AddI)
+- [`Math404`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math404)
 
 ## Open questions
 

@@ -1,11 +1,11 @@
 # Pillar 10 — Planck constant origin
 
 **Tier**: T0+T2 — REFUTED (classical) + CONJECTURE (phase-transition)  
-**Last sync**: 2026-05-11
+**Last sync**: 2026-05-15
 
 ## Statement
 
-Planck constant $\hbar$ as frozen-in adiabatic invariant of the BCC freeze-out (T2 conjecture; classical no-go T0).
+Planck constant $\hbar$ as frozen-in adiabatic invariant of the condensate freeze-out (Reading H) (T2 conjecture; classical no-go T0).
 
 ## Status semantics
 
@@ -13,12 +13,15 @@ This pillar is currently classified at tier **T0+T2** (REFUTED (classical) + CON
 
 **Conditional on**:
 - Phase-transition origin programme (T2 conjecture, separately tracked)
+- Math405 Pillar 10 advance assessment (post-Math404, 2026-05-12): Math110 hbar = c^3 a_cond^2 / (16π G) identified as TRANSLATION (relates hbar to a_condensate given c, G), not EXPLANATION. Math404 Planck-anchoring + Reading H do not advance Pillar 10 to higher tier. T0+T2 hybrid RETAINED. Three pathways for future T2→T4 promotion: 10-A (anthropic), 10-B (RG fixed point at q_0=0.6802), 10-C (topological / Berry-curvature route). Math405-AddA queued for Pathway 10-B explicit RG-flow analysis.
 
 ## Key Math notes
 
 - [`Math59`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math59)
 - [`Math59-v3`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math59-v3)
 - [`Math195`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math195)
+- [`Math404`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math404)
+- [`Math405`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math405)
 
 ## Open questions
 

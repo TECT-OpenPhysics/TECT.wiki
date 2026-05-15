@@ -1,11 +1,11 @@
 # Pillar 5 — Topological charge quantisation
 
 **Tier**: T7 — PROVED  
-**Last sync**: 2026-05-11
+**Last sync**: 2026-05-15
 
 ## Statement
 
-BCC defect winding number quantisation; topological charge as integer-valued homotopy invariant.
+BCC-channel topological defect (Reading H: topological defects of the dominant BCC fluctuation channel) winding number quantisation; topological charge as integer-valued homotopy invariant.
 
 ## Status semantics
 

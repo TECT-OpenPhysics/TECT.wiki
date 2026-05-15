@@ -1,7 +1,7 @@
 # Pillar 4 — Mass-spectrum closure
 
 **Tier**: T6 — PROVED CONDITIONAL on Reading H interpretive framework (Math400-AddE Path α + Math400-AddF BCC stable channel)  
-**Last sync**: 2026-05-11
+**Last sync**: 2026-05-15
 
 ## Statement
 
@@ -17,6 +17,7 @@ This pillar is currently classified at tier **T6** (PROVED CONDITIONAL on Readin
 - Lemma A (Math221-AddC): T6 PROVED CONDITIONAL — Math355 audit-confirmed 2026-05-09 ✓
 - Lemma B (Math220-AddB): T6 PROVED CONDITIONAL — Math277 audit-confirmed 2026-05-01 ✓
 - Lemma E_3' (Math218-AddA): now reformulated under Reading H as Pillar 11 Kibble-Zurek frozen-defect cosmological abundance question (no longer Pillar 4 blocker per Math400-AddF §6 + reading framework reorganization).
+- ADVERSARIAL AUDIT NOTE 2026-05-12 (operator review of Math382): Math382 multi-channel closure has internal k_lock convention inconsistency — formula V_lock ∝ 1/k_lock implies k_lock→0 = perfect locking, but text states k_lock→∞ as "perfect locking limit". Numerical conclusion (exp(-2/k_lock) ≈ 1.6×10^-6 at k_lock=0.15) IS consistent with Math376 v3 convention (k_lock = inverse penalty), but verbal limit-direction in Math382 is wrong. Math407 (correction note) issued. Pillar 4 T6 PROVED CONDITIONAL UNCHANGED at structural level (Math400-AddE one-loop and Math400-AddE-AddA two-loop independent of multi-channel question), but the "Math382 closure" subclaim is weakened from "established" to "consistent-with-corrected-convention".
 
 ## Key Math notes
 
