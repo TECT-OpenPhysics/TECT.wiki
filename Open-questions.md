@@ -1,6 +1,6 @@
 # Open questions
 
-*Auto-synced 2026-05-15 UTC. 121 active, 18 archived. Newest first.*
+*Auto-synced 2026-05-15 UTC. 121 active, 8 archived. Newest first.*
 
 Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/OPEN-QUESTIONS.md)). Each active item also exists as an open GitHub Issue with prefix `[Q-...]`. Archived items have their issues closed.
 
@@ -8,11 +8,11 @@ Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysi
 
 | ID | Pillar | Tier | Summary |
 |---|---|---|---|
+| **Q-2026-05-15-Wall-DM-Bias-Mechanism** | P11 | T3 | Can a TECT-natural bias mechanism allow walls to escape the wall-DM CMB constraint while saturating $\Omega_{\rm DM}$? — **OPENED 2026-05-15 (Math409-AddD §8 objection 2)** |
+| **Q-2026-05-15-KZ-Applicability-Under-Reading-H** | — | — | Does the BCC order-disorder transition admit a non-equilibrium quench, or is Reading H reached adiabatically? — **CLOSED 2026-05-15 by Math409-AddD: Brazovskii weak first-order; KZ applies in bubble-nucleation form** |
+| **Q-2026-05-15-KZ-Applicability-Under-Reading-H** | P11 | — | Does the BCC order-disorder transition admit a non-equilibrium quench, or is Reading H reached adiabatically? — **OPENED 2026-05-15 (Math407-AddA binding decision 2; HIGHEST PRIORITY for Pillar 11)** |
+| **Q-2026-05-15-Pillar-11-Hawking-Stability** | P11 | T6 | What is the stable mass scale that admits both KZ-mechanism formation AND $\sim$Hubble-time stability? — **OPENED 2026-05-15 (Math407-AddA binding decision 3)** |
 | **Q-2026-05-14-Task156-Falsification-Gate-Fire** | P4 | T4 | Execute F-GAP4-DEFECT-MASS numerical test (Pillar 4 sub-task 2 closure gate) — **OPENED 2026-05-01 TURN 59 (Math288 §5 critical-path dependencies)** |
-| **Q-2026-05-12-Wall-DM-Bias-Mechanism** | P11 | T3 | Can a TECT-natural bias mechanism allow walls to escape the wall-DM CMB constraint while saturating $\Omega_{\rm DM}$? — **OPENED 2026-05-12 (Math409-AddD §8 objection 2)** |
-| **Q-2026-05-12-KZ-Applicability-Under-Reading-H** | — | — | Does the BCC order-disorder transition admit a non-equilibrium quench, or is Reading H reached adiabatically? — **CLOSED 2026-05-12 by Math409-AddD: Brazovskii weak first-order; KZ applies in bubble-nucleation form** |
-| **Q-2026-05-12-KZ-Applicability-Under-Reading-H** | P11 | — | Does the BCC order-disorder transition admit a non-equilibrium quench, or is Reading H reached adiabatically? — **OPENED 2026-05-12 (Math407-AddA binding decision 2; HIGHEST PRIORITY for Pillar 11)** |
-| **Q-2026-05-12-Pillar-11-Hawking-Stability** | P11 | T6 | What is the stable mass scale that admits both KZ-mechanism formation AND $\sim$Hubble-time stability? — **OPENED 2026-05-12 (Math407-AddA binding decision 3)** |
 | **Q-2026-05-11-Math400-AddE-AddA-Two-Loop-CrossCheck** | P4 | T6 | Two-loop Brazovskii self-consistency at TECT canonical params for Reading H fortification — **OPENED 2026-05-11 (Math400-AddE Path α confirmation)** |
 | **Q-2026-05-11-Math402-Kibble-Zurek-Dilution** | P11 | T2 | Pillar 11 DM density excess from Kibble-Zurek frozen defects of Brazovskii fluctuation regime requires dilution mechanism — **OPENED 2026-05-11 (Math400-AddC §6 Kibble-Zurek estimate)** |
 | **Q-2026-05-09-Supplementary-Hamiltonian-Audit** | — | — | Audit all Codes/supplementary/Math*.py for canonical-vs-toy Brazovskii free-energy consistency — **OPENED 2026-05-09 (Math373 §6 devil's-advocate β VALID-with-mitigation)** |
@@ -136,20 +136,10 @@ Last 30 entries; full archive in source file. Each entry's issue is closed on Gi
 
 | ID | Resolution | Pillar | Summary |
 |---|---|---|---|
-| **Q-2026-05-01-Math290-Striped-Seed** | RESOLVED | P6 | Validation (NEW HIGH PRIORITY) — empirical validation of Bug C trivial-saddle diagnosis |
 | **Q-2026-04-28-Math204-Cartan** | RESOLVED | P4 | reduction (Task #151, HIGH PRIORITY) |
 | **Q-2026-04-28-Math208-Equivariance** | RESOLVED | — | Type (Task #150-revised, REOPENED, NOW SPLIT) |
 | **Q-2026-04-28-RR1a-base** | RESOLVED | — | antiholomorphism (Task #150-revised PART A) — [CLOSED 2026-04-28 late+1 by Math207 + Math208-AddA] |
 | **Q-2026-04-28-RR1b-bundle-lift** | RESOLVED | — | type (Task #150-revised PART B) — [CLOSED 2026-04-28 late+2 by Math209 with NEGATIVE forcing verdict: Type B confirmed via Math162 explicit transition; c_1=0 from σ_I-equivariance FALSIFIED] |
-| **Q-2026-04-28-Math208-Equivariance** | RESOLVED | — | Type (Task #150-revised, REOPENED, HIGHEST PRIORITY) — original wording (superseded by split above) |
-| **Q-2026-04-28-Math208-Pi3** | RESOLVED | — | Dynkin (Task #151-revised, REOPENED) |
-| **Q-2026-04-28-Math208-PontrjaginChern** | RESOLVED | — | Sign (Task #152, NEW) |
-| **Q-2026-04-28-Math208-yt-RGE** | RESOLVED | — | rerun (Task #153, NEW) |
-| **Q-2026-04-28-Math208-RouteB** | RESOLVED | P4 | DimRepair (Task #154, NEW) |
-| **Q-2026-04-28-Math210-AddA** | RESOLVED | P4 | Anomaly (Task #155, candidate dispatch) |
-| **Q-2026-04-28-Math210-AddA** | RESOLVED | — | Index (Task #156, candidate dispatch) |
-| **Q-2026-04-28-Math210-AddA-BCC** | RESOLVED | — | decomposition (Task #157) — [REOPENED 2026-04-28 late+8 — Math211 closure FALSIFIED by Math213; previous PARTIAL POSITIVE verdict: $c_1 \in 2\mathbb Z$ from BCC reality, $c_1 = 0$ canonical; full forcing of $c_1 = 0$ NOT closed] |
-| **Q-2026-04-28-Math212-2Z-extension** | RESOLVED | — | preference (Task #158) — [REOPENED 2026-04-28 late+8 — Math212 forcing claim DEMOTED to index-selection by Math213; previous POSITIVE forcing verdict via index theorem: $\mathrm{ind}=16+40b^2 \Rightarrow b=0$ uniquely; Pillar 4 sub-task 2 P |
 | **Q-2026-04-26-Math157-RHN-singlet-documentation** | RESOLVED 2026-04-27 | — | Document the right-handed neutrino N singlet in the Math157 SO(10) anomaly cancellation explicitly |
 | **Q-2026-04-21-IV-shell-adaptive** | RESOLVED 2026-04-21 late | P8 | Shell-adaptive interval-arithmetic certificate for $c_4(\epsilon)>0$ |
 | **Q-2026-04-20-PR1** | RESOLVED 2026-04-21 later | P6 | Replacement bundle for Pillar 6 after Math49d-R3-v2 physical retraction |

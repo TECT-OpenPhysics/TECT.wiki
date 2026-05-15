@@ -6,13 +6,64 @@ Full history: [`CHANGELOG.md`](https://github.com/TECT-OpenPhysics/TECT/blob/mai
 
 ---
 
-## [Infrastructure/Policy + Code-Archive + Honest-Correction] CLAUDE.md §6.3.8 binding rule + cascade-verification script + Math409-AddD §3 numerical correction (factor 10 error caught by self-test) — 2026-05-12
+## [Infrastructure] tect publish — integrated cascade phase (Wiki + Issues + README sync) as default; -SkipCascade opt-out — 2026-05-15
 
 
-**Theory tag**: `Infrastructure-CLAUDE-md-6.3.8-code-and-json-archival-2026-05-12`
+**Theory tag**: `Infrastructure-tect-publish-integrated-cascade-2026-05-15`
+**Classification**: INFRASTRUCTURE-USABILITY (single-command full update).
+
+**Trigger**: Operator request 2026-05-15: *"한번에 publish와 cascade까지 통합된 전체 update 가능하게 만들어 줘."* Prior workflow required two separate commands (`tect publish` for snapshot + remote push; `tect cascade -Publish` for Wiki + Issues sync). This was error-prone because cascade was easily forgotten, causing Wiki/Issues drift while remote was current.
+
+**Integrated `tect publish` workflow (post-fix)**:
+
+```
+tect publish -Message "..."
+├─ Phase 1: snapshot.ps1 (8 steps)
+│  ├─ integrity-check, stamp, generate, propagate-status, ...
+│  ├─ verify, manifest, commit
+│  └─ curate, push, meta  (publishes README + remote repo + About/Topics/Releases)
+└─ Phase 2: cascade_update.py --publish (7 steps)  [NEW DEFAULT]
+   ├─ validate canonical sources (split-tier syntax aware)
+   ├─ regenerate Website data files (idempotent)
+   ├─ regenerate README + index Overview
+   ├─ verify_website
+   ├─ build wiki preview + push to GitHub Wiki
+   ├─ sync issues (OPEN-QUESTIONS Active → GitHub Issues)
+   └─ final integrity check
+```
+
+**Phase 2 failure mode**: WARNING, NOT FATAL. Snapshot is already pushed to remote (canonical commit landed); cascade is operator-facing surface only. If cascade fails:
+- Exit code 0 still emitted (snapshot success is the primary contract).
+- Yellow warning banner printed with rerun command: `.\Codes\scripts\tect.ps1 cascade -Publish`
+- Cascade is idempotent and safe to retry.
+
+**Opt-out flags**:
+- `-SkipCascade`: snapshot-only (legacy publish behaviour).
+- `-SkipGitHub`: snapshot-only AND no remote push (local commit only); implicitly skips cascade.
+- `-DryRun`: prints cascade plan but does not execute.
+
+**Token reuse**: cascade phase reuses the snapshot phase's `Resolve-Token` chain (same `-Token` CLI arg or `$env:GITHUB_TOKEN` or `$env:GH_TOKEN`). Operator does not need to re-provide the token between phases.
+
+**Files (atomic-write rule §3 observed)**:
+- `Codes/scripts/tect.ps1` — `[switch]$SkipCascade` parameter added; publish branch invokes cascade after snapshot success; closing summary banner shows both phase verdicts.
+- `Docs/policy/TECT_KR_PUBLISH_PIPELINE.md` §5 — table updated to reflect integrated default.
+- `CHANGELOG.md` — this entry.
+
+**Process lesson** (CLAUDE.md §11.5 — TWO truncation incidents in same session): Edit tool truncated `cascade_update.py` mid-paren during the prior tier-validator generalization patch (recovered via git HEAD + atomic_write — same pattern as the earlier `github_sync_push.py` truncation). The §11.5 binding rule "AI MUST use atomic_write for ALL writes" is being intermittently violated by direct Edit-tool calls. Next CLAUDE.md revision should harden §11.5 enforcement (e.g., a sandbox-side wrapper that forces atomic_write under the hood).
+
+**Cross-references**: Math407-AddA / Math408 / Math409 / Math409-AddA / Math409-AddD cascade (the 7-note cluster that motivated this integration), CLAUDE.md §11.5 (atomic write), `Codes/scripts/cascade_update.py` (the integrated 7-step orchestrator).
+
+---
+
+---
+
+## [Infrastructure/Policy + Code-Archive + Honest-Correction] CLAUDE.md §6.3.8 binding rule + cascade-verification script + Math409-AddD §3 numerical correction (factor 10 error caught by self-test) — 2026-05-15
+
+
+**Theory tag**: `Infrastructure-CLAUDE-md-6.3.8-code-and-json-archival-2026-05-15`
 **Classification**: BINDING POLICY EXTENSION + RETROACTIVE CODE ARCHIVE + HONEST NUMERICAL CORRECTION.
 
-**Operator binding feedback (2026-05-12)**: *"진행했던 sandbox에 대한 수치 코드와 결과를 저장하지 않는 것 같은데, 또 잊지말고 앞으로도 항상 검증을 위한 코드와 산출물 들은 잘 정리해서 저장을 해줘. 코드이상으로 발생한 시간 낭비가 많았어, 특히 코드는 검증을 스스로 철저히 해줘."* The 2026-05-12 cascade (Math408/Math409/Math409-AddA/Math409-AddD/Math407-AddA) embedded numerics in Math note bodies but did NOT emit reproducible scripts or persistent JSON artefacts. CLAUDE.md §6.3.6 (universal numerical-run recording) covered production drivers but NOT Math-note-supporting computations. Operator binding decision: extend §6.3.6 to ALL Math-note numerical claims with explicit `assert`-based self-verification.
+**Operator binding feedback (2026-05-15)**: *"진행했던 sandbox에 대한 수치 코드와 결과를 저장하지 않는 것 같은데, 또 잊지말고 앞으로도 항상 검증을 위한 코드와 산출물 들은 잘 정리해서 저장을 해줘. 코드이상으로 발생한 시간 낭비가 많았어, 특히 코드는 검증을 스스로 철저히 해줘."* The 2026-05-15 cascade (Math408/Math409/Math409-AddA/Math409-AddD/Math407-AddA) embedded numerics in Math note bodies but did NOT emit reproducible scripts or persistent JSON artefacts. CLAUDE.md §6.3.6 (universal numerical-run recording) covered production drivers but NOT Math-note-supporting computations. Operator binding decision: extend §6.3.6 to ALL Math-note numerical claims with explicit `assert`-based self-verification.
 
 **Three deliverables in this commit**:
 
@@ -60,17 +111,17 @@ $$n_{\rm bubble} \;=\; (1.616 \times 10^{-35}\text{ m})^{-3} \;=\; 2.37 \times 1
 - `Docs/math/TECT-Math409-AddD-KZ-Applicability-Under-Reading-H-Brazovskii-First-Order.tex.txt` — §3-§4 numerical corrections + inline §3 "Self-verification correction" paragraph.
 - `CHANGELOG.md` — this entry.
 
-**Cross-references**: CLAUDE.md §6.3.6 (parent policy), §6.3.8 (NEW), POSTMORTEM_RECURRENCE_POLICY.md §8.6 (NEW), all 2026-05-12 cascade Math notes (Math408/Math409/Math409-AddA/Math409-AddD/Math407-AddA).
+**Cross-references**: CLAUDE.md §6.3.6 (parent policy), §6.3.8 (NEW), POSTMORTEM_RECURRENCE_POLICY.md §8.6 (NEW), all 2026-05-15 cascade Math notes (Math408/Math409/Math409-AddA/Math409-AddD/Math407-AddA).
 
 ---
 
 ---
 
-## [Theory] Math409-AddD — KZ applicability under Reading H: Brazovskii weak first-order CONFIRMED; KZ applies in bubble-nucleation form; defect type REVISED to walls; new wall-DM CMB constraint identified — 2026-05-12
+## [Theory] Math409-AddD — KZ applicability under Reading H: Brazovskii weak first-order CONFIRMED; KZ applies in bubble-nucleation form; defect type REVISED to walls; new wall-DM CMB constraint identified — 2026-05-15
 
 
-**Theory tag**: `Math409-AddD-KZ-Applicability-Reading-H-Brazovskii-First-Order-2026-05-12`
-**Classification**: THEORY-PREREQUISITE-CLOSURE-PARTIAL (closes Q-2026-05-12-KZ-Applicability-Under-Reading-H positively; opens new Q on wall-DM CMB constraint).
+**Theory tag**: `Math409-AddD-KZ-Applicability-Reading-H-Brazovskii-First-Order-2026-05-15`
+**Classification**: THEORY-PREREQUISITE-CLOSURE-PARTIAL (closes Q-2026-05-15-KZ-Applicability-Under-Reading-H positively; opens new Q on wall-DM CMB constraint).
 
 **Trigger**: Math407-AddA binding decision 2 elevated Math409-AddD to highest priority (prerequisite question for all downstream Pillar 11 work). Operator-mainline immediate follow-up.
 
@@ -95,8 +146,8 @@ The note initially proposed Pillar 11.A T2 → T3 promotion on grounds of "KZ-ap
 Net effect: **Pillar 11.A T2 UNCHANGED**. The KZ-applicability promotion (+1 tier) is offset by the new wall-DM CMB constraint (-1 tier effective). 11.B remains T4 (robust under either defect type — junction monopoles or wall fragments both viable as subdominant relic).
 
 **OPEN-QUESTIONS update**:
-- Q-2026-05-12-KZ-Applicability-Under-Reading-H **CLOSED** (verdict: KZ applies in bubble-nucleation form).
-- Q-2026-05-12-Wall-DM-Bias-Mechanism **OPENED** (new follow-up): can a TECT-natural bias mechanism allow walls to escape the CMB constraint while saturating $\Omega_{\rm DM}$? Math note target: Math409-AddD-AddC.
+- Q-2026-05-15-KZ-Applicability-Under-Reading-H **CLOSED** (verdict: KZ applies in bubble-nucleation form).
+- Q-2026-05-15-Wall-DM-Bias-Mechanism **OPENED** (new follow-up): can a TECT-natural bias mechanism allow walls to escape the CMB constraint while saturating $\Omega_{\rm DM}$? Math note target: Math409-AddD-AddC.
 
 **Decisive-test priority update (post-AddD)**:
 1. ~~Math409-AddD: KZ applicability~~ — **CLOSED**.
@@ -112,7 +163,7 @@ Net effect: **Pillar 11.A T2 UNCHANGED**. The KZ-applicability promotion (+1 tie
 **Files (atomic-write rule §3 observed)**:
 - `Docs/math/TECT-Math409-AddD-KZ-Applicability-Under-Reading-H-Brazovskii-First-Order.tex.txt` (NEW, 297 lines, 28.9 KB).
 - `Codes/config/pillar_status.json` — Pillar 11 entry: Math409-AddD added to `key_math_notes`; new `conditional_on` Math409-AddD record; tier UNCHANGED (11.A=T2, 11.B=T4) with explicit explanation in label.
-- `Docs/status/OPEN-QUESTIONS.md` — Q-2026-05-12-KZ-Applicability CLOSED in-place + Q-2026-05-12-Wall-DM-Bias-Mechanism OPENED.
+- `Docs/status/OPEN-QUESTIONS.md` — Q-2026-05-15-KZ-Applicability CLOSED in-place + Q-2026-05-15-Wall-DM-Bias-Mechanism OPENED.
 - `CHANGELOG.md` — this entry.
 
 **Process lesson** (POSTMORTEM_RECURRENCE_POLICY §8.4 write-time self-adversarial review — *the rule worked exactly as intended*): the initial Math409-AddD draft proposed an 11.A T2→T3 promotion, but §8 self-adversarial review caught the wall-DM CMB constraint and *internally* downgraded the promotion claim back to T2 UNCHANGED *before* the note left the author's desk. This is the canonical example of §8.4 in action: hostile self-review at write-time prevents the kind of premature promotion that previously required external operator audit (Math407 → Math407-AddA pattern).
@@ -123,10 +174,10 @@ Net effect: **Pillar 11.A T2 UNCHANGED**. The KZ-applicability promotion (+1 tie
 
 ---
 
-## [Theory/Audit] Math407-AddA — Operator Round-2 adversarial audit: Pillar 11 status SPLIT (11.A=T2 dominant + 11.B=T4 subdominant), decisive-test priority REORDER, Hawking-evaporation hidden cost FOREGROUNDED — 2026-05-12
+## [Theory/Audit] Math407-AddA — Operator Round-2 adversarial audit: Pillar 11 status SPLIT (11.A=T2 dominant + 11.B=T4 subdominant), decisive-test priority REORDER, Hawking-evaporation hidden cost FOREGROUNDED — 2026-05-15
 
 
-**Theory tag**: `Math407-AddA-Round2-Operator-Audit-Pillar-11-Split-2026-05-12`
+**Theory tag**: `Math407-AddA-Round2-Operator-Audit-Pillar-11-Split-2026-05-15`
 **Classification**: BINDING AUDIT NOTE (operator Round-2 hostile review acceptance + structural cascade).
 
 **Trigger**: Operator submitted Math408 (Pillar 6 Pathway B closure attempt), Math409 (Pillar 11 three pathways), and Math409-AddA (G4 PARTIAL) to hostile review with Claim → Strongest objection → Worst-case damage → What survives → Decisive test framework. Per-note operator verdicts:
@@ -167,8 +218,8 @@ The cleanest resolution is to abandon the dominant-DM ambition and migrate to Pi
 - `Docs/math/TECT-Math407-AddA-Round2-Operator-Adversarial-Audit-of-Math408-Math409-AddA.tex.txt` (NEW, 292 lines, 26.0 KB).
 - `Codes/config/pillar_status.json` — Pillar 11 entry: `tier` field changed `T4` → `T4|T2-split`; new structured `tier_split` field with `A_dominant_DM_claim` (T2) and `B_subdominant_relic_pathway` (T4) sub-entries with falsification gates and source notes; updated `label`; new `conditional_on` Math407-AddA record.
 - `Docs/status/OPEN-QUESTIONS.md` — two new Active Q registered:
-  - `Q-2026-05-12-KZ-Applicability-Under-Reading-H` (HIGHEST PRIORITY for Pillar 11): does BCC condensation under Reading H admit non-equilibrium quench? Math note target Math409-AddD.
-  - `Q-2026-05-12-Pillar-11-Hawking-Stability`: stable mass scale admitting both KZ formation AND Hubble-time stability? Likely $m_{\rm def}^{\rm stable} \sim 10^{15}$-$10^{17}$ GeV (WIMPzilla-class). Math note target Math409-AddH (NEW).
+  - `Q-2026-05-15-KZ-Applicability-Under-Reading-H` (HIGHEST PRIORITY for Pillar 11): does BCC condensation under Reading H admit non-equilibrium quench? Math note target Math409-AddD.
+  - `Q-2026-05-15-Pillar-11-Hawking-Stability`: stable mass scale admitting both KZ formation AND Hubble-time stability? Likely $m_{\rm def}^{\rm stable} \sim 10^{15}$-$10^{17}$ GeV (WIMPzilla-class). Math note target Math409-AddH (NEW).
 - `CHANGELOG.md` — this entry.
 
 **Devil's-advocate self-test (CLAUDE.md §6.3.1)**: 3 concrete objections — α (self-reinforcing pessimism) DISMISSED with explicit grounding-in-textbook-physics counter; β (split increases scoreboard complexity) VALID-with-mitigation (textual label retains both tiers); γ (Math409-AddD priority elevation effectively concedes all upstream may be moot) ACCEPTED — Math407-AddA serves as audit-trail record of the implicit conditional.
@@ -177,7 +228,7 @@ The cleanest resolution is to abandon the dominant-DM ambition and migrate to Pi
 
 **Process lessons** (POSTMORTEM_RECURRENCE_POLICY §8.4): Round-2 operator audit is an *external* application of the §8.4 write-time self-adversarial-review rule. The fact that Math408/Math409/Math409-AddA all *passed* their internal §6 self-tests but still required external audit demonstrates that internal self-tests have systematic blindspots (here: failure to split logically-parallel claims, and failure to elevate prerequisite questions). Future Math notes proposing tier promotions should include an explicit "what would an operator round-2 reviewer ELEVATE that I am DOWNPLAYING?" sub-section in §6.
 
-**New follow-up queued**: `Math409-AddH` — stable defect mass scale identification (Q-2026-05-12-Pillar-11-Hawking-Stability resolution).
+**New follow-up queued**: `Math409-AddH` — stable defect mass scale identification (Q-2026-05-15-Pillar-11-Hawking-Stability resolution).
 
 **Cross-references**: Math407 (Round-1 audit; this is Round-2), Math408 (audit target — Pillar 6), Math409 + Math409-AddA (audit targets — Pillar 11), Math401 (Reading H adoption — central to Q-AddD), Math404 §5 (super-Planckian source corrected by Math409-AddA), POSTMORTEM_RECURRENCE_POLICY §8.4 (write-time self-adversarial review — externally validated by this audit).
 
@@ -185,10 +236,10 @@ The cleanest resolution is to abandon the dominant-DM ambition and migrate to Pi
 
 ---
 
-## [Theory] Math409-AddA — Horizon-tempered defect mass: gate G4 PARTIAL; factor 41 reduction insufficient, four higher-leverage follow-ups identified — 2026-05-12
+## [Theory] Math409-AddA — Horizon-tempered defect mass: gate G4 PARTIAL; factor 41 reduction insufficient, four higher-leverage follow-ups identified — 2026-05-15
 
 
-**Theory tag**: `Math409-AddA-Horizon-Tempered-Defect-Mass-G4-PARTIAL-2026-05-12`
+**Theory tag**: `Math409-AddA-Horizon-Tempered-Defect-Mass-G4-PARTIAL-2026-05-15`
 **Classification**: THEORY-NEGATIVE-RESULT-PARTIAL (gate G4 of Math409 §8 yields factor 41 reduction; insufficient alone for Pillar 11 closure).
 
 **Trigger**: Math409 §5 objection β flagged Math404 §5's $m_{\rm def} \approx 5.0 \times 10^{20}\,\text{GeV} \approx 41\,M_{\rm Pl}$ as super-Planckian, physically forbidden by horizon-mass bound. Math409-AddA executes the explicit horizon-tempering recalculation.
@@ -236,10 +287,10 @@ Optimistic combination: $\sim 10^{19}$ cumulative — would bring $N_e$ from 88 
 
 ---
 
-## [Theory] Math409 — Pillar 11 KZ closure under Math404 Planck anchor: three inflation-model pathways evaluated, no unique closure; Pillar 11 honest tier T6 → T4 demotion — 2026-05-12
+## [Theory] Math409 — Pillar 11 KZ closure under Math404 Planck anchor: three inflation-model pathways evaluated, no unique closure; Pillar 11 honest tier T6 → T4 demotion — 2026-05-15
 
 
-**Theory tag**: `Math409-Pillar11-KZ-Closure-Math404-Anchor-Three-Inflation-Pathways-2026-05-12`
+**Theory tag**: `Math409-Pillar11-KZ-Closure-Math404-Anchor-Three-Inflation-Pathways-2026-05-15`
 **Classification**: THEORY-RECALCULATION + STATUS-CORRECTION (post-Math404 anchor + post-Math407 audit).
 
 **Trigger**: Math407 reclassified Math402 to PRE-ANCHOR EXPLORATORY (its $N_e \approx 45$ closure conclusion was based on $10^{58}$ excess at GUT scale; obsolete under Math404 Planck anchor which deepens excess to $1.30 \times 10^{114}$). Math409 supplies the canonical follow-up: explicit-pathway evaluation under the Math404 boundary condition $N_e \approx 87.6$ e-folds.
@@ -296,10 +347,10 @@ $$\text{Pillar 11: T4 STRONG EVIDENCE} \oplus \text{T2 CONJECTURE} \times 2\,(\t
 
 ---
 
-## [Theory] Math408 — Pillar 6 Pathway B closure attempt: explicit O_h eigenvector decomposition refutes Math406 algebraic identification; T3 PROOF SKETCH + T2 CONJECTURE added without T5/T6 promotion — 2026-05-12
+## [Theory] Math408 — Pillar 6 Pathway B closure attempt: explicit O_h eigenvector decomposition refutes Math406 algebraic identification; T3 PROOF SKETCH + T2 CONJECTURE added without T5/T6 promotion — 2026-05-15
 
 
-**Theory tag**: `Math408-Pillar6-Pathway-B-Closure-Attempt-Oh-Decomp-Bridge-LRSM-2026-05-12`
+**Theory tag**: `Math408-Pillar6-Pathway-B-Closure-Attempt-Oh-Decomp-Bridge-LRSM-2026-05-15`
 **Classification**: THEORY-ADVANCEMENT, structural correction + extension of Math406 / Math407.
 
 **Trigger**: Math407 ROLLBACK closed Pillar 6 Pathway B at T4 STRONG EVIDENCE pending three follow-ups (objections O1 = eigenvalue ≠ representation, O2 = missing dynamical bridge, O3 = SM mass mismatch). Math408 addresses each.
@@ -363,13 +414,13 @@ $$
 
 ---
 
-## [Infrastructure/CORRECTION] Validator over-strictness fix: drop arbitrary 30-char minimum in `Test-TokenFormat`; prefix-only check across all 4 layers — 2026-05-12 (post-operator-feedback)
+## [Infrastructure/CORRECTION] Validator over-strictness fix: drop arbitrary 30-char minimum in `Test-TokenFormat`; prefix-only check across all 4 layers — 2026-05-15 (post-operator-feedback)
 
 
-**Theory tag**: `Infrastructure-token-validator-prefix-only-no-length-floor-2026-05-12`
+**Theory tag**: `Infrastructure-token-validator-prefix-only-no-length-floor-2026-05-15`
 **Classification**: INFRASTRUCTURE-CORRECTION (over-strict validator was rejecting legitimate operator PATs).
 
-**Operator feedback 2026-05-12**: "토큰값을 확인하는 부분이 잘못된거잖아. 토큰 길이가 짧은걸 사용중이야." (The token-checking part is wrong; I'm using a short token.)
+**Operator feedback 2026-05-15**: "토큰값을 확인하는 부분이 잘못된거잖아. 토큰 길이가 짧은걸 사용중이야." (The token-checking part is wrong; I'm using a short token.)
 
 **Cause**: the prior 4-layer validator (round-1 hardening, this CHANGELOG below) imposed a 30-char minimum on every token. This floor was author-imposed, NOT a GitHub spec; GitHub does not publish a minimum PAT length, and shorter legitimate tokens (e.g. installation tokens, OIDC short-lived tokens, custom-issued tokens) were being incorrectly rejected.
 
@@ -406,16 +457,16 @@ $$
 
 ---
 
-## [Infrastructure/BUGFIX-ROUND-3] Definitive fix: replace ALL array-splatting in `tect.ps1` with explicit named-argument dispatch — 2026-05-12 (post-17:36 KST operator re-test)
+## [Infrastructure/BUGFIX-ROUND-3] Definitive fix: replace ALL array-splatting in `tect.ps1` with explicit named-argument dispatch — 2026-05-15 (post-17:36 KST operator re-test)
 
 
-**Theory tag**: `Infrastructure-tect-ps1-explicit-named-args-no-splatting-2026-05-12`
+**Theory tag**: `Infrastructure-tect-ps1-explicit-named-args-no-splatting-2026-05-15`
 **Classification**: INFRASTRUCTURE-BUGFIX (definitive root-cause fix; supersedes round-2 `$args`-rename hypothesis).
 
 **Round-2 hypothesis retraction**: the previous CHANGELOG entry attributed
 the literal `-Message`/`-Token` mis-binding to PowerShell's reserved
 `$args` automatic variable colliding with the splatting-array name. The
-operator re-tested at 2026-05-12T17:36:21 +09:00 with the renamed
+operator re-tested at 2026-05-15T17:36:21 +09:00 with the renamed
 `$argList` variable in place (file timestamp confirmed 17:18 KST, 18 min
 prior to test) and reported **identical** error output:
 ```
@@ -487,7 +538,7 @@ held it.
 
 ---
 
-## [Infrastructure/BUGFIX] Round-2 hypothesis (RETRACTED): `$args` PowerShell reserved-variable splatting collision in `tect.ps1` — 2026-05-12 (post-noon, after operator field-test)
+## [Infrastructure/BUGFIX] Round-2 hypothesis (RETRACTED): `$args` PowerShell reserved-variable splatting collision in `tect.ps1` — 2026-05-15 (post-noon, after operator field-test)
 
 
 **STATUS: HYPOTHESIS RETRACTED**. Operator re-test at 17:36 KST showed
@@ -496,10 +547,10 @@ entry above for the definitive fix.
 
 (Original hypothesis text retained below for traceability.)
 
-**Theory tag**: `Infrastructure-tect-ps1-args-splatting-bug-rootcause-2026-05-12`
+**Theory tag**: `Infrastructure-tect-ps1-args-splatting-bug-rootcause-2026-05-15`
 **Classification**: INFRASTRUCTURE-BUGFIX (critical root-cause, supersedes prior credential-surface hypothesis).
 
-**Smoking-gun observation (operator field-test 2026-05-12T17:29 +09:00)**:
+**Smoking-gun observation (operator field-test 2026-05-15T17:29 +09:00)**:
 After installing the 4-layer token-format validation, the operator re-ran
 `tect publish -Message "Math407 cascade + doctor v2 + 4-layer token validation"`.
 The preview echoed correctly:
@@ -553,7 +604,7 @@ get splatted in the first place.
 **Files**:
 - `Codes/scripts/tect.ps1` — `$args` → `$argList` in publish, cascade,
   diagnose branches; comment block added documenting the reserved-name
-  trap and the 2026-05-12 field test.
+  trap and the 2026-05-15 field test.
 
 **Operator action**: rerun `tect publish -Message "..."`. With the
 splatting fixed, the well-formed `ghp_...` PAT now reaches snapshot.ps1
@@ -571,10 +622,10 @@ correctly.
 
 ---
 
-## [Infrastructure/HARDENING] 4-layer token-format validation across publish pipeline; new `tect doctor` subcommand for auth-surface diagnosis — 2026-05-12
+## [Infrastructure/HARDENING] 4-layer token-format validation across publish pipeline; new `tect doctor` subcommand for auth-surface diagnosis — 2026-05-15
 
 
-**Theory tag**: `Infrastructure-token-format-validation-4layer-defence-2026-05-12`
+**Theory tag**: `Infrastructure-token-format-validation-4layer-defence-2026-05-15`
 **Classification**: INFRASTRUCTURE-HARDENING (defense-in-depth against malformed PAT propagation).
 
 **Trigger**: After the prior session added a token-existence gate to `tect.ps1`, the operator retried `tect publish` and reported the same failure mode — the URL still contained the literal string `-Token` as the password slot, producing `https://x-access-token:-Token@github.com/TECT-OpenPhysics/TECT.git`. Root cause analysis: the gate validated that *some* string was present at the auth surface, but did NOT validate that the string was a well-formed GitHub PAT. A surface (env var or Windows Credential Manager) was holding a malformed value (literal `-Token`) which propagated end-to-end into the URL.
@@ -2693,57 +2744,6 @@ Step 5/8 now succeeds regardless of file-count.
 **Self-adversarial review (CLAUDE.md §6.3.5(a))**: 4 concrete objections (LOBPCG accuracy, residual gap, scan coverage, box-length hypothesis status); all addressed in Math351 §6 with VALID-with-mitigation or ACCEPTED dispositions.
 
 **Quantitative sanity check (CLAUDE.md §6.3.4)**: dimensional / magnitude / limit-case / sign / zero-mode-contamination all PASS in Math351 §6.
-
----
-
----
-
-## [Negative Result + Audit] Math350 (deep-regime BCC saddle) + Math349-AddA (Mechanism re-prioritisation) — 2026-05-07
-
-
-**R-tag**: `R-2026-05-07-Math350-DeepRegime-BCC-Saddle`
-**Theory tags**: `Math350-Math292-G3-N32-DeepRegime-Saddle-2026-05-07`, `Math349-AddA-User-Audit-Acknowledgment-and-Math350-Reprioritisation-2026-05-07`
-
-**Math350 verdict** (deep-regime BCC SADDLE): The Math292 G3 transverse-Hessian acceptance gate, executed via LOBPCG at $N=32$, $\mu^2 = -0.7$ on the operator-supplied continuation seed `math236_A1p0_seeded_N32_resumed/Psi_best_F.npy`, returns five eigenvalues all negative:
-- $\lambda_1 = -2.37 \times 10^{-1}$
-- $\lambda_2 = -2.13 \times 10^{-1}$
-- $\lambda_3 = -1.94 \times 10^{-1}$
-- $\lambda_4 = -1.73 \times 10^{-1}$
-- $\lambda_5 = -1.70 \times 10^{-1}$
-
-with zero-mode contamination ratios all $\le 4 \times 10^{-14}$ (i.e.\ none of the five are spurious Goldstone modes). G3 acceptance gate **FAILED**; the candidate configuration is a saddle of Morse index $\ge 5$ in the symmetry-reduced subspace.
-
-**Robustness**: LOBPCG accuracy 1.5 (did not reach $10^{-5}$ tolerance), but $|\lambda_k| \in [0.17, 0.24]$ vastly exceed any plausible eigenvalue-correction. Asymmetry probe $1.24\times 10^{-5}$ confirms the Hessian is effectively symmetric. Sign verdict robust.
-
-**Regime-dependent stability**:
-- Shallow positive ($\mu^2 = +5\times 10^{-3}$, Math82-AddD anchor): BCC STABLE local minimum.
-- Deep negative ($\mu^2 = -0.7$, Math350 this entry): BCC SADDLE, Morse $\ge 5$.
-- Regime-transition $\mu^2_* \in (-0.7, +5 \times 10^{-3})$ undetermined.
-
-**Math349-AddA — User audit acknowledgment + re-prioritisation**:
-- (A) Math349 §5.4 Mechanism 4 (topological consistency): downgraded from "selection mechanism" to **self-consistency placeholder**. Wording explicitly relabelled.
-- (B) Math349 §8 Objection γ (cosmic isotropy → $S_h$ exclusion): downgraded from "DISMISSED" to **VALID-with-future-target**. The microscopic-to-cosmological RG flow has not been computed; the argument is F3 programme motivation, not exclusion theorem.
-- (C) Mechanism priority list re-organised: **M5 (true deep-regime ground state identification)** added as new top priority. M2 (linear stability) executed by Math350 with negative outcome (BCC = saddle, not BCC selection mechanism). M2/M3 deferred until M5 / M5a clarify regime structure.
-
-**Pillar 1 status revision**:
-- Shallow regime: **T4 STRONG EVIDENCE** retained (Math82-AddD).
-- Deep regime: **T0 REFUTED** (Math350 this entry).
-- Regime-transition $\mu^2_*$: **T1 OPEN**.
-- True deep-regime ground state: **T1 OPEN** (new mainline target M5).
-
-**Combined Math348 + Math349 + Math350 picture**: TECT mainline question shifts from "Is BCC the unique mean-field maximiser?" (refuted by Math348) to "What is the true ground state at deep $\mu^2$, and why does TECT downstream require BCC?" (Math350 + Math349-AddA). The cascading impact on 11 pillars is documented in Math349 with this AddA's revisions; Pillar 1 wording on `theory.js` Honest Limitations card upgraded to Limitation 4 covering both findings.
-
-**Files written**:
-- `Docs/math/TECT-Math350-Math292-G3-N32-DeepRegime-Saddle.tex.txt`
-- `Docs/math/TECT-Math349-AddA-User-Audit-Acknowledgment-and-Math350-Reprioritisation.tex.txt`
-- `Website/data/theory.js` (Honest Limitations card: Limitation 4 added; "Three" → "Four" updated)
-- `CHANGELOG.md` (this entry)
-
-**Self-adversarial review (CLAUDE.md §6.3.5(a))**:
-- Math350 §6: 3 concrete objections (LOBPCG accuracy, only 5 eigenvalues found, residual moderate) — all VALID-with-mitigation, sign verdict preserved.
-- Math349-AddA §3: 3 concrete objections (wording-only retraction, Math350 audit, M5 may return to BCC) — all VALID with informative outcomes either way.
-
-**Quantitative sanity checks (CLAUDE.md §6.3.4)**: Math350 §6 dimensional/magnitude/limit-case/sign-direction all PASS.
 
 ---
 
