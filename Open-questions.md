@@ -1,6 +1,6 @@
 # Open questions
 
-*Auto-synced 2026-05-15 UTC. 121 active, 8 archived. Newest first.*
+*Auto-synced 2026-05-15 UTC. 123 active, 8 archived. Newest first.*
 
 Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/OPEN-QUESTIONS.md)). Each active item also exists as an open GitHub Issue with prefix `[Q-...]`. Archived items have their issues closed.
 
@@ -8,6 +8,8 @@ Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysi
 
 | ID | Pillar | Tier | Summary |
 |---|---|---|---|
+| **Q-2026-05-15-Texture-DM-Alternative** | P11 | T2 | Are within-bubble textures (from $\pi_3 = \mathbb{Z}$) a viable Pillar 11.A alternative to walls? — **OPENED 2026-05-15 (Math409-AddD-AddC §9 follow-up)** |
+| **Q-2026-05-15-Wall-DM-Bias-Mechanism** | P11 | T3 | Can a TECT-natural bias mechanism allow walls to escape the wall-DM CMB constraint while saturating $\Omega_{\rm DM}$? — **CLOSED 2026-05-15 by Math409-AddD-AddC: REFUTED at factor 10^60** |
 | **Q-2026-05-15-Wall-DM-Bias-Mechanism** | P11 | T3 | Can a TECT-natural bias mechanism allow walls to escape the wall-DM CMB constraint while saturating $\Omega_{\rm DM}$? — **OPENED 2026-05-15 (Math409-AddD §8 objection 2)** |
 | **Q-2026-05-15-KZ-Applicability-Under-Reading-H** | — | — | Does the BCC order-disorder transition admit a non-equilibrium quench, or is Reading H reached adiabatically? — **CLOSED 2026-05-15 by Math409-AddD: Brazovskii weak first-order; KZ applies in bubble-nucleation form** |
 | **Q-2026-05-15-KZ-Applicability-Under-Reading-H** | P11 | — | Does the BCC order-disorder transition admit a non-equilibrium quench, or is Reading H reached adiabatically? — **OPENED 2026-05-15 (Math407-AddA binding decision 2; HIGHEST PRIORITY for Pillar 11)** |

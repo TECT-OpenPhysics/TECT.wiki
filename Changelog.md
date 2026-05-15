@@ -6,6 +6,253 @@ Full history: [`CHANGELOG.md`](https://github.com/TECT-OpenPhysics/TECT/blob/mai
 
 ---
 
+## [Theory/Patch] Math413-AddA + Math409-AddD-AddC — operator adversarial-review patches (π_2 contradiction fix + numerical canonicalization) — 2026-05-15
+
+
+**Theory tag**: `Patch-Math413-AddA-pi2-fix-and-Math409-AddD-AddC-canonicalize-2026-05-15`
+**Classification**: AUDIT-PATCH (no tier promotion; corrects internal contradictions and numerical inconsistencies caught by operator adversarial review).
+
+**Trigger**: Operator adversarial review 2026-05-15 of Math413/Math413-AddA + Math409-AddD-AddC. Two binding corrections required:
+
+(1) **Math413-AddA $\pi_2$ headline-vs-body contradiction**: original headline boxed "$\pi_0(V) \neq 0, \pi_1(V) \neq 0, \pi_2(V) \neq 0, \pi_3(V) \neq 0$" claiming all four defect classes topologically supported, but §2 calculation correctly derived "$\pi_2(V) = 0$ (bare)" and §8 obj 2 correctly identified junction-monopoles as geometric only. Internal contradiction → patched.
+
+(2) **Math409-AddD-AddC numerical canonicalization**: violation factor quoted as $10^{56}$, $10^{60}$, $10^{87}$ in different sections (initial draft / verify-script result / earlier unit-conversion attempt). Canonical value (verified by `Math409_AddD_AddC_wall_DM_constraint.py`): $10^{59.9}$. Older $10^{56}$ shorthand explicitly annotated as superseded.
+
+**Math413-AddA patch — 5 fixes**:
+- Headline boxed equation: "$\pi_2(V) \neq 0$" → "$\pi_2(V) = 0$ (bare)".
+- Defect-class summary: walls (inter-bubble orientation sectors) + strings ($\pi_1$) + textures ($\pi_3$) + monopoles NOT protected ($\pi_2 = 0$).
+- Within-bubble vacuum manifold $V = O(8)/O_h$ EXPLICITLY DISTINGUISHED from inter-bubble BCC-orientation discrete graph (where walls actually live).
+- Status header: "DEFECT TOPOLOGY ENUMERATED (T7 group-theoretic)" → "(T6 CONDITIONAL post-patch)".
+- §5 wording reaffirms junction-monopoles as geometric/non-protected.
+
+**Math413-AddA tier revision**: "Defect topology T7 CLOSED" → **T6 CONDITIONAL** (conditional on the patched within-vs-inter-bubble distinction now being canonical). Pillar 11 lever (i) status correctly described.
+
+**Math409-AddD-AddC patch — 4 numerical fixes + canonicalization paragraph**:
+- All instances of "$10^{56}$" → "$10^{60}$" or "$10^{59.9}$ (canonical)".
+- New §0 paragraph "Canonical numerical values (post operator adversarial review)" explicitly notes:
+  - Canonical violation factor: $10^{59.9}$ (verified by §6.3.8 script).
+  - Earlier draft mentions of $10^{56}$ and $10^{87}$ are SUPERSEDED.
+  - Qualitative conclusion (wall-DM REFUTED) is ROBUST to this $\sim 4$-order correction.
+- §6 status downgrade summary updated with verified factor.
+
+**Operator adversarial-review verdicts ACCEPTED**:
+- Math413: framework rule ACCEPTED, no tier promotion (already T2/T0/T1 splits per Math413-AddA self-adversarial review).
+- Math413-AddA bare Direction B: T0 REFUTED (already so per self-adversarial §8 obj 3).
+- Math413-AddA dressed Direction B: T2 CONJECTURE (already so).
+- Math409-AddD-AddC: strong negative result accepted. Wall-DM should be removed from dominant-DM candidate list. Texture-DM (Math409-AddD-AddD) is the next branch-killer.
+
+**Updated conservative scoreboard** (post-patch):
+| Item | Adversarial status |
+|---|---|
+| Math413 meta-principle | ACCEPT as framework rule, no tier promotion |
+| Direction A | T2 |
+| Direction B bare fermions | T0 REFUTED |
+| Direction B dressed fermions | T2 CONJECTURE |
+| Direction C | T2 HIGH RISK |
+| Direction D / Reading H | adopted baseline |
+| Pillar 11 lever (i) | T6 CONDITIONAL (post-patch) |
+| Pillar 11.A dominant-DM (walls) | T1 OPEN (effectively REFUTED) |
+| Pillar 11.B subdominant relic | T4 conditional |
+| Texture-DM alternative (NEW) | T1/T2 OPEN (Math409-AddD-AddD queued) |
+
+**Files (atomic-write rule §3 + §11.5.2 absolute prohibition observed)**:
+- `Docs/math/TECT-Math413-AddA-Defect-Family-Enumeration-Soliton-Mass-Hierarchy-Gap.tex.txt` — 5 surgical fixes via `atomic_replace_in_file`.
+- `Docs/math/TECT-Math409-AddD-AddC-Wall-DM-Bias-Mechanism-REFUTED.tex.txt` — 4 numerical fixes + canonical-paragraph insertion via `atomic_replace_in_file`.
+- `CHANGELOG.md` — this entry.
+- (pillar_status.json: no tier change; lever (i) tier label adjusted in next sync if needed.)
+
+**Process insight**: this is the **second operator adversarial-review patch round** of the day (Round 1 was Math407-AddA at noon-ish, downgrading Pillar 6 + reclassifying Math402 + Math406 cluster). Round 2 (this patch) downgrades Math413-AddA topology claim + canonicalizes Math409-AddD-AddC numerics. Both rounds caught issues that internal §6.3.5(a) self-adversarial review *had partially addressed* (Math413-AddA §8 obj 2 partially flagged the $\pi_2$ contradiction; Math409-AddD-AddC §6.3.8 verify script caught the $10^{56}$ vs $10^{60}$ but text was not fully canonicalized). External operator review remains binding even with §6.3.5(a) + §6.3.8 internal rules — the rules catch more than before but not everything.
+
+**Next mainline (per operator priority list)**:
+1. (DONE this patch) Math413-AddA + Math409-AddD-AddC patches.
+2. Math409-AddD-AddD: texture-DM evaluation (Pillar 11.A last rescue).
+3. Math413-AddA-AddA: Higgs-cascade fermion-dressing mechanism (Direction B survival).
+
+**Cross-references**: Math413, Math413-AddA, Math409-AddD-AddC, Math407-AddA (Round-1 audit precedent), POSTMORTEM §8.4 (write-time self-adversarial review — partially worked but not exhaustive).
+
+---
+
+---
+
+## [Theory/Negative-Result] Math409-AddD-AddC — TECT-natural wall-DM bias mechanism: wall-DM REFUTED at factor 10^60 (FMP CMB constraint); Pillar 11.A T2 → T1 OPEN downgrade — 2026-05-15
+
+
+**Theory tag**: `Math409-AddD-AddC-Wall-DM-Bias-REFUTED-2026-05-15`
+**Classification**: THEORY-NEGATIVE-RESULT (Pillar 11.A wall-DM hypothesis REFUTED; T2 → T1 OPEN downgrade).
+
+**Trigger**: Q-2026-05-15-Wall-DM-Bias-Mechanism Active OQ resolution per operator directive 2026-05-15. Operator Math407-AddA Round-2 audit foresaw this outcome (binding decision 3: Hawking-evaporation hidden cost foregrounded).
+
+**Quantitative result**:
+- Friedland-Murayama-Perelstein 2003 wall-DM CMB constraint (translated to natural units): $\Omega_{\rm wall} \cdot \sigma_{\rm wall} \lesssim 5.4 \times 10^{-5}$ GeV$^3$.
+- TECT canonical wall network: $\Omega_{\rm wall} \cdot \sigma_{\rm wall} \approx 4.4 \times 10^{55}$ GeV$^3$.
+- **Constraint violation factor: $10^{60}$** (verified by `Math409_AddD_AddC_wall_DM_constraint.py`).
+
+**Three bias mechanisms evaluated**:
+
+| Mechanism | Tier | Required parameter | TECT-naturalness |
+|---|---|---|---|
+| (a) cubic-sym-breaking | T1 OPEN | $\epsilon_{\rm bias} \sim 10^{-93}$ GeV$^{-1}$, $\rho_{\rm bias} \sim 10^{31}$ above $\Lambda$ | Severe fine-tuning; no derivation |
+| (b) inflation dilution | T0 REFUTED | Walls re-dominate at late times after inflation | Not a bias |
+| (c) sector coupling to LRSM $W_R$ | T2 CONJECTURE | $g_{\rm wall-WR} \sim 10^{-13.5}$ (vs $g_{\rm EW} \sim 0.65$) | Extreme fine-tuning |
+
+**None reaches T3 PROOF SKETCH.**
+
+**Pillar 11 status revision**:
+- **11.A (TECT walls = dominant DM)**: T2 → **T1 OPEN** (downgrade — wall-DM REFUTED).
+- **11.B (subdominant relic + bulk DM from $\nu_R$)**: T4 UNCHANGED.
+- pillar_status.json: `tier` field changed `T4|T2-split` → `T4|T1-split`.
+
+**§6.3.8 self-test SUCCESS — caught two unit-conversion errors in initial draft**:
+- Initial Math note quoted "factor 10^56 violation" — verify script shows actual $10^{60}$ (4-order error).
+- Initial Math note quoted "$\epsilon_{\rm bias} \sim 10^{-156}$ GeV$^{-1}$" — verify script shows $10^{-93}$ (63-order error from compounding unit-conversion mistakes).
+- Both corrected in same commit. **The §6.3.8 binding rule (CLAUDE.md NEW 2026-05-15) caught these errors at write-time, before any external review or downstream Math note depended on the wrong values.**
+
+**OPEN-QUESTIONS update**:
+- Q-2026-05-15-Wall-DM-Bias-Mechanism **CLOSED** (verdict: REFUTED at $10^{60}$).
+- Q-2026-05-15-Texture-DM-Alternative **OPENED** (NEW): are within-bubble textures ($\pi_3 = \mathbb{Z}$, Math413-AddA §2) a viable alternative to walls? Math409-AddD-AddD queued.
+
+**Section structure** (CLAUDE.md §6.3.1, §6.3.4, §6.3.5(a) all observed): §0 Headline + verdict + reasons; §1 FMP bound translation; §2 Mechanism (a) cubic-sym-breaking with $\epsilon_{\rm bias}$ derivation; §3 Mechanism (b) inflation as REFUTED bias; §4 Mechanism (c) sector coupling with $g$ derivation; §5 Combined verdict; §6 Status downgrade rationale; §7 Devil's-advocate (3 obj, including gauge-induced bias is OPPOSITE problem); §8 Quantitative sanity checks (5 sub-checks all PASS); §9 Self-adversarial review (3 obj including texture-DM rescue path); §10 Verdict + 2 new follow-ups + Q-CLOSED + Q-OPENED; §11 Cross-references.
+
+**Files (atomic-write rule §3 + §11.5.2 absolute prohibition observed; Edit/Write tools NOT used)**:
+- `Docs/math/TECT-Math409-AddD-AddC-Wall-DM-Bias-Mechanism-REFUTED.tex.txt` (NEW, 279 lines, 26 KB)
+- `Codes/supplementary/Math409_AddD_AddC_wall_DM_constraint.py` (NEW, 244 lines, 9.9 KB) — §6.3.8 reproducible verification
+- `Runs/math/Math409-AddD-AddC/cascade_verification.json` (NEW) — per-claim JSON artefact
+- `Codes/config/pillar_status.json` — Pillar 11 entry: tier `T4|T2-split` → `T4|T1-split`; Math409-AddD-AddC added
+- `Docs/status/OPEN-QUESTIONS.md` — Q-Wall-DM-Bias CLOSED + Q-Texture-DM-Alternative OPENED
+- `CHANGELOG.md` — this entry.
+
+**Process insight (POSTMORTEM §8.4 + §8.6 dual application)**:
+- §8.4 write-time self-adversarial review: §9 obj 3 raised "are textures the alternative?" → flagged Math409-AddD-AddD as new follow-up before this AddC was committed.
+- §8.6 write-time numerical verification: §6.3.8 verify script caught two unit-conversion errors (factor 10^56 → 10^60, $\epsilon \sim 10^{-156}$ → $10^{-93}$) before commit. The 63-order error in $\epsilon_{\rm bias}$ would have made the Math note's "severe fine-tuning" claim look impossibly extreme; the corrected value is severely fine-tuned but still within physically-discussable parameter space.
+
+**New follow-ups queued**:
+- **Math409-AddD-AddD**: texture-DM alternative as Pillar 11.A rescue (Q-2026-05-15-Texture-DM-Alternative resolution).
+- **Math409-AddD-AddE**: TECT-specific exotic bias mechanism enumeration (topological-anomaly-induced, 4D Chern-Simons coupling) — last chance for walls.
+
+**Cross-references**: Math407-AddA Round-2 audit (foresight CONFIRMED), Math409-AddD §3-§4 (wall identification), Math409-AddD §8 obj 2 (CMB constraint flagged, here operationalised), Math413-AddA §2 (homotopy supporting texture rescue path), Friedland-Murayama-Perelstein 2003 PRD 67 043519, Zel'dovich-Kobzarev-Okun 1974 JETP 40 1, Vilenkin-Shellard 1994.
+
+---
+
+---
+
+## [Theory] Math413-AddA (= Math409-AddC merged) — Defect-family homotopy enumeration + soliton mass scales: Direction B gate F-B reveals 17-order gap to SM fermion masses; bare Direction B REFUTED — 2026-05-15
+
+
+**Theory tag**: `Math413-AddA-Defect-Family-Enumeration-Soliton-Mass-Hierarchy-Gap-2026-05-15`
+**Classification**: THEORY-NEGATIVE-RESULT-PARTIAL (Pillar 11 lever (i) CLOSED at topology; Direction B bare REFUTED; Direction B-with-dressing T2 CONJECTURE).
+
+**Trigger**: Operator directive 2026-05-15 to merge Math409-AddC (Pillar 11 lever (i) defect-type classification) + Math413-AddA (Direction B gate F-B). Both depend on identical $\pi_n(O(8)/H_{BCC})$ homotopy computation.
+
+**Three results**:
+
+(1) **Vacuum manifold homotopy CLOSED** (T7 group-theoretic):
+- $\dim(V) = \dim(O(8)) - \dim(O_h) = 28 - 0 = 28$
+- $\pi_0(V) \supseteq \mathbb{Z}_2 \times \mathbb{Z}_2$ → walls TOPOLOGICALLY PROTECTED
+- $\pi_1(V) \supseteq \mathbb{Z}_2$ → cosmic strings TOPOLOGICALLY PROTECTED
+- $\pi_2(V) = 0$ (bare) → monopoles NOT TOPOLOGICALLY PROTECTED (junction-monopoles geometric only, may not survive cosmological evolution)
+- $\pi_3(V) = \mathbb{Z}$ → textures TOPOLOGICALLY PROTECTED (Hopf instanton stable)
+
+This CONFIRMS Math409-AddD §4 dominant-defect-type identification (walls between BCC orientation bubbles). Pillar 11 lever (i) CLOSED.
+
+(2) **Bare soliton mass scales** (T7 dimensional, all Planck-scale):
+| Family | $f_X$ | $M_X$ (GeV) |
+|---|---|---|
+| wall | 1 | $3.86 \times 10^{19}$ |
+| string | $\pi$ | $1.21 \times 10^{20}$ |
+| monopole | $4\pi/3$ | $1.62 \times 10^{20}$ |
+| texture | $\sim 100$ | $3.86 \times 10^{21}$ |
+
+All families $\sim M_{\rm Pl}/\sqrt{\lambda_{\rm eff}} \cdot f_X$, super-Planckian within $O(100)$.
+
+(3) **Direction B gate F-B BARE REFUTED**:
+- SM fermion span: $m_e = 5.11 \times 10^{-4}$ GeV → $m_t = 173$ GeV (5.5 orders within EW scale)
+- Planck-to-top gap: $M_{\rm Pl}/m_t = 7.06 \times 10^{16}$ (17 orders)
+- Bare ``SM fermion = TECT soliton'' identification: 17-order numerical mismatch — REFUTED
+- LRSM cascade dressing (v_R ~ 10^14, v_EW ~ 246): combined factor $10^{-16.7}$ matches gap within order, but dressing mechanism not supplied (Math408 LRSM gives gauge-boson masses, NOT Yukawa values). T2 CONJECTURE only.
+
+**Math413 Direction B verdict revised** (post-self-adversarial review §8 obj 3):
+- BARE: T0 REFUTED (17-order gap, no plausibility)
+- with Higgs-cascade dressing: T2 CONJECTURE
+- with Frogatt-Nielsen flavour symmetry: T1 OPEN
+- with wave-function mixing: T2 CONJECTURE (extreme fine-tuning $\theta_{\rm mix} \sim 10^{-8.5}$)
+
+**Pillar 11.A status**: T2 UNCHANGED. Topology closure does not advance dominant-DM claim because (a) wall-DM CMB constraint open (Q-2026-05-15-Wall-DM-Bias), (b) Hawking-stability open (Q-2026-05-15-Pillar-11-Hawking-Stability), (c) inflation-dilution open. **Pillar 6 T4 UNCHANGED**.
+
+**Section structure** (CLAUDE.md §6.3.1, §6.3.4, §6.3.5(a) all observed): §0 Headline; §1 Setup ($O(8)$ + $H_{\rm BCC}$); §2 Homotopy via long exact sequence; §3 Soliton mass scales; §4 Direction B gate F-B + SM hierarchy + LRSM cascade analysis; §5 Pillar 11 lever (i) status; §6 Devil's-advocate (3 obj); §7 Quantitative sanity checks (5 sub-checks all PASS); §8 Self-adversarial review (3 obj — most consequential REVISES Direction B verdict to T0/T2 split); §9 Verdict + 2 new follow-ups; §10 Cross-references.
+
+**Files (atomic-write rule §3 + §11.5.2 absolute prohibition observed; Edit/Write tools NOT used)**:
+- `Docs/math/TECT-Math413-AddA-Defect-Family-Enumeration-Soliton-Mass-Hierarchy-Gap.tex.txt` (NEW, 296 lines, 27.5 KB)
+- `Codes/supplementary/Math413_AddA_defect_enumeration.py` (NEW, 247 lines, 9.0 KB) — §6.3.8 reproducible verification
+- `Runs/math/Math413-AddA/cascade_verification.json` (NEW) — per-claim JSON artefact
+- `Codes/config/pillar_status.json` — Pillar 11 entry: Math413-AddA added; tier UNCHANGED
+- `CHANGELOG.md` — this entry.
+
+**§6.3.8 self-test caught**: all 6 verification blocks PASS on first run. SM fermion hierarchy span verified at 5.53 orders; Planck-to-EW gap at 16.85 orders; LRSM combined reduction at $10^{-16.7}$ — three independent numerical claims cross-validated.
+
+**Process insight (POSTMORTEM §8.4)**: Math413-AddA's §8 self-adversarial review caught and REVISED Math413's earlier Direction B verdict (T3 ⊕ T2 → T0 BARE / T2 with-dressing) BEFORE this Math note left the author's desk. Operator audit not required for this revision; §8.4 write-time hostile review functioned as designed (parallel to Math409-AddD §8 obj 2 self-correction).
+
+**New follow-ups queued**:
+- **Math413-AddA-AddA**: explicit Higgs-cascade fermion-dressing mechanism (does Math408 LRSM cascade actually map TECT solitons to SM fermions with correct hierarchy?)
+- **Math413-AddB**: Frogatt-Nielsen flavour-symmetry investigation (does TECT admit hidden flavour structure for $\epsilon^n$ powers?)
+
+**Cross-references**: Math401 (Reading H), Math404 (Planck anchor), Math408 §5 (LRSM cascade), Math409-AddD §3-§4 (bubble + wall identification), Math413 (meta-principle, Direction B verdict revised here), Skyrme 1962, 't Hooft 1974, Polyakov 1974, Frogatt-Nielsen 1979, PDG 2024.
+
+---
+
+---
+
+## [Theory/Meta] Math413 — Ontological wildness vs predictive strictness: meta-principle for post-Reading-H TECT framework; 4 candidate ontology directions with binding falsification gates — 2026-05-15
+
+
+**Theory tag**: `Math413-Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle-2026-05-15`
+**Classification**: FRAMEWORK META-NOTE (binding rule, no tier change).
+
+**Trigger**: Operator framework-level reflection 2026-05-15 post-publish-success, articulating four candidate ontological directions Reading H opens up: (A) space-matter unification, (B) mass = dissolution resistance, (C) gravity = measurement-standard renormalisation, (D) vacuum = "ordered disorder" Brazovskii-class shell-correlated medium. Meta-conclusion: *"WILD IN ONTOLOGY, STRICT IN PREDICTIONS"* (존재론은 기이해도 되고, 예측은 엄격해야 한다).
+
+**Binding meta-principle (NEW from 2026-05-15)**: any ontological extension of TECT is admissible iff it satisfies all four conditions:
+1. **Mathematical content** — formulated as explicit modification of effective action (not pure verbal speculation).
+2. **Low-energy reproduction** — SM + GR observed precision: $\Delta c/c < 10^{-19}$, gauge boson masses to MeV, PPN $eta-1, \gamma-1 < 10^{-5}$, CMB $\Delta T/T < 10^{-5}$, electroweak precision tests.
+3. **Pre-registered falsifiable prediction** — at least one beyond standard SM + GR + ΛCDM, accessible within ~10 yr experimental horizon.
+4. **No silent gate violation** — must not silently violate F1-F4 Pillar 6, G1-G4 Pillar 11, F-A through F-D, or any future binding gate.
+
+**Per-direction verdict**:
+- **A (space-matter unification)**: T2 CONJECTURE; gate F-A = cosmological isotropy of CMB to $10^{-5}$ → Math409-AddD-AddA queued.
+- **B (mass as dissolution resistance)**: T3 PROOF SKETCH (gauge bosons via Math408 LRSM cascade) ⊕ T2 CONJECTURE (fermions via defect enumeration); gate F-B = SM fermion mass hierarchy reproduction → Math413-AddA queued.
+- **C (gravity as measurement-standard renormalisation)**: T2 CONJECTURE with HIGH RISK; gate F-C = exact Lorentz invariance in continuum limit despite elastic-medium ontology → Math110-AddG extension + Math414 queued.
+- **D (vacuum as "ordered disorder")**: ALREADY ADOPTED (Math401 baseline); gate F-D = Math400-AddE-AddA two-loop check (queued, expected PASS).
+
+**Cross-framework leverage**:
+| Direction | Pillars advanced | Largest single closure |
+|---|---|---|
+| A | P5, P6, P9 | Cosmological isotropy puzzle |
+| B | P6, P11 | SM fermion mass hierarchy |
+| C | P5, P9, P10 | Pillar 9 + 10 simultaneous (most ambitious; most prone to F-C falsification) |
+| D | All 11 (foundational) | (already adopted) |
+
+**Section structure** (CLAUDE.md §6.3.1 + §6.3.5(a) observed): §0 Headline + meta-principle box; §1 Reading H baseline; §2-§5 four-direction analysis with mathematical viability + scoreboard compatibility + falsification gate per direction; §6 binding meta-principle (4 numbered conditions); §7 cross-framework compatibility table; §8 devil's-advocate (3 obj); §9 self-adversarial review (3 concrete obj including Math414 Brans-Dicke $\omega_{BD}$ extraction trigger); §10 verdict + 2 new follow-ups queued; §11 cross-references (Volovik, Wen, Padmanabhan, Verlinde, Brazovskii, Brans-Dicke).
+
+**Files (atomic-write rule §3 observed; §11.5.2 absolute prohibition compliance — Edit/Write tools NOT used)**:
+- `Docs/math/TECT-Math413-Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle.tex.txt` (NEW, 306 lines, 28.6 KB)
+- `CHANGELOG.md` — this entry.
+
+**§6.3.8 exception applies**: Math413 contains no concrete numerical claims (only meta-principle articulation + per-direction qualitative falsification paths). Pure analytical / framework statement; no `cascade_verification.py` script required per §6.3.8 acceptable exceptions clause.
+
+**Process self-application**: Math413 itself is audited against its own meta-principle:
+- Condition 1 (mathematical content): YES — four directions each carry explicit formal targets (homotopy groups, soliton mass formula, elastic-modulus identity, Brazovskii Hartree gap).
+- Condition 2 (low-energy reproduction): meta-principle — does not propose specific predictions itself; defers to per-direction Math notes (Math409-AddD-AddA, Math413-AddA, Math414, Math400-AddE-AddA).
+- Condition 3 (pre-registered falsification): YES — F-A, F-B, F-C, F-D all explicit.
+- Condition 4 (no silent gate violation): YES — Direction C explicitly flags F1-F4 and G1-G4 as binding constraints; Math414 added precisely to test C's potential gate violation (Brans-Dicke $\omega_{BD}$).
+
+**New follow-ups queued**:
+- **Math413-AddA**: defect-family enumeration via $\pi_n(O(8)/H_{BCC})$ + Brazovskii bubble interfaces $	o$ candidate fermion mass hierarchy reproduction (gate F-B).
+- **Math414**: Brans-Dicke parameter $\omega_{BD}^{TECT}$ extraction from condensate elastic response (Direction C compatibility test, Cassini bound $\omega_{BD} > 40000$).
+
+**Cross-references**: Math401 (Reading H), Math110 (Pillar 9 derivation), Math408 (Direction B reference), Math409-AddD (Direction D foundation), Math394 (Direction A path-III sketch), Volovik 2003, Wen 2010, Padmanabhan 2010, Verlinde 2017, Brazovskii 1975, Brans-Dicke 1961.
+
+---
+
+---
+
 ## [Infrastructure] tect publish — integrated cascade phase (Wiki + Issues + README sync) as default; -SkipCascade opt-out — 2026-05-15
 
 
@@ -2519,231 +2766,6 @@ with locked $(\mu^2,\lambda,\gamma,Y,Z,q_0)=(+0.005\text{ or }+0.26,-0.43,+1.62,
 **Quantitative sanity check (CLAUDE.md §6.3.4)**: 16 atomic edits via safe_write; root file count 8→5; mirror exclude 0→3 active; ROADMAP 143 lines; verify_website 0/0 — 5/5 PASS.
 
 **Pillar status**: unchanged.
-
----
-
----
-
-## [Infrastructure + Policy] Math353-AddA: Snapshot v2.1 fix (CMD 8191-char limit) + Phase B/C inventory gap closure — 2026-05-07
-
-
-**Theory tag**: `Math353-AddA-Snapshot-v2.1-Fix-and-Phase-B-C-Inventory-2026-05-07`
-**Type**: Addendum to Math353 (CLAUDE.md §4.3 Addendum-A convention).
-**Triggers**: (a) operator's snapshot.ps1 invocation failed at step 5/8 with `명령줄이 너무 깁니다` (Windows CMD 8191-char argument-list limit) when the auto-regen produced ~60 changed files; (b) prior-session latter-half discussion of root-orphan cleanup, README rewrite scope, internal-ops policy mirror-exclusion was not enumerated in parent Math353 plan; (c) NUL-byte padding defect (§11.5 Edit/Write artefact) found in 8 Website/data/*.js files during pre-commit verify, all repaired in this commit.
-
-**Snapshot v2.1 patches** (this commit):
-- `Codes/scripts/sandbox_commit.sh` (v2.1): argument parser extended to accept `--files-from <listfile>` in addition to inline positional arguments. CRLF preserved (138→154 line-ending count = +16 new lines). Backward-compatible with existing callers.
-- `Codes/scripts/snapshot.ps1` (v2.1): step 5/8 commit-step rewritten to write file list and message to `$env:TEMP\snapshot_*_<stamp>.txt`, then invoke `bash Codes/scripts/sandbox_commit.sh -F "<msgfile>" --files-from "<listfile>"`. CMD command line bounded by two short paths (~120 chars) regardless of file count. `try/finally` cleanup of temp files preserved across both success and failure paths. CRLF preserved (609→619 = +10 new lines).
-- AST/safe-write verification PASS on both files; `grep --files-from` returns 2 occurrences each (parser + caller).
-
-**NUL-padding sweep** (this commit): Website/data/{code-old,code,history,records}.js + Website/data/_archive/history-page-{002,004,005,007}.js had a total of 2,137 NUL bytes accumulated from prior Edit/Write tool truncation events; all 8 files repaired via safe_write with content preserved (TECT_<NAME> markers verified intact). verify_website.py now exits 0/0.
-
-**Phase B/C inventory gap closure** (this commit):
-- New steps **B-ι** (snapshot fix above), **B-κ** (root orphan cleanup: Backup/, outputs/, .tmp.driveupload/ mirror-exclude; TECT_Covers.png + TECT_Profile.png + TECT_Profile_S.png relocate to Website/assets/branding/; code/ delete-if-present check), **B-λ** (Codes/pde/continuation_mu2_v25.old.v2.6.6.py + v24_thresholds.py git-tag retire), **B-μ** (activate mirror.json::exclude_from_mirror.active_v1_0 with the 3 v1_1_candidates: POSTMORTEM_RECURRENCE_POLICY.md, GITHUB_FIRST_PUSH_RUNBOOK.md, PHASE_8_TO_14_PLAN.md).
-- Phase C step **C-β** scope detailed: root README.md rewrite (operator authors per CLAUDE.md §9) — 7 required sections enumerated (one-line desc, scoreboard summary, 5-line pipeline, repo layout, citation, license, contact). Forbidden-phrase list added (per §15.6 rule #6).
-- Phase C steps **C-α** specifics (Pages folder=`Github/site/`, .nojekyll preservation, relative-path verification) and **C-ε** (per-page provenance footer auto-emission).
-
-**Operator retry path** (post-this-commit):
-```powershell
-.\Codes\scripts\snapshot.ps1 -Message "Math353-AddA: snapshot v2.1 fix + Phase B/C inventory gap closure"
-```
-Step 5/8 now succeeds regardless of file-count.
-
-**Files written**:
-- `Docs/math/TECT-Math353-AddA-Snapshot-v2.1-Fix-and-Phase-B-C-Inventory.tex.txt` (new, 222 lines, ACCEPTED).
-- `Codes/scripts/snapshot.ps1` (v2.1 patch).
-- `Codes/scripts/sandbox_commit.sh` (v2.1 patch).
-- 8× Website/data/*.js (NUL padding stripped).
-- `CHANGELOG.md` (this entry).
-
-**Self-adversarial review (CLAUDE.md §6.3.5(a))**: Math353-AddA §9 — 3 concrete objections all addressed (1 DISMISSED + 2 VALID-WITH-MITIGATION).
-
-**Quantitative sanity check (CLAUDE.md §6.3.4)**: 4/4 PASS.
-
-**Pillar status**: unchanged.
-
----
-
----
-
-## [Infrastructure + Policy] Math353: Mirror-first restructure strategy framework + Phase B-revised B-α/β/γ executed — 2026-05-07
-
-
-**Theory tag**: `Math353-Mirror-First-Restructure-Strategy-Framework-2026-05-07`
-**R-tag**: n/a (operational + policy; no physics tier change)
-**Supersedes**: `REPO_RESTRUCTURE_ROADMAP.md` §2.1/§2.2/§2.3 (lowercase-rename plan); `Codes/scripts/migrate_to_lowercase_code.py` v1.1 (retired with header banner).
-
-**Operator directive (2026-05-07)**: local `Codes/`/`Docs/`/`Runs/`/`Website/` rename is unnecessary; the rename and content-path-rewrite happen at the `github_sync_curate.py` mirror boundary. `Github/site/` is the GitHub Pages serve target derived from local `Website/`. Local and public surfaces decouple cleanly.
-
-**5 design principles**:
-1. Local single source of truth — zero local rename, zero in-flight numerical-work disruption.
-2. Single mapping table — `Codes/config/mirror.json` v2 carries all rename + exclude + rewrite rules.
-3. Idempotent mirror — single Boolean toggle (`v0_compat_disable_renames`) reverts to v0.
-4. Path rewriting at the publish boundary — `.md`/`.tex.txt`/`.js`/`.html` whitelist; `.py` excluded.
-5. GitHub Pages serves `Github/site/` only.
-
-**Phase B-revised B-α/β/γ delivered in this commit**:
-
-- **B-α** (mirror.json v2 schema): added `schema_version: 2`, `v0_compat_disable_renames: true` (safe default), `directory_renames.rules` (5 prefix maps: `Codes`→`code`, `Docs/manual`→`code/manual`, `Docs`→`docs`, `Runs`→`code/runs`, `Website`→`site`), `content_path_rewrites` (4-extension whitelist + 5 negative-lookbehind regex rules), `page_serve_root.v2_post_cutover: site/`. Backward-compat `exclude_from_mirror.active_v1_0` preserved.
-
-- **B-β** (`github_sync_curate.py` v2 framework, additive): inserted Section C2 between auto-generated rendering and `def curate(...)`. New functions: `_load_mirror_v2_config`, `_apply_directory_rename` (longest-prefix-first; negative lookbehind blocks false-positive on `XCodes/` / `AB/Codes/`), `_apply_content_rewrites` (regex application by extension whitelist), `emit_v2_preview` (walk source roots, emit `Docs/status/mirror-rewrite-preview.log`). New CLI flag `--mirror-v2-preview`. New safety check in `curate()`: refuses to write Github/ if `v0_compat_disable_renames=false` until the B-δ cutover review (exit 9). Default v0 behaviour bit-identical preserved (toggle stays `true`).
-
-- **B-γ** (dry-run validation, in-process):
-  - 7/7 unit-test PASS for `_apply_directory_rename`: `Codes/pde/foo.py`→`code/pde/foo.py`, `Docs/manual/CODE_MANUAL.md`→`code/manual/CODE_MANUAL.md`, `Docs/math/Math1.tex.txt`→`docs/math/Math1.tex.txt`, `Runs/seeds/x.npy`→`code/runs/seeds/x.npy`, `Website/index.html`→`site/index.html`, plus negative cases `CodesBackup/x` and `CHANGELOG.md` correctly UNCHANGED.
-  - 7/7 unit-test PASS for `_apply_content_rewrites`: positive cases (citations, link refs, multiple matches in one line) PASS; negative cases (`AB/Codes/X`, `XCodes/foo`) correctly NOT rewritten (negative lookbehind `(?<![\w/])` blocks false-positive).
-  - Full v2 preview run: 2,635 files scanned, 2,635 renamed, 5,526 content rewrites, 0 unreadable. Output `Docs/status/mirror-rewrite-preview.log` (160 KB). Local `Github/` tree unchanged (no actual write).
-
-**Two-snapshot deprecation window**: `v0_compat_disable_renames: true` is the default in this commit. Operator reviews the dry-run preview log (`Docs/status/mirror-rewrite-preview.log`); flipping toggle to `false` (B-δ cutover) requires a follow-up commit with explicit operator authorisation. Local canonical tree never touched at any phase.
-
-**B-δ/ε/ζ/η/θ + Phase C deferred** to a follow-up session:
-- B-δ: snapshot.ps1 final wiring with toggle=false trial.
-- B-ε: `verify_website.py` v1.1 path-resolution check on rewritten paths.
-- B-ζ: root `site/` v0 scaffold removal (1982-byte README + .nojekyll).
-- B-η: final retirement of `migrate_to_lowercase_code.py` (banner already inserted in this commit; full removal deferred).
-- B-θ: REPO_RESTRUCTURE_ROADMAP.md v2 final rewrite (current commit only inserts SUPERSEDED-BY-Math353 markers in §2.1/§2.2/§2.3).
-- Phase C: GitHub Pages activation, README rewrite, BCC narrative softening, GitHub metadata refresh, per-page provenance footer.
-
-**Risk register acknowledgement**: 5 risks documented in Math353 §Risk register, each with mitigation. The §11.5 atomic-write discipline was triggered twice during this session (Edit-tool truncation observed at lines 1158 and 424 of two files); `safe_write.py` was used for repair both times; all final files passed AST + safe-write verification.
-
-**Files written**:
-- `Docs/math/TECT-Math353-Mirror-First-Restructure-Strategy-Framework.tex.txt` (new, 244 lines, ACCEPTED status).
-- `Docs/policy/REPO_RESTRUCTURE_ROADMAP.md` (§2.1/§2.2/§2.3 SUPERSEDED-BY-Math353 markers).
-- `Codes/scripts/migrate_to_lowercase_code.py` (header retirement banner; v1.1 logic retained for git history).
-- `Codes/config/mirror.json` (v1 → v2 schema; backward-compatible).
-- `Codes/tools/github_sync_curate.py` (1022 → 1211 lines; new Section C2 v2 framework + `--mirror-v2-preview` CLI + `curate()` v2-safety check).
-- `Docs/status/mirror-rewrite-preview.log` (dry-run output, 2640 lines).
-- `Website/data/math-notes.js` (auto-regenerated to include Math353).
-- `Website/assets/math/TECT-Math353-Mirror-First-Restructure-Strategy-Framework.tex.txt` (mirrored).
-- `Website/assets/manifest.json` (auto-regenerated).
-- `CHANGELOG.md` (this entry).
-
-**Pillar status**: unchanged. The mainline scientific next step (M5: Newton-Krylov continuation of `Sh` seed at $\mu^2=-0.7$) is unaffected; this commit closes the operational layer beneath the physics work.
-
-**Self-adversarial review (CLAUDE.md §6.3.5(a))**: Math353 §9 — 3 concrete objections (need for non-trivial code change, subtle rewrite-rule miss, external-clone usage). Dispositions: 2 VALID-WITH-MITIGATION + 1 DISMISSED-with-clarification. Documented in note.
-
-**Quantitative sanity check (CLAUDE.md §6.3.4)**: tree size 1.0×, 20 effective regex contexts, ~1000 files per snapshot operation count, single-Boolean reversibility, zero local-workflow disruption — 5/5 PASS.
-
-**End-to-end verification pre-commit**:
-- `verify_website.py`: errors=0, warnings=0.
-- `propagate_status.py --check`: OK (no drift).
-- v2 preview unit tests: 14/14 PASS.
-- AST parse on modified Python files: PASS.
-
----
-
----
-
-## [Infrastructure + Docs + Code] Math352: Status propagation pipeline + States→Status rename + Phase A automation closure — 2026-05-07
-
-
-**Theory tag**: `Math352-Status-Propagation-and-Tooling-Closure-2026-05-07`
-**R-tag**: n/a (operational tooling closure; no physics tier change)
-
-**Summary**: Installed an end-to-end status-propagation automation pipeline so that the canonical 11-pillar Stage-1 scoreboard (`Website/data/status.js`, hand-curated; mirrored from `Docs/status/TOE-FACT-SHEET.md`) automatically synchronises to every downstream tier-bearing artefact during snapshot. Renamed the operator-facing **States** page to **Status** site-wide for naming consistency with `STATUS-HISTORY.md`, `STATUS_NOMENCLATURE.md`, and the tool nomenclature. Backward-compatibility redirect at `states.html` preserved.
-
-**New tools** (Codes/tools/):
-- `propagate_status.py` v1.0 (~555 lines): single-source-of-truth dispatcher; renders status_pillar_tiers.js (full-file) + EVIDENCE-INDEX.md zone (anchor-marker bounded). Idempotent (timestamp-aware compare). Modes: `--check` / apply / `--init` / `--targets`.
-- `paper_status_impact.py` v1.0: cross-references STATUS-HISTORY.md entries against papers_math_dependencies.js reverse map; emits `Docs/status/paper-impact-report.md` flagging REVISION-REQUIRED papers (REFUTATION/DOWNGRADE classes); blocks snapshot via `--check` if non-empty.
-- `paper_need_assessment.py` v1.0: applies trigger-to-action mapping from `MATH_NOTE_AND_PAPER_DISCIPLINE.md` §2; appends "Suggested new papers" advisory section. Never blocks snapshot. AI does NOT auto-draft (CLAUDE.md §9).
-- `status_history_tracker.py` v1.0: verifies STATUS-HISTORY.md vs status.js scoreboard; modes `--check` / `--diff` / `--emit-stub`.
-
-**New policies** (Docs/policy/):
-- `STATUS_PROPAGATION_POLICY.md` (binding 2026-05-07): single-source-of-truth contract, page-coverage matrix, anchor-marker convention, audit log discipline, paper-impact gate, recurrence-protection guarantees.
-- `MATH_NOTE_AND_PAPER_DISCIPLINE.md` (binding 2026-05-07): paper genres (MAIN/AUX/TI/EPOCH), trigger-to-action mapping (T6→T0 ⇒ NEW_AUDIT_PAPER; T1→T7 ⇒ NEW_CONSOLIDATION_PAPER; etc.), naming conventions for new papers, manual-authorship rule restatement.
-- `REPO_RESTRUCTURE_ROADMAP.md` (planning, binding 2026-05-07): records deferred Phase B (repo tree restructure, code allowlist mirror, /site for GitHub Pages, old-code-via-git-tags) and Phase C (BCC narrative softening sweep, README rewrite, GitHub metadata refresh) work for next session.
-
-**Externalised configuration** (Codes/config/, v0 scaffolds):
-- `status_propagation_targets.json` — active (drives propagate_status.py).
-- `mirror.json` — scaffold for v1 github_sync_curate.py refactor.
-- `website_pages.json` — scaffold for v1 generate_website.py refactor.
-- `sweep_rules.json` — scaffold for v1 refine_continuum_language.py refactor.
-
-**States → Status rename** (site-wide):
-- `Website/data/states.js` → `Website/data/status.js`; `window.TECT_STATES` → `window.TECT_STATUS`; page title "States" → "Status".
-- `Website/states.html` → `Website/status.html` with 0-second meta-refresh redirect at the old URL (canonical `<link rel="canonical">` + JS fallback).
-- `Website/data/states_pillar_tiers.js` → `Website/data/status_pillar_tiers.js`; `window.TECT_STATES_TIERS` → `window.TECT_STATUS_TIERS`.
-- `Codes/tools/sync_toe_from_states.py` → `Codes/tools/sync_toe_from_status.py` (old name retained as deprecation forward).
-- Cross-references updated in: `Codes/scripts/snapshot.ps1`, `Codes/tools/{audit_website_freshness,generate_website,github_sync_curate}.py`, `Website/{toe,papers-pdf}.html`, `Website/data/{index,theory,results}.js`, `Website/data/_narrative/results_assessment.md`, `Docs/policy/{STATUS_NOMENCLATURE,WEBSITE_AUTO_SYNC,STATUS_PROPAGATION_POLICY}.md`, `CLAUDE.md`.
-- `verify_website.py` extended with sidecar-suffix and deprecation-stub recognition rules.
-
-**Snapshot pipeline integration**: three new steps in `Codes/scripts/snapshot.ps1` between extract-deps and audit-website-freshness — Step 2.5b propagate-status, Step 2.5c paper-status-impact, Step 2.5d paper-need-assessment.
-
-**End-to-end verification** (final pass, 2026-05-07T10:11Z):
-- `propagate_status.py --check`: exit 0 (no drift; status_pillar_tiers.js + EVIDENCE-INDEX.md in sync).
-- `paper_status_impact.py --check`: exit 0 (REVISION_REQUIRED=0).
-- `paper_need_assessment.py`: exit 0 (NEW_PAPER_RECS=1, advisory; identifies Math348 as NEW_AUDIT_PAPER recommendation).
-- `verify_website.py`: errors=0 warnings=0.
-- `status_history_tracker.py --check`: exit 0 (no drift; Pillar 1 latest entry within window).
-
-**Files written**:
-- `Docs/math/TECT-Math352-Status-Propagation-and-Tooling-Closure.tex.txt` (canonical Math note)
-- `Codes/tools/propagate_status.py`, `paper_status_impact.py`, `paper_need_assessment.py`, `status_history_tracker.py`
-- `Codes/tools/sync_toe_from_status.py` (renamed from sync_toe_from_states.py)
-- `Codes/config/status_propagation_targets.json`, `mirror.json`, `website_pages.json`, `sweep_rules.json`
-- `Docs/policy/STATUS_PROPAGATION_POLICY.md`, `MATH_NOTE_AND_PAPER_DISCIPLINE.md`, `REPO_RESTRUCTURE_ROADMAP.md`
-- `Docs/status/propagation-log.md` (audit log; first entry recorded)
-- `Docs/status/paper-impact-report.md` (auto-generated)
-- `Docs/status/EVIDENCE-INDEX.md` (PROP-AUTO zone added)
-- `Website/data/status.js`, `status_pillar_tiers.js`, `status.html` (renamed/updated)
-- `Website/data/states.js`, `states_pillar_tiers.js`, `states.html` (deprecation stubs / redirect)
-- `Website/data/{index,theory,results,site}.js`, `Website/{toe,papers-pdf}.html` (cross-reference updates)
-- `Codes/scripts/snapshot.ps1` (3 new step blocks)
-- `Codes/tools/verify_website.py` (sidecar + deprecation-stub recognition)
-- `CLAUDE.md` (cross-reference updated)
-- `Website/data/math-notes.js` (auto-regenerated to include Math352)
-- `Website/assets/manifest.json` (auto-regenerated)
-
-**Self-adversarial review (CLAUDE.md §6.3.5(a))**: Math352 §6 — 3 concrete objections (false negative via stale dep map, false positive via peripheral citation, rename SEO drift) all DISMISSED with explicit mitigations.
-
-**Quantitative sanity check (CLAUDE.md §6.3.4)**: N/A (operational tooling closure; tool correctness verified via end-to-end pipeline = zero errors / zero warnings).
-
-**Pillar status**: unchanged. The mainline scientific next step (M5: Newton-Krylov continuation of $S_h$ seed at $\mu^2=-0.7$) is unaffected; this commit closes the operational layer beneath the physics work.
-
----
-
----
-
-## [Negative Result] Math351 Phase 0 closure: Sh raw-ansatz non-comparable to BCC continuation — 2026-05-07
-
-
-**R-tag**: `R-2026-05-07-Math351-Sh-Raw-Ansatz-Non-Comparable`
-**Theory tag**: `Math351-Sh-Raw-Ansatz-Lanczos-Phase0-Closure-2026-05-07`
-
-**Verdict**: Three LOBPCG runs (BCC continuation residual 0.01 with $\lambda_{\min}=-0.237$; Sh raw N=32/L=16/A=0.408 residual 65.7 with $\lambda_{\min}=-0.429$; Sh raw N=16/L=18.47/A=0.05 residual 0.35 with $\lambda_{\min}=-0.674$) plus 24-variant (N, L, polarisation, A) residual scan establish that no raw Sh ansatz reaches BCC-continuation residual at any tested combination. Smallest achievable raw residual is 0.35, still 35× larger than BCC. **T6 PROVED** on the negative diagnostic itself.
-
-**Key findings**:
-- **Eigenvalues ≈ μ² discovery**: Run 3 spectrum cluster at -0.674 ≈ μ² = -0.7 confirms linear-regime triviality. Sh wavevectors fit critical shell almost exactly (gradient kernel ≈ 0); cubic stabilisation negligible at A=0.05 (would require A ≥ 0.74). Hessian eigenvalues therefore contain no information about saddle/minimum classification.
-- **Sh natural box length**: residual scan reveals Sh's natural axial period $2\pi/(q_0 \cdot 2h) \approx 15.4$ for $h=0.3$, distinct from BCC's natural period $2\pi/q_0 \approx 9.24$. New physical hypothesis pending formal Brazovskii free-energy derivation as M5b.
-- **L=9.235 (1 BCC period) is NOT optimal for Sh**: residual 6.53 (worse), confirming Sh and BCC have distinct length scales.
-
-**Phase 0 closure summary** (5 Math notes archived):
-- Math348 (Sh family Λ=540 counter-example)
-- Math349 (cascading 11-pillar impact analysis)
-- Math349-AddA (user-audit acknowledgment, Mechanism 4 downgrade, M5 priority)
-- Math350 (deep-regime BCC saddle verdict)
-- Math351 (Sh raw-ansatz non-comparable, this entry)
-
-**Pillar 1 status (cumulative)**:
-- Shallow regime ($\mu^2 \gtrsim 0$): T4 STRONG EVIDENCE retained (Math82-AddD).
-- Deep regime BCC stability: T0 REFUTED (Math350).
-- Sh family ground-state viability: T1 OPEN.
-- Sh natural box length differs from BCC: hypothesis pending formal derivation.
-
-**Mainline next-priority (M5)**: Newton-Krylov continuation of an Sh seed at $\mu^2 = -0.7$ to converged fixed point ($\|R\| \le 10^{-3}$), then Math292 G3 LOBPCG at converged point. Estimated cost: hours to half-day.
-
-**Alternative path (Pillar redirect)**: defer M5; redirect mainline to Pillar 4 sub-task 3, Pillar 6, or Pillar 11.
-
-**Files written**:
-- `Docs/math/TECT-Math351-Sh-Raw-Ansatz-Lanczos-Phase0-Closure.tex.txt`
-- `Codes/supplementary/emit_Sh_psi.py` (Sh psi generator)
-- `Codes/supplementary/scan_Sh_residual.py` (24-variant residual scanner)
-- 3 sidecar JSONs in `Runs/continuation/`
-- `Docs/status/STATUS-HISTORY.md` (entry 2026-05-07-04 added)
-- `CHANGELOG.md` (this entry)
-
-**Self-adversarial review (CLAUDE.md §6.3.5(a))**: 4 concrete objections (LOBPCG accuracy, residual gap, scan coverage, box-length hypothesis status); all addressed in Math351 §6 with VALID-with-mitigation or ACCEPTED dispositions.
-
-**Quantitative sanity check (CLAUDE.md §6.3.4)**: dimensional / magnitude / limit-case / sign / zero-mode-contamination all PASS in Math351 §6.
 
 ---
 

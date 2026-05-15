@@ -16,7 +16,7 @@
 | 8 | [[Pillar-8]] — Cosmological constant suppression | **T7** | PROVED |
 | 9 | [[Pillar-9]] — Newton G derivation | **T7** | PROVED |
 | 10 | [[Pillar-10]] — Planck constant origin | **T0+T2** | REFUTED (classical) + CONJECTURE (phase-transition) |
-| 11 | [[Pillar-11]] — Dark-sector phenomenology | **T4|T2-split** | SPLIT POST-MATH407-ADDA: Pillar 11.A (TECT defects = 100% DM, dominant claim) = T2 CONJECTURE; Pillar 11.B (TECT defects = subdominant relic + bulk DM from separate mechanism) = T4 STRONG EVIDENCE. The two claims are logically parallel, not nested: 11.A failure does not invalidate 11.B. Operator Round-2 audit (Math407-AddA) made the split binding because Math409 Path III's T4 strength was being absorbed into a verdict about the ambitious dominant-DM hypothesis, over-crediting the pillar. |
+| 11 | [[Pillar-11]] — Dark-sector phenomenology | **T4|T1-split** | SPLIT POST-MATH409-ADDD-ADDC (downgrade from T4|T2-split): Pillar 11.A (TECT walls = 100% DM) = T1 OPEN — wall-DM REFUTED by 10^60 factor violation of FMP 2003 CMB constraint; no plausible TECT-natural bias mechanism. Pillar 11.B (TECT defects = subdominant relic + bulk DM from nu_R via Math408 LRSM cascade) = T4 STRONG EVIDENCE UNCHANGED. Texture-DM alternative (Math409-AddD-AddD queued) may rescue 11.A or confirm REFUTATION. |
 
 ## Tier-promotion legend
 

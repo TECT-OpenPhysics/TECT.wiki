@@ -31,7 +31,7 @@ unresolved, **[[How-to-read]]** for the recommended reading order.
 8. **[[Pillar-8]]** — Cosmological constant suppression (T7)
 9. **[[Pillar-9]]** — Newton G derivation (T7)
 10. **[[Pillar-10]]** — Planck constant origin (T0+T2)
-11. **[[Pillar-11]]** — Dark-sector phenomenology (T4|T2-split)
+11. **[[Pillar-11]]** — Dark-sector phenomenology (T4|T1-split)
 
 ## Reading entry points
 

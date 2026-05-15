@@ -1,12 +1,15 @@
 # Math notes — chronological index
 
-*Auto-synced 2026-05-15 UTC. 557 notes total.*
+*Auto-synced 2026-05-15 UTC. 560 notes total.*
 
 Each entry links to the canonical source in `note/` (the public mirror of `Docs/math/`). The full content is at [TECT-OpenPhysics/TECT/tree/main/note](https://github.com/TECT-OpenPhysics/TECT/tree/main/note).
 
 | # | Slug | Source |
 |---|---|---|
+| Math413 | AddA-Defect-Family-Enumeration-Soliton-Mass-Hierarchy-Gap | [TECT-Math413-AddA-Defect-Family-Enumeration-Soliton-Mass-Hierarchy-Gap.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math413-AddA-Defect-Family-Enumeration-Soliton-Mass-Hierarchy-Gap.tex.txt) |
+| Math413 | Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle | [TECT-Math413-Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math413-Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle.tex.txt) |
 | Math409 | AddA-Horizon-Tempered-Defect-Mass-G4-PARTIAL | [TECT-Math409-AddA-Horizon-Tempered-Defect-Mass-G4-PARTIAL.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math409-AddA-Horizon-Tempered-Defect-Mass-G4-PARTIAL.tex.txt) |
+| Math409 | AddD-AddC-Wall-DM-Bias-Mechanism-REFUTED | [TECT-Math409-AddD-AddC-Wall-DM-Bias-Mechanism-REFUTED.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math409-AddD-AddC-Wall-DM-Bias-Mechanism-REFUTED.tex.txt) |
 | Math409 | AddD-KZ-Applicability-Under-Reading-H-Brazovskii-First-Order | [TECT-Math409-AddD-KZ-Applicability-Under-Reading-H-Brazovskii-First-Order.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math409-AddD-KZ-Applicability-Under-Reading-H-Brazovskii-First-Order.tex.txt) |
 | Math409 | Pillar11-KZ-Closure-Math404-Anchor-Three-Inflation-Pathways | [TECT-Math409-Pillar11-KZ-Closure-Math404-Anchor-Three-Inflation-Pathways.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math409-Pillar11-KZ-Closure-Math404-Anchor-Three-Inflation-Pathways.tex.txt) |
 | Math408 | Pillar6-Closure-Attempt-Oh-Decomp-Dynamical-Bridge-LRSM | [TECT-Math408-Pillar6-Closure-Attempt-Oh-Decomp-Dynamical-Bridge-LRSM.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math408-Pillar6-Closure-Attempt-Oh-Decomp-Dynamical-Bridge-LRSM.tex.txt) |
