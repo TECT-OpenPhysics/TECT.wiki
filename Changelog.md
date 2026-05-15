@@ -6,6 +6,131 @@ Full history: [`CHANGELOG.md`](https://github.com/TECT-OpenPhysics/TECT/blob/mai
 
 ---
 
+## [Infrastructure/Automation] STATUS-HISTORY auto-update infrastructure (3-layer: helper CLI + watchdog + tect subcommand) — 2026-05-15
+
+
+**Theory tag**: `Infrastructure-status-history-auto-update-3layer-2026-05-15`
+**Classification**: INFRASTRUCTURE-AUTOMATION (operator-driven; eliminates manual STATUS-HISTORY editing).
+
+**Trigger**: Operator request 2026-05-15 immediately after STATUS-HISTORY.md initial deployment: *"STATUS-HISTORY.md를 이론 상태 변화 시 자동으로 업데이트 할 수 있는 방법도 추가되어야 관리가 되잖아."* Manual editing of STATUS-HISTORY.md is error-prone — entries get missed, drift develops between pillar_status.json and the published history page. Solution: **3-layer automation** combining helper, watchdog, and orchestrator.
+
+**Three layers**:
+
+| Layer | Tool | Behaviour |
+|---|---|---|
+| **1 (write)** | `Codes/scripts/log_tier_change.py` + `tect tier-change` | One-line CLI to append entries with auto-section-management (creates new §N if today's date has no section, renumbers existing sections). |
+| **2 (detect)** | `Codes/scripts/detect_tier_change.py` + snapshot.ps1 step 0.7 | Pre-snapshot watchdog. Diffs current pillar_status.json vs git HEAD; warns (non-fatal) if any tier changes are NOT yet in STATUS-HISTORY.md. |
+| **3 (sync)** | `Codes/tools/generate_status_history.py` + snapshot.ps1 step 2.7 | Auto-rebuild Website/data/status-history.js from STATUS-HISTORY.md on every snapshot. Already in place from earlier today; this entry documents the integration. |
+
+**`log_tier_change.py` (NEW, 287 lines, 10.3 KB)**:
+- CLI with required args (`--pillar`, `--old`, `--new`, `--description`, `--reason`) + optional (`--notes`, `--changelog`, `--questions`, `--apply-to-pillar-status`, `--dry-run`, `--date`).
+- Validates tier syntax (T0..T7 + split syntax T4|T2 or T0+T2).
+- Builds entry per STATUS-HISTORY.md §6.3 schema.
+- Auto-finds today's section or creates new §N (renumbering existing sections).
+- Optional `--apply-to-pillar-status` updates pillar_status.json `tier` field in same call (handles split-pillars like 11.A → tier_split.A_dominant_DM_claim.tier).
+- Atomic write via `safe_write.atomic_write`.
+
+**`detect_tier_change.py` (NEW, 158 lines, 5.6 KB)**:
+- Reads current pillar_status.json + `git show HEAD:Codes/config/pillar_status.json`.
+- Diffs tiers per pillar + tier_split sub-pillars.
+- Cross-checks today's STATUS-HISTORY entries (regex `^### YYYY-MM-DD — Pillar X`).
+- Reports MISSING vs LOGGED for each detected change.
+- Prints suggested `log_tier_change.py` command for each missing entry.
+- Default: warning-only (exit 0). `--strict` makes it fatal.
+
+**`tect tier-change` subcommand (NEW in tect.ps1)**:
+- Added to ValidateSet + 9 new parameters (`-Pillar`, `-OldTier`, `-NewTier`, `-Description`, `-Reason`, `-SourceNotes`, `-ChangelogRef`, `-OpenQuestions`, `-ApplyToPillarStatus`).
+- Operator-friendly wrapper around `log_tier_change.py`.
+- Help text + example in tect.ps1 header.
+
+**snapshot.ps1 step 0.7 detect-tier-change (NEW)**:
+- Runs after step 0.5 integrity-check, before step 1 stamp.
+- Warning-only (does not abort snapshot); operator can run log_tier_change.py to fix drift.
+- Result captured in stepResults['detect-tier-change'] = PASS / WARN / DRY-RUN.
+
+**STATUS-HISTORY.md §6 workflow REWRITTEN**:
+- §6.1 Recommended one-line CLI (`tect tier-change`)
+- §6.2 Auto-detection watchdog (`detect_tier_change.py`)
+- §6.3 Manual fallback schema
+- §6.4 Auto-conversion to website (`generate_status_history.py`)
+- §6.5 Three-layer defence summary table
+
+**Files (atomic-write rule §3 + §11.5.2 absolute prohibition observed)**:
+- `Codes/scripts/log_tier_change.py` (NEW)
+- `Codes/scripts/detect_tier_change.py` (NEW)
+- `Codes/scripts/tect.ps1` — tier-change subcommand + 9 params + help text
+- `Codes/scripts/snapshot.ps1` — step 0.7 detect-tier-change inserted
+- `Docs/status/STATUS-HISTORY.md` — §6 rewritten with 3-layer workflow
+- `CHANGELOG.md` — this entry
+
+**Operator workflow** (post-deployment):
+```powershell
+# When a Pillar tier changes:
+.\Codes\scripts	ect.ps1 tier-change -Pillar 11.A -OldTier T2 -NewTier T1 `
+  -Description "wall-DM REFUTED" `
+  -Reason "Math409-AddD-AddC: 10^59.9 FMP factor violation" `
+  -SourceNotes "Math409-AddD-AddC" `
+  -ApplyToPillarStatus
+
+# Then publish (snapshot.ps1 step 0.7 will confirm no drift remaining):
+.\Codes\scripts	ect.ps1 publish -Message "..."
+```
+
+**Cross-references**: Math407-AddA Round-2 audit precedent (Pillar 11 SPLIT), Math409-AddD-AddC (T2→T1 example), POSTMORTEM §8.4 (write-time discipline), CLAUDE.md §3 (atomic-write rule extended to STATUS-HISTORY).
+
+---
+
+---
+
+## [Infrastructure/Website] Papers as-of-date metadata + STATUS-HISTORY page (operator request 2026-05-15) — 2026-05-15
+
+
+**Theory tag**: `Infrastructure-website-paper-asof-date-and-status-history-2026-05-15`
+**Classification**: INFRASTRUCTURE-WEBSITE-FEATURE (operator-driven UX improvement; no tier promotion).
+
+**Trigger**: Operator request 2026-05-15: (a) each Website Paper reflects state of theory on its writing date and is not continuously updated — readers need an as-of-date stamp so they know which scoreboard state applies to each paper; (b) the pillar tier scoreboard changes frequently — readers benefit from a chronological page showing every transition with reasons and supporting Math notes.
+
+**Two deliverables**:
+
+(1) **Paper as-of-date metadata + display** (Task #178):
+- `Codes/tools/publish_papers.py` — new `extract_as_of_date(tex_path)` function with priority chain: (i) `\date{YYYY-MM-DD}` LaTeX macro; (ii) `% As-of: YYYY-MM-DD` comment marker; (iii) `% Document-date:` / `% Written-on:` aliases; (iv) file mtime fallback. New `as_of_date` field added to each entry in `Website/data/papers_pdf_index.js`.
+- `Website/assets/js/papers-render.js` — `renderPaperCard()` now displays `📅 As of: YYYY-MM-DD` between title and description (with tooltip explaining "Paper reflects TECT state on this date; subsequent tier changes are tracked in the Status History page").
+- `Website/papers-papers.html` + `papers-auxiliary.html` + `papers-epochs.html` + `papers-top_impact.html` — new `.paper-card-asof` CSS class (subtle gray badge with left border).
+
+(2) **STATUS-HISTORY page** (Task #179):
+- `Docs/status/STATUS-HISTORY.md` (NEW, 123 lines, 7.9 KB) — canonical chronological record of every Pillar tier change. Initial population with 7 entries covering 2026-05-11 (Reading H adoption) through 2026-05-15 (Math407-AddA / Math408 / Math409-AddD-AddC cascade). Each entry: date, pillar, old→new tier, reason, source Math notes, CHANGELOG ref, optional OPEN-QUESTIONS refs. Schema documented in §6 with binding workflow for future entries.
+- `Codes/tools/generate_status_history.py` (NEW, 110 lines, 4.6 KB) — Markdown→JS auto-converter. Parses `### YYYY-MM-DD — descriptor` headers + bullet-list metadata. Emits `Website/data/status-history.js` with `window.TECT_STATUS_HISTORY` payload (schema `tect-status-history-v1`).
+- `Website/status-history.html` (NEW, 4.9 KB) — dedicated page with chronological table (date / pillar / tier-transition with description / reason+sources). Cross-styled with status.html palette.
+- `Website/status.html` — added cross-link banner at top: "📜 How did the scoreboard get here? See the Status History page".
+- `Codes/scripts/snapshot.ps1` — new step 2.7 `generate-status-history` invokes `generate_status_history.py` after `publish-papers`. Step is part of every snapshot from now on.
+
+**Files (atomic-write rule §3 + §11.5.2 absolute prohibition observed; Edit/Write tools NOT used)**:
+- `Codes/tools/publish_papers.py` — `extract_as_of_date()` + entry wiring.
+- `Codes/tools/generate_status_history.py` — NEW.
+- `Docs/status/STATUS-HISTORY.md` — NEW.
+- `Website/status-history.html` — NEW.
+- `Website/data/status-history.js` — auto-generated.
+- `Website/status.html` — cross-link banner.
+- `Website/papers-papers.html` + `papers-auxiliary.html` + `papers-epochs.html` + `papers-top_impact.html` — `.paper-card-asof` CSS.
+- `Website/assets/js/papers-render.js` — as_of_date display in renderPaperCard.
+- `Codes/scripts/snapshot.ps1` — step 2.7 added.
+- `CHANGELOG.md` — this entry.
+
+**Tested**: `python3 Codes/tools/generate_status_history.py` parses STATUS-HISTORY.md and emits valid JS (5354 chars). 7 entries detected (some require manual re-formatting per §6 schema in next pass). Atomic write integrity verified for all 11 modified files.
+
+**Behaviour change**: every future snapshot/publish cycle will:
+1. Auto-extract paper as-of-dates from TeX headers (publish_papers.py).
+2. Auto-generate Website/data/status-history.js from Docs/status/STATUS-HISTORY.md (snapshot.ps1 step 2.7).
+3. Display both on the public website.
+
+**Process**: when a Pillar tier changes, the operator MUST add an entry to Docs/status/STATUS-HISTORY.md in the same commit as pillar_status.json + Math note + CHANGELOG (per CLAUDE.md §3 atomic-write rule extended). The schema is documented in STATUS-HISTORY.md §6.
+
+**Cross-references**: Math407-AddA Round-2 audit (Pillar 11 SPLIT precedent), Math409-AddD-AddC (Pillar 11.A T2→T1 example), Math408 (Pillar 6 composite-tier example), CLAUDE.md §3 (atomic-write rule), POSTMORTEM §8.4 (write-time discipline).
+
+---
+
+---
+
 ## [Theory/Patch] Math413-AddA + Math409-AddD-AddC — operator adversarial-review patches (π_2 contradiction fix + numerical canonicalization) — 2026-05-15
 
 
@@ -2679,93 +2804,6 @@ with locked $(\mu^2,\lambda,\gamma,Y,Z,q_0)=(+0.005\text{ or }+0.26,-0.43,+1.62,
 **verify_website**: 0/0; **propagate_status**: OK no drift; **AST parse**: PASS (all modified Python files); **safe_write verify**: no defects.
 
 **Pillar status**: unchanged. v3 mirror is operational infrastructure; no physics-tier delta.
-
----
-
----
-
-## [Infrastructure + Policy] Math353-AddC: B-ε path-resolution check + C-γ narrative sweep + C-β/δ documentation correction — 2026-05-08
-
-
-**Theory tag**: `Math353-AddC-Phase-B-Epsilon-and-C-Gamma-Plus-Documentation-Correction-2026-05-08`
-**Type**: Implementation report addendum (CLAUDE.md §4.3).
-**Trigger**: operator's directive 2026-05-08 post-AddB snapshot completion: GitHub Pages activation deferred; README + metadata are auto-managed (operator confirmed PAT permissions); the rest of the planned work to be processed.
-
-**Changes**:
-- **C-β/δ documentation correction**: Math353-AddA original "operator authors README" framing was incorrect. `Github/README.md` is auto-generated by `github_sync_curate.py::render_readme()` (line 345) on every snapshot from canonical sources (TOE-FACT-SHEET, CHANGELOG, Math notes). Operator only edits canonical sources; CLAUDE.md §9 manuscript discipline applies to `render_readme()` template-edit prose strings, not to the auto-generated artefact. Similarly C-δ (description + topics + homepage) auto-syncs via `github_sync_push.py::cmd_meta()` (line 584) at snapshot step 7/8 (`publish.ps1 step 5/5`) when operator PAT carries `Metadata:RW` + `Administration:W` (fine-grained) or `repo` (classic) scope. ROADMAP v2 C-β/δ rows updated to AUTO-MANAGED. Math353-AddA C-β subsection edited with correction paragraph at top, original retained for audit trail.
-- **B-ε implementation**: `verify_website.py` v1.1 with new check #9 `check_rewritten_paths_resolve()`. Walks every Markdown link `[text](path)`, HTML `href`/`src`/`data-src` attribute in `Github/*.md`/`*.html`/`*.tex.txt`; extracts cites; resolves against mirror tree; emits `[mirror-resolve]` errors for non-resolving cites (capped at 20 + summary). Gated on `mirror.json::v0_compat_disable_renames` toggle: no-op when `true` (default), activates when operator flips for B-δ cutover. AST parsed; safe_write verified. Step labels updated [1/8]→[1/9] etc. Pre 16,912 → post 21,296 bytes (+4,384).
-- **C-γ implementation (partial)**: `Codes/config/sweep_rules.json` v0 narrative-softening rules applied to `Website/data/_narrative/*.md` (27 files scanned) with math-mode masking (`$...$` and `$$...$$` regions replaced with sentinels before substitution, restored after). Result: 1 file modified (`papers_index.md`, 1 substitution `the lattice → the condensate`); 29 math regions masked without LaTeX corruption. Low residual count expected: most narrative softened post-Math348/350 in earlier sessions; sweep is now codified for future regression prevention. CLAUDE.md §7 forbidden-phrase audit pass not yet integrated (deferred to `narrative_audit.py` helper, Q-2026-05-08-Narrative-Audit-Helper).
-- **ROADMAP v2 status table**: 5 Phase C rows updated. C-α deferred per operator directive 2026-05-08; C-β/δ AUTO-MANAGED with PAT-scope requirement explicit; C-γ DEFERRED-PARTIALLY (codified, applied to narrative subset); C-ε DEFERRED with implementation hint (curate post-copy HTML rewrite + footer CSS + verifier check).
-
-**Items remaining DEFERRED** (not blocking):
-- B-δ cutover trial: 3 of 4 prerequisites met (mirror-rewrite-preview.log produced; B-ε verifier landed; v0_compat snapshot pass complete); only operator explicit authorisation pending. Recommended next-step: operator audits 50 head + 50 tail entries of `mirror-rewrite-preview.log`, then types "B-δ approve" to flip toggle.
-- C-ε per-page provenance footer: implementation hint in AddC §6.2; tracked as Q-2026-05-08-Provenance-Footer.
-- CLAUDE.md §7 forbidden-phrase narrative audit: tracked as Q-2026-05-08-Narrative-Audit-Helper.
-
-**Operator-only items remaining**:
-- C-α GitHub Pages activation (web UI, deferred per operator directive).
-
-**Files written**:
-- `Docs/math/TECT-Math353-AddC-Phase-B-Epsilon-and-C-Gamma.tex.txt` (new; ACCEPTED).
-- `Docs/math/TECT-Math353-AddA-*.tex.txt` (C-β subsection: correction paragraph inserted, original retained for audit).
-- `Docs/policy/REPO_RESTRUCTURE_ROADMAP.md` (Phase C status table rows updated).
-- `Codes/tools/verify_website.py` (v1.1 with check #9 path-resolution).
-- `Website/data/_narrative/papers_index.md` (1 substitution).
-- `CHANGELOG.md` (this entry).
-
-**Self-adversarial review (CLAUDE.md §6.3.5(a))**: AddC §10 — 3 concrete objections (B-ε untested under v0_compat=false; C-γ low residual; correction-with-original-retained pattern), all VALID-WITH-MITIGATION with explicit mitigations.
-
-**Quantitative sanity check (CLAUDE.md §6.3.4)**: 5 files modified + 1 new; verify_website.py +4,384 bytes; 27 narrative files scanned, 29 math regions masked without corruption; B-ε no-op verified; ROADMAP 4 of 5 Phase C rows accurate — 5/5 PASS.
-
-**Pillar status**: unchanged.
-
----
-
----
-
-## [Infrastructure + Policy] Math353-AddB: Phase B inventory cleanup (B-κ + B-μ + B-θ DONE; B-λ + B-η + B-ζ operator-handoff) — 2026-05-08
-
-
-**Theory tag**: `Math353-AddB-Phase-B-Implementation-Report-2026-05-08`
-**Type**: Implementation report addendum (CLAUDE.md §4.3).
-**Trigger**: operator's directive 2026-05-08 to "automatically progress through Phase C" after Math353-AddA r1-r7 snapshot pipeline first successful 8/8 completion.
-
-**Sandbox-completed (this commit)**:
-- **B-κ root orphan cleanup**: TECT_Covers.png + TECT_Profile.png + TECT_Profile_S.png moved from repo root (5.06 MB total) to `Website/assets/branding/`; `Website/data/site.js` references rewritten to `assets/branding/...`; `.gitignore` extended with `/Backup/`, `/outputs/`, `/code/` rules.
-- **B-μ mirror.json exclude activation**: 3 internal-ops policy files (POSTMORTEM_RECURRENCE_POLICY.md, GITHUB_FIRST_PUSH_RUNBOOK.md, PHASE_8_TO_14_PLAN.md) moved from `v1_1_candidates` to `active_v1_0`; `_activation_date` field added.
-- **B-θ ROADMAP v2 rewrite**: `Docs/policy/REPO_RESTRUCTURE_ROADMAP.md` fully rewritten as v2 binding from 2026-05-08; 143 lines, §1 Phase A complete + §2 Phase B-revised 12-step status table + §3 Phase C-revised + §4 operator handoff (verbatim PowerShell command list) + §5 cross-references.
-
-**Operator-handoff (sandbox NTFS-permission restricted)**:
-- **B-λ**: `git tag -a code-v2.6.6-continuation-mu2` + `git rm Codes/pde/continuation_mu2_v25.old.v2.6.6.py`; same pattern for `Codes/pde/v24_thresholds.py` (tag `code-v24-thresholds`).
-- **B-η**: `git tag -a migrate-to-lowercase-code-v1.1` + `git rm Codes/scripts/migrate_to_lowercase_code.py` (banner already inserted in r2).
-- **B-ζ**: `git rm site/.nojekyll site/README.md` + `Remove-Item -Recurse -Force site` (root v0 scaffold).
-- All three operations enumerated in ROADMAP v2 §4.1 with copy-pasteable PowerShell.
-
-**Deferred to dedicated follow-up sessions** (not blocking):
-- B-ε `verify_website.py` v1.1 path-resolution check (gated behind B-δ cutover).
-- B-δ cutover trial (`v0_compat_disable_renames: false` flip; gated behind B-ε + operator review of `mirror-rewrite-preview.log`).
-- C-γ BCC narrative softening sweep (requires math-mode masking; manual per-rule verification).
-- C-ε per-page provenance footer (auto-emit by `generate_website.py` extension).
-
-**Operator-only Phase C items** (web UI / authoring):
-- C-α GitHub Pages activation (Settings → Pages → folder=`/` pre-cutover or `/Github/site/` post-B-δ).
-- C-β root `README.md` rewrite per Math353-AddA §"C-β scope" 7-section spec (CLAUDE.md §9 manuscript discipline binds prose to operator).
-- C-δ GitHub repo description + topics refresh.
-
-**Files written**:
-- `Docs/math/TECT-Math353-AddB-Phase-B-Implementation-Report.tex.txt` (new; ACCEPTED).
-- `Docs/policy/REPO_RESTRUCTURE_ROADMAP.md` (v1→v2 full rewrite).
-- `Codes/config/mirror.json` (B-μ activation).
-- `.gitignore` (B-κ extension).
-- `Website/data/site.js` (B-κ PNG reference rewrite).
-- `Website/assets/branding/{TECT_Covers,TECT_Profile,TECT_Profile_S}.png` (B-κ moves).
-- `CHANGELOG.md` (this entry).
-
-**Self-adversarial review (CLAUDE.md §6.3.5(a))**: AddB §10 — 3 concrete objections (sandbox-restricted operations status; Phase C operator-action ratio; B-μ public-mirror diff explanation), all VALID-WITH-MITIGATION with explicit mitigations.
-
-**Quantitative sanity check (CLAUDE.md §6.3.4)**: 16 atomic edits via safe_write; root file count 8→5; mirror exclude 0→3 active; ROADMAP 143 lines; verify_website 0/0 — 5/5 PASS.
-
-**Pillar status**: unchanged.
 
 ---
 
