@@ -1,7 +1,7 @@
 # Pillar 6 — Gauge-group emergence
 
 **Tier**: T4 — STRONG EVIDENCE (Math406 Pathway B SO(4) identification REFUTED at the cubic algebraic level by Math408: 6-band decomposes as A_1g ⊕ E_g ⊕ T_2g, NOT T_1u ⊕ T_1g; only one 3-dim irrep present where adj(SO(4)) requires two independent 3-dim summands. Math408 contributes (i) closure of objection O1 at T7 group-theoretic level; (ii) T3 PROOF SKETCH of Stueckelberg dynamical bridge candidate (objection O2); (iii) T2 CONJECTURE of fluctuation-induced SO(4) emergence with pre-registered falsification gates F1-F4 (objection O3 conditionally resolved via LRSM Higgs cascade). Net Pillar 6: T4 ⊕ T3 ⊕ T2 hybrid; no T5/T6 promotion claimed.)  
-**Last sync**: 2026-05-15
+**Last sync**: 2026-05-19
 
 ## Statement
 

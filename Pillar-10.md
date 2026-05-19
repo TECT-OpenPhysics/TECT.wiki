@@ -1,7 +1,7 @@
 # Pillar 10 — Planck constant origin
 
 **Tier**: T0+T2 — REFUTED (classical) + CONJECTURE (phase-transition)  
-**Last sync**: 2026-05-15
+**Last sync**: 2026-05-19
 
 ## Statement
 

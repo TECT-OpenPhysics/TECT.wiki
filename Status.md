@@ -1,6 +1,6 @@
 # Status — TECT Stage-1 scorecard
 
-*Last sync: 2026-05-15 UTC.*
+*Last sync: 2026-05-19 UTC.*
 
 ## Per-pillar tier (canonical)
 
@@ -16,7 +16,7 @@
 | 8 | [[Pillar-8]] — Cosmological constant suppression | **T7** | PROVED |
 | 9 | [[Pillar-9]] — Newton G derivation | **T7** | PROVED |
 | 10 | [[Pillar-10]] — Planck constant origin | **T0+T2** | REFUTED (classical) + CONJECTURE (phase-transition) |
-| 11 | [[Pillar-11]] — Dark-sector phenomenology | **T4|T1-split** | SPLIT POST-MATH409-ADDD-ADDC (downgrade from T4|T2-split): Pillar 11.A (TECT walls = 100% DM) = T1 OPEN — wall-DM REFUTED by 10^60 factor violation of FMP 2003 CMB constraint; no plausible TECT-natural bias mechanism. Pillar 11.B (TECT defects = subdominant relic + bulk DM from nu_R via Math408 LRSM cascade) = T4 STRONG EVIDENCE UNCHANGED. Texture-DM alternative (Math409-AddD-AddD queued) may rescue 11.A or confirm REFUTATION. |
+| 11 | [[Pillar-11]] — Dark-sector phenomenology | **T4|T2-split-PROVISIONAL** | SPLIT POST-MATH409-ADDH-ADDA-ADDA (B2 1-loop STRONG NEGATIVE INDICATOR): Pillar 11.A (TECT textures as dominant DM via Path B2 = TECT-Brazovskii asymptotic safety) = T2 INTERIM NEGATIVE, exact-RG pending. Math409-AddH-AddA-AddA explicit 1-loop running-G calculation gives omega_TECT = 4.42 (band [1.5, 13.3]), G_eff(k_*)/G_obs = 0.572 vs required threshold 0.0385 (factor 15 shortfall, structural — well outside scheme-dependence band). Required omega = 148, gap factor 33 above 1-loop estimate (well beyond typical higher-order corrections O(2-3)). Effective Schwarzschild with G_eff: r_tex/r_Sch^eff = 0.067 < 1 (still INSIDE Schwarzschild even with full B2 1-loop credit). PROVISIONAL qualifier RETAINED — formal removal is premature until Math409-AddH-AddA-AddA-AddA exact-RG Wetterich verdict (target 2026-12-31). Most-likely outcome (70-80%) confirms B2 FAIL -> Pillar 11.A T1 OPEN terminal -> TECT dominant DM mechanism defaults to Pillar 11.B (subdominant relic + bulk DM from nu_R via Math408 LRSM cascade, T4 STRONG EVIDENCE UNCHANGED). 11.B is now the LIKELY PRIMARY DM PATH for TECT. |
 
 ## Tier-promotion legend
 

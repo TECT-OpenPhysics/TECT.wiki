@@ -1,6 +1,6 @@
 # Math notes — chronological index
 
-*Auto-synced 2026-05-15 UTC. 560 notes total.*
+*Auto-synced 2026-05-19 UTC. 564 notes total.*
 
 Each entry links to the canonical source in `note/` (the public mirror of `Docs/math/`). The full content is at [TECT-OpenPhysics/TECT/tree/main/note](https://github.com/TECT-OpenPhysics/TECT/tree/main/note).
 
@@ -10,7 +10,11 @@ Each entry links to the canonical source in `note/` (the public mirror of `Docs/
 | Math413 | Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle | [TECT-Math413-Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math413-Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle.tex.txt) |
 | Math409 | AddA-Horizon-Tempered-Defect-Mass-G4-PARTIAL | [TECT-Math409-AddA-Horizon-Tempered-Defect-Mass-G4-PARTIAL.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math409-AddA-Horizon-Tempered-Defect-Mass-G4-PARTIAL.tex.txt) |
 | Math409 | AddD-AddC-Wall-DM-Bias-Mechanism-REFUTED | [TECT-Math409-AddD-AddC-Wall-DM-Bias-Mechanism-REFUTED.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math409-AddD-AddC-Wall-DM-Bias-Mechanism-REFUTED.tex.txt) |
+| Math409 | AddD-AddD-Texture-DM-as-Pillar-11A-Rescue | [TECT-Math409-AddD-AddD-Texture-DM-as-Pillar-11A-Rescue.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math409-AddD-AddD-Texture-DM-as-Pillar-11A-Rescue.tex.txt) |
 | Math409 | AddD-KZ-Applicability-Under-Reading-H-Brazovskii-First-Order | [TECT-Math409-AddD-KZ-Applicability-Under-Reading-H-Brazovskii-First-Order.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math409-AddD-KZ-Applicability-Under-Reading-H-Brazovskii-First-Order.tex.txt) |
+| Math409 | AddH-AddA-AddA-1-loop-TECT-Brazovskii-Running-G | [TECT-Math409-AddH-AddA-AddA-1-loop-TECT-Brazovskii-Running-G.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math409-AddH-AddA-AddA-1-loop-TECT-Brazovskii-Running-G.tex.txt) |
+| Math409 | AddH-AddA-Compactness-Corrected-Stability-Investigation | [TECT-Math409-AddH-AddA-Compactness-Corrected-Stability-Investigation.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math409-AddH-AddA-Compactness-Corrected-Stability-Investigation.tex.txt) |
+| Math409 | AddH-Hawking-Stability-of-Texture-DM | [TECT-Math409-AddH-Hawking-Stability-of-Texture-DM.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math409-AddH-Hawking-Stability-of-Texture-DM.tex.txt) |
 | Math409 | Pillar11-KZ-Closure-Math404-Anchor-Three-Inflation-Pathways | [TECT-Math409-Pillar11-KZ-Closure-Math404-Anchor-Three-Inflation-Pathways.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math409-Pillar11-KZ-Closure-Math404-Anchor-Three-Inflation-Pathways.tex.txt) |
 | Math408 | Pillar6-Closure-Attempt-Oh-Decomp-Dynamical-Bridge-LRSM | [TECT-Math408-Pillar6-Closure-Attempt-Oh-Decomp-Dynamical-Bridge-LRSM.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math408-Pillar6-Closure-Attempt-Oh-Decomp-Dynamical-Bridge-LRSM.tex.txt) |
 | Math407 | AddA-Round2-Operator-Adversarial-Audit-of-Math408-Math409-AddA | [TECT-Math407-AddA-Round2-Operator-Adversarial-Audit-of-Math408-Math409-AddA.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math407-AddA-Round2-Operator-Adversarial-Audit-of-Math408-Math409-AddA.tex.txt) |

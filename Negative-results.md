@@ -1,11 +1,12 @@
 # Negative results
 
-*Auto-synced 2026-05-15 UTC. 27 entries.*
+*Auto-synced 2026-05-19 UTC. 28 entries.*
 
 Source: `Docs/status/NEGATIVE-RESULTS.md` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/NEGATIVE-RESULTS.md)). `R-` = retracted result; `AUDIT-` = audit-flagged (retained as warning).
 
 | ID | Kind | Summary |
 |---|---|---|
+| **R-2026-05-18-Math409-AddH-CompactnessSignError** | R- | **Date**: 2026-05-18 |
 | **R-2026-05-11-Math82-AddH-BCC-Vacuum-Refuted** | R- | **Date**: 2026-05-11 |
 | **R-2026-05-11-Math383-Sec3-4-Arithmetic-and-SMA-Hierarchy-Reversal** | R- | **Date**: 2026-05-11 |
 | **R-2026-05-09-Math372-Sign-Error-Claim-Retraction** | R- | **Date**: 2026-05-09 (same day as Math372 creation; retracted within hours of source-code verification). |

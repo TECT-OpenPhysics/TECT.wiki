@@ -1,6 +1,6 @@
 # Open questions
 
-*Auto-synced 2026-05-15 UTC. 123 active, 8 archived. Newest first.*
+*Auto-synced 2026-05-19 UTC. 134 active, 8 archived. Newest first.*
 
 Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/OPEN-QUESTIONS.md)). Each active item also exists as an open GitHub Issue with prefix `[Q-...]`. Archived items have their issues closed.
 
@@ -8,6 +8,17 @@ Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysi
 
 | ID | Pillar | Tier | Summary |
 |---|---|---|---|
+| **Q-2026-05-18-Math409-AddH-AddA-AddA-AddA-Exact-RG-Definitive** | P11 | T1 | Exact-RG Wetterich definitive test of TECT-Brazovskii running-G (B2 closure / refutation) — **OPENED 2026-05-18 (Math409-AddH-AddA-AddA §8 INTERIM NEGATIVE follow-up)** |
+| **Q-2026-05-18-Math409-AddH-AddA-AddA-TECT-RunningG-Calculation** | P11 | T2 | Does TECT-Brazovskii natively support asymptotic-safe Newton constant with $G_{\rm eff}(k_* \sim 0.4\,M_{\rm Pl})/G_{\rm obs} < 1/26$? — **PARTIAL CLOSE 2026-05-18 (1-loop INTERIM NEGATIVE; exact-RG follow-up queued)** |
+| **Q-2026-05-18-Math409-AddH-AddA-AddA-TECT-RunningG-Calculation** | P11 | T2 | Does TECT-Brazovskii natively support asymptotic-safe Newton constant with $G_{\rm eff}(k_* \sim 0.4\,M_{\rm Pl})/G_{\rm obs} < 1/26$? — **OPENED 2026-05-18 (Math409-AddH-AddA §6 Path B2 identification)** |
+| **Q-2026-05-18-Math409-AddH-AddA-AddB-Wheeler-Geon-Brazovskii** | — | — | Hopf-class Wheeler geon configuration in Brazovskii medium (secondary rescue) — **OPENED 2026-05-18 (Math409-AddH-AddA §5 Path B1 marker)** |
+| **Q-2026-05-18-Math409-AddH-AddA-Compactness-Corrected-Stability** | P11 | T2 | Compactness-corrected stability theorem for super-Planck topological textures in TECT-Brazovskii regime — **PARTIAL CLOSE 2026-05-18 by Math409-AddH-AddA: 5-sub-path investigation; A1/A2/A3 FAIL, B1 stalled, B2 IDENTIFIED** |
+| **Q-2026-05-18-Math409-AddH-AddA-Compactness-Corrected-Stability** | P11 | T3 | Compactness-corrected stability theorem for super-Planck topological textures in TECT-Brazovskii regime — **OPENED 2026-05-18 [SCOPE-REVISED 2026-05-18 post-audit-rollback]** |
+| **Q-2026-05-18-Math409-AddH-AddA-QG-Framework** | P11 | T2 | Wheeler-DeWitt-class rigorous quantum-gravity stability theorem for super-Planck topological solitons in the Brazovskii regime? — **OPENED 2026-05-18 (Math409-AddH §3 OPEN GAP α) — [SUPERSEDED by Q-...-Compactness-Corrected-Stability above  |
+| **Q-2026-05-18-Math409-AddH-AddB-Texture-CMB** | P11 | T3 | Hopf-instanton CMB temperature anisotropy spectrum vs Planck 2018 constraints? — **OPENED 2026-05-18 (Math409-AddH §6 self-meta-objection 3)** |
+| **Q-2026-05-18-Math409-AddH-Hawking-Stability** | P11 | T3 | Are TECT M_tex ~ M_Pl primordial textures stable against Hawking-class evaporation in the Brazovskii regime? — **CLOSED 2026-05-18 by Math409-AddH: PASS at T3 PROOF SKETCH level** |
+| **Q-2026-05-18-Math409-AddH-Hawking-Stability** | P11 | T2 | Are TECT M_tex ~ M_Pl primordial textures stable against Hawking-class evaporation in the Brazovskii regime? — **OPENED 2026-05-18 (Math409-AddD-AddD §6 critical dependency)** |
+| **Q-2026-05-15-Texture-DM-Alternative** | P11 | T1 | Are within-bubble textures (from $\pi_3 = \mathbb{Z}$) a viable Pillar 11.A alternative to walls? — **CLOSED PROVISIONAL 2026-05-18 by Math409-AddD-AddD: T1 -> T2 PROVISIONAL pending Math409-AddH** |
 | **Q-2026-05-15-Texture-DM-Alternative** | P11 | T2 | Are within-bubble textures (from $\pi_3 = \mathbb{Z}$) a viable Pillar 11.A alternative to walls? — **OPENED 2026-05-15 (Math409-AddD-AddC §9 follow-up)** |
 | **Q-2026-05-15-Wall-DM-Bias-Mechanism** | P11 | T3 | Can a TECT-natural bias mechanism allow walls to escape the wall-DM CMB constraint while saturating $\Omega_{\rm DM}$? — **CLOSED 2026-05-15 by Math409-AddD-AddC: REFUTED at factor 10^60** |
 | **Q-2026-05-15-Wall-DM-Bias-Mechanism** | P11 | T3 | Can a TECT-natural bias mechanism allow walls to escape the wall-DM CMB constraint while saturating $\Omega_{\rm DM}$? — **OPENED 2026-05-15 (Math409-AddD §8 objection 2)** |
