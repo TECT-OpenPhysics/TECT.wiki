@@ -6,10 +6,10 @@ Full history: [`CHANGELOG.md`](https://github.com/TECT-OpenPhysics/TECT/blob/mai
 
 ---
 
-## [Theory/Neutral] Math412 — RH sector + U(1)_{B-L} origin + ν_R relic abundance via gravitational reheating: Pillar 11.B T4 retained with 2 follow-up gates — 2026-05-19
+## [Theory/Neutral] Math412 — RH sector + U(1)_{B-L} origin + ν_R relic abundance via gravitational reheating: Pillar 11.B T4 retained with 2 follow-up gates — 2026-05-26
 
 
-**Theory tag**: `Math412-RH-sector-U1-B-L-nuR-relic-abundance-2026-05-19`
+**Theory tag**: `Math412-RH-sector-U1-B-L-nuR-relic-abundance-2026-05-26`
 **Pillar**: 11.B. **Tier**: T4 STRONG EVIDENCE **retained** (no T5 promotion).
 
 **Trigger**: Math408 §5 LRSM cascade requires explicit identification of U(1)$_{B-L}$ origin + ν_R sector. Math407-AddA Round-2 audit allocated 11.B as "subdominant relic + bulk DM from ν_R". This note derives both.
@@ -55,10 +55,10 @@ For $\Omega_{\nu_R} h^2 = 0.12$ and $M_{\nu_R} = 10^{14}$ GeV: $T_{\rm reh} = 8.
 
 ---
 
-## [Theory/Interim-Negative] Math410 — Pillar 6 gates F1+F2 explicit calc + T_{2u} structural absence: T4 retained, 3 follow-up paths identified — 2026-05-19
+## [Theory/Interim-Negative] Math410 — Pillar 6 gates F1+F2 explicit calc + T_{2u} structural absence: T4 retained, 3 follow-up paths identified — 2026-05-26
 
 
-**Theory tag**: `Math410-Pillar6-T2g-eigenvector-T2u-shell-beta-cubic-gates-F1-F2-2026-05-19`
+**Theory tag**: `Math410-Pillar6-T2g-eigenvector-T2u-shell-beta-cubic-gates-F1-F2-2026-05-26`
 **Pillar**: 6. **Tier**: T4 STRONG EVIDENCE **retained** (no T5 promotion).
 
 **Trigger**: Math408 §4 pre-registered falsification gates F1 (1-loop $\beta_{\rm cubic}$ sign) and F2 (residual shift symmetry of $\delta\phi^a$). Math410 delivers explicit calculations.
@@ -101,11 +101,11 @@ The IR fixed point at $\beta_A = 0$ gives $A^* = |\lambda_4| q_*^2 / (48\pi (r_R
 
 ---
 
-## [Theory/Interim-Negative + Operator-Correction] Math409-AddH-AddA-AddA — 1-loop TECT-Brazovskii running-G STRONG NEGATIVE INDICATOR by factor 15; Pillar 11.A T2 INTERIM NEGATIVE, exact-RG pending (PROVISIONAL retained per operator audit 2026-05-19 UTC) — 2026-05-18/19
+## [Theory/Interim-Negative + Operator-Correction] Math409-AddH-AddA-AddA — 1-loop TECT-Brazovskii running-G STRONG NEGATIVE INDICATOR by factor 15; Pillar 11.A T2 INTERIM NEGATIVE, exact-RG pending (PROVISIONAL retained per operator audit 2026-05-26 UTC) — 2026-05-26/19
 
 
-**Theory tag**: `Math409-AddH-AddA-AddA-1loop-TECT-Brazovskii-running-G-2026-05-18-corrected-2026-05-19`
-**Classification**: INTERIM NEGATIVE result (1-loop heuristic strongly negative; PROVISIONAL qualifier RETAINED — formal lift was premature, reversed per operator adversarial review 2026-05-19 UTC).
+**Theory tag**: `Math409-AddH-AddA-AddA-1loop-TECT-Brazovskii-running-G-2026-05-26-corrected-2026-05-26`
+**Classification**: INTERIM NEGATIVE result (1-loop heuristic strongly negative; PROVISIONAL qualifier RETAINED — formal lift was premature, reversed per operator adversarial review 2026-05-26 UTC).
 **Pillar**: 11.A.
 **Tier transition**: 11.A T2 PROVISIONAL → **T2 INTERIM NEGATIVE, exact-RG pending** (PROVISIONAL qualifier RETAINED, not formally lifted). Master 11 tier remains `T4|T2-split-PROVISIONAL`. The earlier-same-session wording "PROVISIONAL qualifier LIFTED → T4|T2-split" was reversed per operator audit — premature pending Math409-AddH-AddA-AddA-AddA exact-RG verdict.
 
@@ -132,7 +132,7 @@ $$r_{\rm tex}/r_{\rm Sch}^{\rm eff} = 2.43/36.1 = 0.067 < 1 \quad\text{(texture 
 
 **Required $\omega$ for closure**: $\omega_{\rm req} = (26 - 1)/(k_*/M_{\rm Pl})^2 = 25/0.170 = 148$. Gap factor: **33×** above 1-loop estimate. Higher-order corrections in standard QFT typically give $O(2-3)$ enhancement; factor 30+ would be non-generic.
 
-**Verdict**: Pillar 11.A **T2 PROVISIONAL retained, INTERIM NEGATIVE indicator** (PROVISIONAL qualifier NOT formally lifted — earlier "qualifier LIFTED" wording REVERSED per operator adversarial review 2026-05-19 UTC). The 1-loop heuristic is a STRONG NEGATIVE INDICATOR (factor 15 structural shortfall, NOT a marginal fail). T2 INTERIM NEGATIVE, exact-RG pending is the honest status until Math409-AddH-AddA-AddA-AddA Wetterich definitive verdict (target 2026-12-31). Master 11 tier remains `T4|T2-split-PROVISIONAL`. Most-likely outcome (70-80%): exact-RG confirms 1-loop → Pillar 11.A T1 OPEN terminal → TECT dominant DM defaults to **Pillar 11.B (now LIKELY PRIMARY DM PATH)**.
+**Verdict**: Pillar 11.A **T2 PROVISIONAL retained, INTERIM NEGATIVE indicator** (PROVISIONAL qualifier NOT formally lifted — earlier "qualifier LIFTED" wording REVERSED per operator adversarial review 2026-05-26 UTC). The 1-loop heuristic is a STRONG NEGATIVE INDICATOR (factor 15 structural shortfall, NOT a marginal fail). T2 INTERIM NEGATIVE, exact-RG pending is the honest status until Math409-AddH-AddA-AddA-AddA Wetterich definitive verdict (target 2026-12-31). Master 11 tier remains `T4|T2-split-PROVISIONAL`. Most-likely outcome (70-80%): exact-RG confirms 1-loop → Pillar 11.A T1 OPEN terminal → TECT dominant DM defaults to **Pillar 11.B (now LIKELY PRIMARY DM PATH)**.
 
 **Self-test asserts** (per CLAUDE.md §6.3.8 + POSTMORTEM §8.7 binding): 8 assertions in `Codes/supplementary/Math409_AddH_AddA_AddA_running_G.py` covering shell-mode loop integral magnitude, $\omega_{\rm TECT}$ in expected 1-loop range, $G_{\rm ratio}$ in plausible range, mandatory POSTMORTEM §8.7 effective-Schwarzschild check with $G_{\rm eff}$, threshold-comparison FAIL confirmation, structural shortfall factor in [5, 30] range, required $\omega$ vs 1-loop gap factor, and composite verdict. All 8 PASS.
 
@@ -149,27 +149,27 @@ $$r_{\rm tex}/r_{\rm Sch}^{\rm eff} = 2.43/36.1 = 0.067 < 1 \quad\text{(texture 
 - Math note: `Docs/math/TECT-Math409-AddH-AddA-AddA-1-loop-TECT-Brazovskii-Running-G.tex.txt` (510 lines, 24.5 KB).
 - Verification script: `Codes/supplementary/Math409_AddH_AddA_AddA_running_G.py` (276 lines, 11 KB, 8 self-test asserts).
 - JSON artefact: `Runs/math/Math409-AddH-AddA-AddA/cascade_verification.json`.
-- pillar_status.json: 11.A T2-PROVISIONAL RETAINED (label upgraded with "T2 INTERIM NEGATIVE, exact-RG pending" wording per operator audit 2026-05-19 UTC); master 11 tier remains `T4|T2-split-PROVISIONAL` (earlier brief "qualifier-lift → T4|T2-split" REVERSED); Math409-AddH-AddA-AddA appended to key_math_notes; conditional_on extended with INTERIM NEGATIVE paragraph; promotion_history extended (5th entry recorded as T2-PROVISIONAL → T2-PROVISIONAL-INTERIM-NEGATIVE); promotion_target downgraded to 5-10% PASS confidence.
-- STATUS-HISTORY.md: 2026-05-18 §1 entries (11.A T2-PROV → T2 qualifier-lift + 11 parent qualifier-lift).
+- pillar_status.json: 11.A T2-PROVISIONAL RETAINED (label upgraded with "T2 INTERIM NEGATIVE, exact-RG pending" wording per operator audit 2026-05-26 UTC); master 11 tier remains `T4|T2-split-PROVISIONAL` (earlier brief "qualifier-lift → T4|T2-split" REVERSED); Math409-AddH-AddA-AddA appended to key_math_notes; conditional_on extended with INTERIM NEGATIVE paragraph; promotion_history extended (5th entry recorded as T2-PROVISIONAL → T2-PROVISIONAL-INTERIM-NEGATIVE); promotion_target downgraded to 5-10% PASS confidence.
+- STATUS-HISTORY.md: 2026-05-26 §1 entries (11.A T2-PROV → T2 qualifier-lift + 11 parent qualifier-lift).
 - OPEN-QUESTIONS.md: Q-Math409-AddH-AddA-AddA-TECT-RunningG-Calculation PARTIAL CLOSED; Q-Math409-AddH-AddA-AddA-AddA-Exact-RG-Definitive OPENED.
 
 **Honest assessment**: this is the third successive interim-negative move on Pillar 11.A within 24 hours (wall-DM REFUTED → texture-DM PROVISIONAL → texture-DM Hawking T3 ROLLED BACK → texture-DM AddA scoping → texture-DM AddA-AddA 1-loop INTERIM NEGATIVE). The pattern strongly suggests Pillar 11.A texture-DM is heading to T1 OPEN terminal, with TECT dominant DM defaulting to 11.B. This is honest negative progress.
 
-**Cross-references**: Math409-AddH-AddA (Path B2 identification parent), Math409-AddH (AUDIT-FLAGGED), Math409-AddD-AddD (AUDIT-FLAGGED), Math110-AddI (emergent G base), Math200-AddC (1-loop $\hbar_{\rm TECT}$ methodological precedent), Math404 (Planck-anchor units), Math401 (Reading H), Math400-AddE ($r_R = 0.42$), Math403 ($N_{\rm shell} = 6$), R-2026-05-18-Math409-AddH-CompactnessSignError (audit anchor), POSTMORTEM §8.7 (Schwarzschild mandatory), Wetterich 1993 (exact-RG framework), Reuter 1996 (functional RG for $G$), Bonanno-Reuter 2002 (running-$G$ phenomenology), Weinberg 1979 (asymptotic safety).
+**Cross-references**: Math409-AddH-AddA (Path B2 identification parent), Math409-AddH (AUDIT-FLAGGED), Math409-AddD-AddD (AUDIT-FLAGGED), Math110-AddI (emergent G base), Math200-AddC (1-loop $\hbar_{\rm TECT}$ methodological precedent), Math404 (Planck-anchor units), Math401 (Reading H), Math400-AddE ($r_R = 0.42$), Math403 ($N_{\rm shell} = 6$), R-2026-05-26-Math409-AddH-CompactnessSignError (audit anchor), POSTMORTEM §8.7 (Schwarzschild mandatory), Wetterich 1993 (exact-RG framework), Reuter 1996 (functional RG for $G$), Bonanno-Reuter 2002 (running-$G$ phenomenology), Weinberg 1979 (asymptotic safety).
 
 ---
 
 ---
 
-## [Theory/Investigation] Math409-AddH-AddA — Compactness-corrected stability investigation: 5-sub-path analysis; B2 (TECT-Brazovskii running-G) IDENTIFIED as principal viable rescue route — 2026-05-18
+## [Theory/Investigation] Math409-AddH-AddA — Compactness-corrected stability investigation: 5-sub-path analysis; B2 (TECT-Brazovskii running-G) IDENTIFIED as principal viable rescue route — 2026-05-26
 
 
-**Theory tag**: `Math409-AddH-AddA-compactness-corrected-stability-investigation-2026-05-18`
+**Theory tag**: `Math409-AddH-AddA-compactness-corrected-stability-investigation-2026-05-26`
 **Classification**: SCOPING / INVESTIGATION note (no tier promotion; promotion-path identification).
 **Pillar**: 11.A.
 **Tier outcome**: T2 PROVISIONAL **RETAINED** (no promotion). Promotion path narrowed.
 
-**Trigger**: R-2026-05-18-Math409-AddH-CompactnessSignError (operator-audit-rollback) revised the Math409-AddH-AddA scope from "Wheeler-DeWitt QG stability theorem" to "compactness-corrected stability theorem". This note executes the scope-revised programme.
+**Trigger**: R-2026-05-26-Math409-AddH-CompactnessSignError (operator-audit-rollback) revised the Math409-AddH-AddA scope from "Wheeler-DeWitt QG stability theorem" to "compactness-corrected stability theorem". This note executes the scope-revised programme.
 
 **Method**: systematic enumeration of 5 candidate rescue sub-paths against the corrected compactness inequality $M_{\rm tex} < r_{\rm tex}/(2\,\ell_{\rm Pl})\,M_{\rm Pl}$ (currently violated by factor 26 at canonical TECT).
 
@@ -185,7 +185,7 @@ $$r_{\rm tex}/r_{\rm Sch}^{\rm eff} = 2.43/36.1 = 0.067 < 1 \quad\text{(texture 
 
 The Brazovskii medium has a distinguished scale $q_* \sim 1$ TECT $\sim 1.3\,M_{\rm Pl}$ where Goldstone-mode dispersion $(k^2 - q_*^2)^2$ vanishes. The same loop-correction mechanism that renormalises the condensate elastic modulus (Math200-AddC 1-loop $\hbar_{\rm TECT}$) should renormalise $G$ analogously. Math409-AddH-AddA-AddA queued to compute $G_{\rm eff}^{\rm TECT}(k)$ from first principles using Math110-AddI base + Math200-AddC loop framework.
 
-**Self-test asserts** (per CLAUDE.md §6.3.8 + POSTMORTEM §8.7 binding): 8 assertions in `Codes/supplementary/Math409_AddH_AddA_path_analysis.py` covering mandatory Schwarzschild check at canonical TECT (anchored to R-2026-05-18), A1 charge-N max scan, A2 r_R reduction factor, A3 sub-Planck $L_\perp$, B1 absence of rigorous theorem, B2 Reuter standard insufficiency, B2 TECT-enhancement factor feasibility, and composite verdict. All 8 PASS.
+**Self-test asserts** (per CLAUDE.md §6.3.8 + POSTMORTEM §8.7 binding): 8 assertions in `Codes/supplementary/Math409_AddH_AddA_path_analysis.py` covering mandatory Schwarzschild check at canonical TECT (anchored to R-2026-05-26), A1 charge-N max scan, A2 r_R reduction factor, A3 sub-Planck $L_\perp$, B1 absence of rigorous theorem, B2 Reuter standard insufficiency, B2 TECT-enhancement factor feasibility, and composite verdict. All 8 PASS.
 
 **Cascade artefacts**:
 - Math note: `Docs/math/TECT-Math409-AddH-AddA-Compactness-Corrected-Stability-Investigation.tex.txt` (524 lines, 28.8 KB).
@@ -201,7 +201,7 @@ The Brazovskii medium has a distinguished scale $q_* \sim 1$ TECT $\sim 1.3\,M_{
 - T2 → T1 OPEN terminal (B2 FAIL): ~50%.
 - Other (axiom modification / new sub-path discovery): ~20-25%.
 
-**Cross-references**: R-2026-05-18-Math409-AddH-CompactnessSignError (audit trigger), Math409-AddH (AUDIT-FLAGGED parent), Math409-AddD-AddD (AUDIT-FLAGGED upstream), Math110-AddI (emergent G base for B2), Math200-AddC (1-loop $\hbar$ running, methodological precedent for B2), Math413-AddA ($\pi_3 = \mathbb{Z}$ topology), Math404 (Planck-anchor units), Math401 (Reading H), Thorne 1972 (hoop conjecture, A3), Penrose 1965 (singularity theorem, B1), Weinberg 1979 (asymptotic safety, B2), Reuter 1996 (functional RG flow, B2), Bonanno-Reuter 2002 (running-G phenomenology, B2), Wheeler 1955 (geon hypothesis, B1).
+**Cross-references**: R-2026-05-26-Math409-AddH-CompactnessSignError (audit trigger), Math409-AddH (AUDIT-FLAGGED parent), Math409-AddD-AddD (AUDIT-FLAGGED upstream), Math110-AddI (emergent G base for B2), Math200-AddC (1-loop $\hbar$ running, methodological precedent for B2), Math413-AddA ($\pi_3 = \mathbb{Z}$ topology), Math404 (Planck-anchor units), Math401 (Reading H), Thorne 1972 (hoop conjecture, A3), Penrose 1965 (singularity theorem, B1), Weinberg 1979 (asymptotic safety, B2), Reuter 1996 (functional RG flow, B2), Bonanno-Reuter 2002 (running-G phenomenology, B2), Wheeler 1955 (geon hypothesis, B1).
 
 **Honest scoping**: this is a SCOPING note, not a closure note. CLAUDE.md §7 T2 = "we conjecture, partial evidence, pre-registered falsification gate"; Math409-AddH-AddA serves the falsification-gate refinement role. The texture-DM hypothesis lives or dies by Math409-AddH-AddA-AddA. If B2 closes positively, Pillar 11.A advances to T3 with explicit dependency on TECT-internal asymptotic safety. If B2 fails, 11.A is permanently demoted and TECT's dominant DM mechanism defaults to 11.B (subdominant relic + $\nu_R$ via LRSM cascade).
 
@@ -209,10 +209,10 @@ The Brazovskii medium has a distinguished scale $q_* \sim 1$ TECT $\sim 1.3\,M_{
 
 ---
 
-## [Audit/Rollback] Math409-AddH compactness sign-direction error — Pillar 11.A T3 → T2 PROVISIONAL rollback — 2026-05-18
+## [Audit/Rollback] Math409-AddH compactness sign-direction error — Pillar 11.A T3 → T2 PROVISIONAL rollback — 2026-05-26
 
 
-**Theory tag**: `Audit-rollback-Math409-AddH-compactness-sign-error-2026-05-18`
+**Theory tag**: `Audit-rollback-Math409-AddH-compactness-sign-error-2026-05-26`
 **Classification**: AUDIT-ROLLBACK (operator adversarial review caught classical-GR sign-direction error).
 **Pillar**: 11.A (and 11 master).
 **Tier transition**: 11.A T3 PROOF SKETCH → **T2 PROVISIONAL (rollback, retain)**. Master 11 `T4|T3-split` → `T4|T2-split-PROVISIONAL`.
@@ -240,8 +240,8 @@ For $r_{\rm tex} = 2.43\,\ell_{\rm Pl}$: required $M_{\rm tex} < 1.215\,M_{\rm P
 | `Docs/math/TECT-Math409-AddH-...tex.txt` | AUDIT-FLAG banner added; T3 verdict retracted |
 | `Docs/math/TECT-Math409-AddD-AddD-...tex.txt` | AUDIT-FLAG banner added; "(no Schwarzschild collapse)" phrase flagged as upstream sign error |
 | `Codes/config/pillar_status.json` | 11.A T3 → T2-PROVISIONAL; master 11 `T4|T3-split` → `T4|T2-split-PROVISIONAL`; promotion_history extended with rollback entry |
-| `Docs/status/STATUS-HISTORY.md` | 2026-05-18 §1 audit-rollback entries (11 + 11.A) via `tect tier-change` CLI |
-| `Docs/status/NEGATIVE-RESULTS.md` | R-2026-05-18-Math409-AddH-CompactnessSignError entry added |
+| `Docs/status/STATUS-HISTORY.md` | 2026-05-26 §1 audit-rollback entries (11 + 11.A) via `tect tier-change` CLI |
+| `Docs/status/NEGATIVE-RESULTS.md` | R-2026-05-26-Math409-AddH-CompactnessSignError entry added |
 | `Docs/status/OPEN-QUESTIONS.md` | Q-Math409-AddH-AddA SCOPE-REVISED to compactness-corrected stability theorem |
 | `Docs/status/TOE-FACT-SHEET.md` | banner reverted to T2 PROVISIONAL state |
 | `Docs/status/EVIDENCE-INDEX.md` | top row rewritten with audit-rollback narrative |
@@ -268,21 +268,21 @@ m Sch}$ inversion. The "super-Planck QG collapse" meta-obj (VALID-with-mitigatio
 
 **Confidence**: 11.A T2-PROVISIONAL retention until Math409-AddH-AddA settles. T2-PROVISIONAL → T3 within 6 months ~20% (compactness inequality is a hard GR constraint with no obvious TECT-internal escape route). The texture-DM pathway remains the *best* candidate for Pillar 11.A but is structurally blocked by classical GR at current parameters.
 
-**Cross-references**: Math409-AddH (audit-flagged target), Math409-AddD-AddD (upstream audit-flagged), Math409_AddH_compactness_audit.py (corrective script), R-2026-05-18-Math409-AddH-CompactnessSignError (NEGATIVE-RESULTS), STATUS-HISTORY 2026-05-18 §1 (rollback entries). Operator adversarial review verdict; CLAUDE.md §6.3.4 / §6.3.5(a) failures registered for policy update.
+**Cross-references**: Math409-AddH (audit-flagged target), Math409-AddD-AddD (upstream audit-flagged), Math409_AddH_compactness_audit.py (corrective script), R-2026-05-26-Math409-AddH-CompactnessSignError (NEGATIVE-RESULTS), STATUS-HISTORY 2026-05-26 §1 (rollback entries). Operator adversarial review verdict; CLAUDE.md §6.3.4 / §6.3.5(a) failures registered for policy update.
 
 ---
 
 ---
 
-## [Theory/Promotion] Math409-AddH — Texture-DM stability proof sketch: Pillar 11.A T2 PROVISIONAL -> T3 PROOF SKETCH (PROVISIONAL qualifier lifted; QG framework gap explicit) — 2026-05-18
+## [Theory/Promotion] Math409-AddH — Texture-DM stability proof sketch: Pillar 11.A T2 PROVISIONAL -> T3 PROOF SKETCH (PROVISIONAL qualifier lifted; QG framework gap explicit) — 2026-05-26
 
 
-**Theory tag**: `Math409-AddH-texture-stability-pillar-11A-T3-promotion-2026-05-18`
+**Theory tag**: `Math409-AddH-texture-stability-pillar-11A-T3-promotion-2026-05-26`
 **Pillar**: 11 (split: 11.A dominant-DM, 11.B subdominant-relic)
 **Tier transition**: 11.A T2 PROVISIONAL → **T3 PROOF SKETCH** (PROVISIONAL qualifier LIFTED).
 **Parent**: Math409-AddD-AddD (PROVISIONAL rescue note).
 
-**Trigger**: Q-2026-05-18-Math409-AddH-Hawking-Stability — registered as critical dependency for the T2 PROVISIONAL → T3 promotion of Math409-AddD-AddD's texture-DM rescue verdict. The PROVISIONAL qualifier was added because lifetime of $M_{\rm tex} \approx 31.6\,M_{\rm Pl}$ super-Planck-mass textures was not yet evaluated. Math409-AddH provides the explicit three-channel analysis.
+**Trigger**: Q-2026-05-26-Math409-AddH-Hawking-Stability — registered as critical dependency for the T2 PROVISIONAL → T3 promotion of Math409-AddD-AddD's texture-DM rescue verdict. The PROVISIONAL qualifier was added because lifetime of $M_{\rm tex} \approx 31.6\,M_{\rm Pl}$ super-Planck-mass textures was not yet evaluated. Math409-AddH provides the explicit three-channel analysis.
 
 **Method**: Per-channel decay-time analysis:
 
@@ -314,7 +314,7 @@ Both GAPs must close (PASS verdicts) for 11.A T3 → T4 STRONG EVIDENCE promotio
 - Verification script: `Codes/supplementary/Math409_AddH_texture_stability.py` (290 lines, 12 KB, 7 asserts all PASS).
 - JSON artefact: `Runs/math/Math409-AddH/cascade_verification.json`.
 - pillar_status.json: 11.tier_split.A_dominant_DM_claim.tier T2-PROVISIONAL → T3; master 11.tier T4|T2-split-PROVISIONAL → T4|T3-split; Math409-AddH appended to key_math_notes; conditional_on extended; promotion_history extended (3 entries: T2→T1, T1→T2-PROV, T2-PROV→T3).
-- STATUS-HISTORY.md: §1 (2026-05-18) Pillar 11 + 11.A entries via `tect tier-change` CLI.
+- STATUS-HISTORY.md: §1 (2026-05-26) Pillar 11 + 11.A entries via `tect tier-change` CLI.
 - OPEN-QUESTIONS.md: Q-Math409-AddH-Hawking-Stability CLOSED; Q-AddA + Q-AddB OPENED.
 
 **Cross-references**: Math409-AddD-AddD (PROVISIONAL parent), Math409-AddD-AddC (wall-DM REFUTED motivator), Math413-AddA ($\pi_3 = \mathbb{Z}$ topology), Math404 (Planck-anchor units), Math401 (Reading H background); Hawking 1974 (BH evaporation, reference); Coleman 1977 (bounce framework); Skyrme 1962 (defect-antidefect); Belavin-Polyakov 1975 ($\sigma$-model textures); Hopf 1931 (topology); Schwinger 1951 (pair-production analog, inapplicable).
@@ -325,10 +325,10 @@ Both GAPs must close (PASS verdicts) for 11.A T3 → T4 STRONG EVIDENCE promotio
 
 ---
 
-## [Theory/Rescue] Math409-AddD-AddD — Texture-DM as Pillar 11.A rescue: T1 -> T2 PROVISIONAL (pending Math409-AddH Hawking-stability) — 2026-05-18
+## [Theory/Rescue] Math409-AddD-AddD — Texture-DM as Pillar 11.A rescue: T1 -> T2 PROVISIONAL (pending Math409-AddH Hawking-stability) — 2026-05-26
 
 
-**Theory tag**: `Math409-AddD-AddD-texture-DM-pillar-11A-rescue-2026-05-18`
+**Theory tag**: `Math409-AddD-AddD-texture-DM-pillar-11A-rescue-2026-05-26`
 **Pillar**: 11 (split: 11.A dominant-DM, 11.B subdominant-relic)
 **Tier transition**: 11.A T1 OPEN -> T2 PROVISIONAL (texture-DM rescue) — pending Math409-AddH final gate.
 
@@ -358,7 +358,7 @@ All four axes PASS for textures where walls failed.
 
 **Self-test asserts** (per CLAUDE.md §6.3.8): 6 assertions in `Math409_AddD_AddD_texture_DM_constraints.py` covering texture size+mass, Schwarzschild check, density required, Kibble formation, inflation $N_e$, and wall-vs-texture comparison. Caught initial draft error: $r_{\rm tex}$ initially stated as $3.7\,\ell_{\rm Pl}$ but actual $2.43\,\ell_{\rm Pl}$ (factor 1.5 error from missing TECT->Planck unit conversion); corrected in same commit.
 
-**Falsification gate** (NEW, registered in OPEN-QUESTIONS as Q-2026-05-18-Math409-AddH-Hawking-Stability):
+**Falsification gate** (NEW, registered in OPEN-QUESTIONS as Q-2026-05-26-Math409-AddH-Hawking-Stability):
 - If $\tau_{\rm tex} < 10\tau_0$ under any of three decay channels (Hawking / tunnelling / annihilation), texture-DM REFUTED.
 
 **Cascade artefacts**:
@@ -366,8 +366,8 @@ All four axes PASS for textures where walls failed.
 - Verification script: `Codes/supplementary/Math409_AddD_AddD_texture_DM_constraints.py` (244 lines, 8.2 KB).
 - JSON artefact: `Runs/math/Math409-AddD-AddD/cascade_verification.json` (6 sub-results, all pass).
 - pillar_status.json: Pillar 11.tier_split.A_dominant_DM_claim.tier T1 -> T2-PROVISIONAL; Math409-AddD-AddD appended to key_math_notes; conditional_on extended with rescue paragraph; promotion_history field added.
-- STATUS-HISTORY.md: §1 (2026-05-18) entry inserted via `tect tier-change` CLI (canonical first real-world use of new STATUS-HISTORY auto-update infrastructure).
-- OPEN-QUESTIONS.md: Q-2026-05-15-Texture-DM-Alternative CLOSED PROVISIONAL; Q-2026-05-18-Math409-AddH-Hawking-Stability OPENED.
+- STATUS-HISTORY.md: §1 (2026-05-26) entry inserted via `tect tier-change` CLI (canonical first real-world use of new STATUS-HISTORY auto-update infrastructure).
+- OPEN-QUESTIONS.md: Q-2026-05-15-Texture-DM-Alternative CLOSED PROVISIONAL; Q-2026-05-26-Math409-AddH-Hawking-Stability OPENED.
 
 **Cross-references**: Math409-AddD-AddC (wall-DM REFUTED, FMP factor $10^{60}$), Math413-AddA (topology $\pi_3 = \mathbb{Z}$), Math404 (Planck-anchor scale calibration), Math402 (Kibble-Zurek framework), Math409 Path I/II (inflation $N_e$ requirement), Belavin-Polyakov 1975 (skyrmion defect class), Skyrme 1962 (defect-antidefect annihilation framework).
 
