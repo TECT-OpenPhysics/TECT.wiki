@@ -1,8 +1,103 @@
 # Changelog (recent 50 entries)
 
-*Auto-synced 2026-05-19 UTC.*
+*Auto-synced 2026-05-26 UTC.*
 
 Full history: [`CHANGELOG.md`](https://github.com/TECT-OpenPhysics/TECT/blob/main/CHANGELOG.md) on GitHub.
+
+---
+
+## [Theory/Neutral] Math412 — RH sector + U(1)_{B-L} origin + ν_R relic abundance via gravitational reheating: Pillar 11.B T4 retained with 2 follow-up gates — 2026-05-19
+
+
+**Theory tag**: `Math412-RH-sector-U1-B-L-nuR-relic-abundance-2026-05-19`
+**Pillar**: 11.B. **Tier**: T4 STRONG EVIDENCE **retained** (no T5 promotion).
+
+**Trigger**: Math408 §5 LRSM cascade requires explicit identification of U(1)$_{B-L}$ origin + ν_R sector. Math407-AddA Round-2 audit allocated 11.B as "subdominant relic + bulk DM from ν_R". This note derives both.
+
+**Results**:
+
+| Item | Verdict |
+|---|---|
+| **U(1)$_{B-L}$ origin** | TECT-derived from SO(10) → SU(5) × U(1)$_\chi$ (Math157 16-rep) |
+| **ν_R identification** | SM singlet, $(B-L) = +1$, 3 generations |
+| **$M_{\nu_R}$ scale** | $y_{\nu_R} \cdot v_R \approx 10^{14}$ GeV (natural Yukawa) |
+| **$\Omega_{\nu_R} h^2 = 0.12$ closure** | Requires $T_{\rm reh} \in [3 \times 10^{12}, 2 \times 10^{13}]$ GeV |
+| **TECT inflation T_reh** | Achievable via inflaton Yukawa $y_{\rm inf-matter} \sim 10^{-4}$ to $7 \times 10^{-4}$ |
+| **CRITICAL CAVEAT**: ν_R stability | Problematic at $M = 10^{14}$ GeV; $\tau \sim 10^{-38}$ s under standard mixing |
+
+**U(1)$_{B-L}$ TECT origin**: anomaly-free combination of $U(1)_\chi$ (from SO(10) breaking) + hypercharge. SM fermion charges (B-L) cancellation: $3 \times (1/3) + 3 \times (-1/3) + 3 \times (-1/3) + (-1) + 1 + 1 = 0$. \checkmark
+
+**Relic abundance derivation**: gravitational reheating gives
+$$Y_{\nu_R} = \frac{N_{\nu_R}}{g_*} \left(\frac{T_{\rm reh}}{M_{\rm Pl}}\right)^3 \alpha_{\rm grav}, \quad \alpha_{\rm grav} \sim 10^{-3}.$$
+For $\Omega_{\nu_R} h^2 = 0.12$ and $M_{\nu_R} = 10^{14}$ GeV: $T_{\rm reh} = 8.1 \times 10^{12}$ GeV (in closure window).
+
+**Two critical gates for T5 promotion**:
+- **G3-A** (Math412-AddA, target 2026-10-31): TECT-derived inflaton-matter Yukawa $y_{\rm inf-matter}$ from BCC channel structure. PASS if $y \in [10^{-4}, 7 \times 10^{-4}]$.
+- **G3-B** (Math412-AddB, target 2026-11-30): ν_R cosmological stability. PASS if $\tau_{\nu_R} > 10\tau_0$ either via small mixing or sub-keV mass.
+
+**Self-adversarial review identified** the stability issue (Objection γ) leading to honest verdict downgrade from "INTERIM POSITIVE" to "NEUTRAL". Joint PASS confidence: 20-25%.
+
+**Self-test asserts** (per CLAUDE.md §6.3.8): 8 in `Codes/supplementary/Math412_nuR_relic_abundance.py` covering U(1)$_{B-L}$ anomaly, $M_{\nu_R}$ scale, $Y_{\nu_R}$ required, closure window, TECT inflation T_reh, stability problem, POSTMORTEM §8.8 cross-audit, composite verdict. All 8 PASS.
+
+**POSTMORTEM §8.8 cross-audit** with Math410 (same-day sister note): no numerical inheritance conflict (Math410 = Brazovskii cubic anisotropy; Math412 = cosmological DM abundance). Shared TECT-canonical parameter usage consistent. \checkmark
+
+**Implication for TECT TOE qualification (post-Math409-AddH-AddA-AddA)**: combined with the Math409-AddH-AddA-AddA INTERIM NEGATIVE on 11.A texture-DM, TECT's predicted DM mechanism shifts from "TECT defects as dominant DM" (11.A, fading) to "ν_R via LRSM cascade + gravitational reheating" (11.B, advancing — but with the stability caveat that may push toward warm-DM keV regime). The latter is more standard but still TECT-derived via the SO(10) chain. If both G3-A and G3-B close positively, Pillar 11.B becomes the canonical TECT DM mechanism — PAPER-READY first-tier result.
+
+**Cascade artefacts**:
+- Math note: `Docs/math/TECT-Math412-RH-Sector-U1-B-L-nuR-Relic-Abundance.tex.txt` (304 lines, 21.8 KB).
+- Script: `Codes/supplementary/Math412_nuR_relic_abundance.py` (11 KB, 8 asserts PASS).
+- JSON: `Runs/math/Math412/cascade_verification.json`.
+- pillar_status.json: Pillar 11 key_math_notes + 11.B conditional_on + falsification_gates extended.
+
+**Cross-references**: Math408 (parent), Math407-AddA (11.B split origin), Math157 (SO(10) anomaly-free 16), Math404 (Planck-anchor), Math409 (inflation N_e ~ 50-70), Math410 (same-day sister, §8.8 cross-audit clean), Mishra-Modak-Mohapatra 2018 (gravitational ν_R), Asaka-Shaposhnikov 2005 (νMSM warm-DM).
+
+---
+
+---
+
+## [Theory/Interim-Negative] Math410 — Pillar 6 gates F1+F2 explicit calc + T_{2u} structural absence: T4 retained, 3 follow-up paths identified — 2026-05-19
+
+
+**Theory tag**: `Math410-Pillar6-T2g-eigenvector-T2u-shell-beta-cubic-gates-F1-F2-2026-05-19`
+**Pillar**: 6. **Tier**: T4 STRONG EVIDENCE **retained** (no T5 promotion).
+
+**Trigger**: Math408 §4 pre-registered falsification gates F1 (1-loop $\beta_{\rm cubic}$ sign) and F2 (residual shift symmetry of $\delta\phi^a$). Math410 delivers explicit calculations.
+
+**Results**:
+
+| Item | Result | Verdict |
+|---|---|---|
+| **T_{2g} eigenvector basis** | Explicit construction $T_{xy}=(\xi_1-\xi_5)/\sqrt{2}$ etc., traceless, unit-norm | PASS |
+| **T_{2u} shell search (shells 1-3)** | Shell 1: $A_{1g}\oplus E_g\oplus T_{2g}$; Shell 2: $A_{1g}\oplus T_{1u}\oplus A_{2u}\oplus T_{2g}$; Shell 3: $A_{1g}\oplus E_g\oplus T_{1u}$ — **NO $T_{2u}$** | **NEW NEGATIVE** |
+| **Gate F1: $\beta_{\rm cubic}$ sign** | $A^* = +0.021\,M_{\rm Pl}^2$ (band $[+0.007, +0.062]$) — POSITIVE, cubic RELEVANT in IR | **FAIL at 1-loop** |
+| **Gate F2: shift symmetry** | $m^2_{T_{2g}} = 0.84\,M_{\rm Pl}^2$ (Planck-scale mass) — shift broken; Stueckelberg circular | **PARTIAL** |
+
+**Key new finding**: The parity-conjugate $T_{2u}$ irrep (needed for $SO(4)$ adjoint doubling in Pathway B) is **structurally absent** from BCC shells 1-3. First appearance at shell 8 ($|q| = \sqrt{6}\,q_*$, beyond Brazovskii cutoff). This is an additional structural obstacle to Pathway B not flagged in Math408.
+
+**Gate F1 derivation**: Brazovskii shell-mode loop with Reading H attractive quartic ($\lambda_4 < 0$):
+$$\delta A^{\rm 1-loop} = -\frac{\lambda_4 q_*^2}{24\pi (r_R/\gamma)^{3/2}} = +\frac{|\lambda_4| q_*^2}{24\pi (r_R/\gamma)^{3/2}}.$$
+The IR fixed point at $\beta_A = 0$ gives $A^* = |\lambda_4| q_*^2 / (48\pi (r_R/\gamma)^{3/2}) > 0$. Cubic anisotropy is RELEVANT, $O_h$ retained at IR — opposite to standard Aharony $\lambda > 0$ result.
+
+**Gate F2 obstacle**: $T_{2g}$ triplet has Planck-scale mass $m \approx 0.92\,M_{\rm Pl} \approx 1.1 \times 10^{19}$ GeV. Shift symmetry is explicitly broken; the proposed Stueckelberg restoration (Math408 §3) is circular because the Stueckelberg field $\chi^a$ is only well-defined under the SO(4) emergent symmetry that F2 is supposed to enable.
+
+**Self-test asserts** (per CLAUDE.md §6.3.8): 8 in `Codes/supplementary/Math410_beta_cubic_T2g_basis.py`: T_{2g} traceless, T_{2g} unit-norm, shell-1/2/3 decompositions, T_{2u} absence, $A^*$ positivity, $m_{T_{2g}}^2$ value. All 8 PASS.
+
+**Three follow-up paths identified**:
+1. **Math410-AddA**: exact-RG (Wetterich) calculation of $\beta_{\rm cubic}$ in non-standard $\lambda < 0$ Brazovskii regime. Could reveal $A^* < 0$ critical region. Target 2026-09-30.
+2. **Math410-AddB**: reformulate Pathway B without strict $T_{2u}$ doubling requirement (e.g., emergent Aharony doubling at IR fixed point). Target 2026-10-31.
+3. **Math411** (already queued): independent Stueckelberg field origin from TECT-internal structure (e.g., higher-form symmetry, separate condensate sector) decoupled from SO(4) emergence. Target 2026-06-30.
+
+**Cascade artefacts**:
+- Math note: `Docs/math/TECT-Math410-T2g-Eigenvector-T2u-Shell-Beta-Cubic.tex.txt` (363 lines, 30.4 KB).
+- Script: `Codes/supplementary/Math410_beta_cubic_T2g_basis.py` (12 KB, 8 asserts PASS).
+- JSON: `Runs/math/Math410/cascade_verification.json`.
+- pillar_status.json: Math410 appended to Pillar 6 key_math_notes; conditional_on extended.
+
+**Cross-references**: Math408 (parent), Math406 (eigenvalue $\delta_{T_{2g}} = 1.18$), Math404 (Planck-anchor), Math401 (Reading H), Math400-AddE ($r_R = 0.42$), Aharony 1977 (standard $\lambda > 0$), Wetterich 1993 (exact-RG for Math410-AddA), Stueckelberg 1957.
+
+**Honest assessment**: this is INTERIM NEGATIVE on Pathway B but does not refute Pillar 6 closure; only the literal SO(4)-adjoint identification is structurally blocked. Math411 + Math410-AddB remain as Pillar 6 promotion routes.
+
+---
 
 ---
 
@@ -2825,76 +2920,6 @@ with locked $(\mu^2,\lambda,\gamma,Y,Z,q_0)=(+0.005\text{ or }+0.26,-0.43,+1.62,
 **Status**: 20-TURN AUTONOMOUS RESEARCH CYCLE COMPLETE. Pillar 4 closure archived. Next cycle (Turns 21+) addresses Pillars 6, 10, 11 and Stage-1 SEALED.
 
 ---
-
----
-
----
-
-## [Theory] Math357: Turn 4 Hessian Stability Framework for BCC Vacuum — 2026-05-09
-
-
-**Theory tag**: `Math357-Hessian-Stability-BCC-Vacuum-Turn4-2026-05-09`
-**Classification**: ANALYTICAL FRAMEWORK (foundational for Lemma E_3' closure)
-**Significance**: Establishes mathematical structure for verifying BCC vacuum is a LOCAL MINIMUM of Brazovskii free energy. Necessary condition for E_3' cosmological uniqueness. Framework complete; eigenvalue computation deferred to Turn 5. Defines Hessian operator, Goldstone/rotational zero-modes, massive-mode classification, and Lanczos numerical strategy. Pre-registers falsification criterion: if λ_min^{massive} < -10^{-3} (Brazovskii units), BCC is saddle point → E_3' FALSIFIED.
-
-**Key contributions**:
-- Hessian operator definition and spectral structure
-- Goldstone mode inventory (3 translational + 3 rotational = 6 zero-modes expected)
-- Classification of massive spectrum (soft, elastic, gapped)
-- Discrete Fourier-space formulation for Lanczos computation
-- Boundary conditions (periodic BCC unit cell)
-- Expected eigenvalue ranges (verification targets)
-- Quantitative sanity checks and pre-registered falsification gate
-
-**Next steps** (Turns 5-6):
-- Turn 5 (Math358): Lanczos eigenvalue computation (N=16, N=32, N=64)
-- Turn 6 (Math359): Verify all non-Goldstone modes are positive
-
-**Files added**: `+Docs/math/TECT-Math357-Hessian-Stability-Framework-BCC-Vacuum.tex.txt`
-
-**Status**: STRONG DRAFT. Framework ready for implementation.
-
----
-
----
-
-## [Infrastructure] Math356 + pillar_status.json: Turn 3 Pillar 4 Lemma A/B T6 Promotion Sync — 2026-05-09
-
-
-**Theory tag**: `Math356-Turn3-Infrastructure-Sync-Pillar4-2026-05-09`
-**Classification**: INFRASTRUCTURE UPDATE (JSON canonical-source sync)
-**Significance**: Per CLAUDE.md §3 (atomic-write rule) and §20 (infrastructure-theory co-stabilization), Turns 1–2 mathematical work (Math354 diagnostic + Math355 Lemma A audit) must propagate immediately to canonical tier database. Turn 3 executes mandatory pillar_status.json update: (1) Lemma A (Math221-AddC) added to Pillar 4 conditional_on as **T6 PROVED CONDITIONAL** (Math355 audit-confirmed 2026-05-09); (2) Lemma B (Math220-AddB) tier corrected from T3 → **T6 PROVED CONDITIONAL** (Math277 audit-confirmed 2026-05-01); (3) Lemma E_3' (Math218-AddA) explicitly marked as **T2 CONJECTURE** (true blocker for Pillar 4 sub-task 2 T6 closure). Composite tier remains T2 (rate-limiting step is Lemma E_3').
-
-**Infrastructure changes**:
-- `Codes/config/pillar_status.json`: Pillar 4 conditional_on list completely revised. All three lemmas now explicit with tiers, audit dates, and supporting Math notes.
-- `Docs/math/TECT-Math356-Turn3-Infrastructure-Sync-Pillar4.tex.txt`: Documentation of cascade_update.py preview status and deferral of full GitHub publish (no token).
-
-**Key findings**:
-- Lemma A (Math221-AddC): **T6 PROVED CONDITIONAL** (Turns 1–2 audits complete) ✓
-- Lemma B (Math220-AddB): **T6 PROVED CONDITIONAL** (prior Math277 audit, now correctly reflected in JSON) ✓
-- Lemma E_3' (Math218-AddA): **T2 CONJECTURE** (Turns 4–9 will attempt T2→T6 upgrade) ✓
-- Composite tier: min(T6, T6, T2) = **T2** (unchanged from prior stale calculation, but now explicitly justified)
-- cascade_update.py preview (steps 1–4): PASS (schema validation, Website regeneration, verify_website checks all OK; no errors)
-- Drift on A3 axis (pillar_status.json): **RESOLVED** per CLAUDE.md §20
-
-**Deferral decisions** (documented in Math356):
-- Full cascade_update.py run with token: deferred to Turn 16–18 (post-Lemma-E_3'-resolution) or immediate snapshot if Turns 4–10 complete sooner
-- TOE-FACT-SHEET.md narrative update: deferred to Turn 14 (coordinator pass)
-- EVIDENCE-INDEX.md row addition: deferred to Turn 14 (coordinator pass)
-
-**Atomic-write checklist** (partial completion, deferred elements documented):
-- [✓] Math note: Math356 created
-- [✓] CHANGELOG: entry added (this section)
-- [✓] pillar_status.json (canonical source): Pillar 4 conditional_on updated
-- [□] TOE-FACT-SHEET.md: update deferred to Turn 14 (coordinator)
-- [□] EVIDENCE-INDEX.md: update deferred to Turn 14 (coordinator)
-- [PENDING] git commit: atomic commit of Math356 + CHANGELOG + pillar_status.json
-
-**Next step**: Turn 4 (begin Lemma E_3' analysis; baseline is now canonical per Turn 3 sync).
-
-**Files modified**: `Codes/config/pillar_status.json` (Pillar 4 conditional_on rewrite), `+Docs/math/TECT-Math356-Turn3-Infrastructure-Sync-Pillar4.tex.txt`, `CHANGELOG.md` (this entry)
-
-**Status**: Turn 3 complete. Infrastructure canonical-source layer (A3) synchronized. Downstream cascades (A4–A8) pending future snapshot/publish.
 
 ---
 

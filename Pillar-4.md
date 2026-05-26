@@ -1,7 +1,7 @@
 # Pillar 4 — Mass-spectrum closure
 
 **Tier**: T6 — PROVED CONDITIONAL on Reading H interpretive framework (Math400-AddE Path α + Math400-AddF BCC stable channel)  
-**Last sync**: 2026-05-19
+**Last sync**: 2026-05-26
 
 ## Statement
 

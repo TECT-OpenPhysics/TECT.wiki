@@ -1,7 +1,7 @@
 # Pillar 7 — Lorentz emergence
 
 **Tier**: T7 — PROVED  
-**Last sync**: 2026-05-19
+**Last sync**: 2026-05-26
 
 ## Statement
 

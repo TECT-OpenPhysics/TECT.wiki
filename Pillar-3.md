@@ -1,7 +1,7 @@
 # Pillar 3 — One-loop renormalisation
 
 **Tier**: T5 — CLOSED@1-LOOP  
-**Last sync**: 2026-05-19
+**Last sync**: 2026-05-26
 
 ## Statement
 
