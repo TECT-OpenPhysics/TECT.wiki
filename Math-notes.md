@@ -1,6 +1,6 @@
 # Math notes — chronological index
 
-*Auto-synced 2026-05-26 UTC. 566 notes total.*
+*Auto-synced 2026-05-26 UTC. 572 notes total.*
 
 Each entry links to the canonical source in `note/` (the public mirror of `Docs/math/`). The full content is at [TECT-OpenPhysics/TECT/tree/main/note](https://github.com/TECT-OpenPhysics/TECT/tree/main/note).
 
@@ -8,7 +8,13 @@ Each entry links to the canonical source in `note/` (the public mirror of `Docs/
 |---|---|---|
 | Math413 | AddA-Defect-Family-Enumeration-Soliton-Mass-Hierarchy-Gap | [TECT-Math413-AddA-Defect-Family-Enumeration-Soliton-Mass-Hierarchy-Gap.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math413-AddA-Defect-Family-Enumeration-Soliton-Mass-Hierarchy-Gap.tex.txt) |
 | Math413 | Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle | [TECT-Math413-Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math413-Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle.tex.txt) |
+| Math412 | AddA-T-reh-Closure-Window | [TECT-Math412-AddA-T-reh-Closure-Window.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math412-AddA-T-reh-Closure-Window.tex.txt) |
+| Math412 | AddB-nuR-Cosmological-Stability | [TECT-Math412-AddB-nuR-Cosmological-Stability.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math412-AddB-nuR-Cosmological-Stability.tex.txt) |
 | Math412 | RH-Sector-U1-B-L-nuR-Relic-Abundance | [TECT-Math412-RH-Sector-U1-B-L-nuR-Relic-Abundance.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math412-RH-Sector-U1-B-L-nuR-Relic-Abundance.tex.txt) |
+| Math411 | AddA-Antisymmetric-A2g-Cubic | [TECT-Math411-AddA-Antisymmetric-A2g-Cubic.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math411-AddA-Antisymmetric-A2g-Cubic.tex.txt) |
+| Math411 | AddB-Pathway-A-Direct-SO10-Revival | [TECT-Math411-AddB-Pathway-A-Direct-SO10-Revival.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math411-AddB-Pathway-A-Direct-SO10-Revival.tex.txt) |
+| Math411 | Stueckelberg-Direct-B1-B2-F3-F4 | [TECT-Math411-Stueckelberg-Direct-B1-B2-F3-F4.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math411-Stueckelberg-Direct-B1-B2-F3-F4.tex.txt) |
+| Math410 | AddA-Exact-RG-Beta-Cubic | [TECT-Math410-AddA-Exact-RG-Beta-Cubic.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math410-AddA-Exact-RG-Beta-Cubic.tex.txt) |
 | Math410 | T2g-Eigenvector-T2u-Shell-Beta-Cubic | [TECT-Math410-T2g-Eigenvector-T2u-Shell-Beta-Cubic.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math410-T2g-Eigenvector-T2u-Shell-Beta-Cubic.tex.txt) |
 | Math409 | AddA-Horizon-Tempered-Defect-Mass-G4-PARTIAL | [TECT-Math409-AddA-Horizon-Tempered-Defect-Mass-G4-PARTIAL.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math409-AddA-Horizon-Tempered-Defect-Mass-G4-PARTIAL.tex.txt) |
 | Math409 | AddD-AddC-Wall-DM-Bias-Mechanism-REFUTED | [TECT-Math409-AddD-AddC-Wall-DM-Bias-Mechanism-REFUTED.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math409-AddD-AddC-Wall-DM-Bias-Mechanism-REFUTED.tex.txt) |
