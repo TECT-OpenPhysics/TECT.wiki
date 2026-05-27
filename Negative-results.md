@@ -1,11 +1,16 @@
 # Negative results
 
-*Auto-synced 2026-05-26 UTC. 28 entries.*
+*Auto-synced 2026-05-27 UTC. 33 entries.*
 
 Source: `Docs/status/NEGATIVE-RESULTS.md` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/NEGATIVE-RESULTS.md)). `R-` = retracted result; `AUDIT-` = audit-flagged (retained as warning).
 
 | ID | Kind | Summary |
 |---|---|---|
+| **R-2026-05-26-Math410-AddA-PathwayB-SO4-REFUTED** | R- | **Date**: 2026-05-26 |
+| **R-2026-05-26-Math411-AddA-Stueckelberg-Direct-REFUTED** | R- | **Date**: 2026-05-26 |
+| **R-2026-05-26-Math411-AddB-PathwayA-SO10-INSUFFICIENT** | R- | **Date**: 2026-05-26 |
+| **R-2026-05-26-Math412-AddA-Treh-INTERIM-NEGATIVE** | R- | **Date**: 2026-05-26 |
+| **R-2026-05-26-Math412-AddB-nuR-Stability-INTERIM-NEGATIVE** | R- | **Date**: 2026-05-26 |
 | **R-2026-05-26-Math409-AddH-CompactnessSignError** | R- | **Date**: 2026-05-26 |
 | **R-2026-05-11-Math82-AddH-BCC-Vacuum-Refuted** | R- | **Date**: 2026-05-11 |
 | **R-2026-05-11-Math383-Sec3-4-Arithmetic-and-SMA-Hierarchy-Reversal** | R- | **Date**: 2026-05-11 |

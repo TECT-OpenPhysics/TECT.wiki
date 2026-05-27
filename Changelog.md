@@ -1,6 +1,6 @@
 # Changelog (recent 50 entries)
 
-*Auto-synced 2026-05-26 UTC.*
+*Auto-synced 2026-05-27 UTC.*
 
 Full history: [`CHANGELOG.md`](https://github.com/TECT-OpenPhysics/TECT/blob/main/CHANGELOG.md) on GitHub.
 

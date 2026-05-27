@@ -1,6 +1,6 @@
 # Math notes — chronological index
 
-*Auto-synced 2026-05-26 UTC. 572 notes total.*
+*Auto-synced 2026-05-27 UTC. 572 notes total.*
 
 Each entry links to the canonical source in `note/` (the public mirror of `Docs/math/`). The full content is at [TECT-OpenPhysics/TECT/tree/main/note](https://github.com/TECT-OpenPhysics/TECT/tree/main/note).
 

@@ -1,7 +1,10 @@
 # Pillar 8 — Cosmological constant suppression
 
 **Tier**: T7 — PROVED  
-**Last sync**: 2026-05-26
+**Epistemic category**: C1 — Core emergence (TECT-internal, rigorously derived)  
+**Last sync**: 2026-05-27
+
+> **TECT framework positioning** (binding 2026-05-26): TECT is an emergent vacuum-and-gravity framework (7 C1 pillars at T6/T7) with an unresolved gauge-sector completion (Pillar 6 standard routes EXHAUSTED) and phenomenological dark-matter/quantum-origin pillars open. TOE-level claim SUSPENDED until non-standard rescue independently derived (per Math411-AddB §10).
 
 ## Statement
 
