@@ -2,7 +2,7 @@
 
 **Tier**: T6 — PROVED CONDITIONAL  
 **Epistemic category**: C1 — Core emergence (TECT-internal, rigorously derived)  
-**Last sync**: 2026-05-27
+**Last sync**: 2026-05-29
 
 > **TECT framework positioning** (binding 2026-05-26): TECT is an emergent vacuum-and-gravity framework (7 C1 pillars at T6/T7) with an unresolved gauge-sector completion (Pillar 6 standard routes EXHAUSTED) and phenomenological dark-matter/quantum-origin pillars open. TOE-level claim SUSPENDED until non-standard rescue independently derived (per Math411-AddB §10).
 
@@ -16,6 +16,7 @@ This pillar is currently classified at tier **T6** (PROVED CONDITIONAL) per the 
 
 **Conditional on**:
 - Spectral gap closure (Math82)
+- Math415 (2026-05-27, A-Round 1 of C1 closure programme): Pillar 2 hypothesis set H_2^RH = {H_{2,1}^gap (Math82 reformulated under Reading H — Hessian eigenvalue λ_min^{BCC-channel} = r_R·Θ_1 > 0 derivable from Math400-AddE Path α + Math400-AddF channel stability)}; T6 PROVED CONDITIONAL retained; T7 promotion path Math415-AddB queued (continuum-limit verification of Math400-AddF channel stability). Verified Math415_pillar1_pillar2_audit.py 6/6 self-test asserts PASS.
 
 ## Key Math notes
 

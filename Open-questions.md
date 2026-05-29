@@ -1,6 +1,6 @@
 # Open questions
 
-*Auto-synced 2026-05-27 UTC. 134 active, 8 archived. Newest first.*
+*Auto-synced 2026-05-29 UTC. 143 active, 8 archived. Newest first.*
 
 Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/OPEN-QUESTIONS.md)). Each active item also exists as an open GitHub Issue with prefix `[Q-...]`. Archived items have their issues closed.
 
@@ -8,6 +8,15 @@ Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysi
 
 | ID | Pillar | Tier | Summary |
 |---|---|---|---|
+| **Q-2026-05-27-Infra-IntegrityAudit-Truncation** | — | — | `Codes/scripts/integrity_audit.py` pre-existing truncation (no `__main__` block; silently exits 0 with no output) — **OPENED 2026-05-27 (Math420 cascade verification side-finding)** — **MEDIUM priority (infrastructure)** |
+| **Q-2026-05-27-Math420-AddE-Pillar8-T7-Recursive-Closure** | P8 | T6 | Pillar 8 T7 unconditional promotion path: recursive closure of CP-pair + Casimir + PV + Brazovskii methodologies to terminal textbook axioms — **OPENED 2026-05-27 (Math420-AddC + AddD §7 follow-up)** — **MEDIUM priority (paper-grade closure |
+| **Q-2026-05-27-Math420-AddD-AddA-Pillar8-Sector4-Q5-Numerical** | — | — | Q5 numerical refinement for paper-grade precision (Sector 4 dynamical-background correction coefficient) — **OPENED 2026-05-27 (Math420-AddD §4 contingent follow-up)** — **LOW priority (paper-grade refinement)** |
+| **Q-2026-05-27-Math420-AddC-Pillar8-Sector3-RH-Reformulation** | — | — | Sector 3 BCC Casimir: Reading-H-native reformulation — **OPENED 2026-05-27 (Math420-AddB §7 follow-up)** — **RESOLVED 2026-05-27 (Math420-AddC same-day parallel dispatch)** |
+| **Q-2026-05-27-Math420-AddD-Pillar8-Sector4-RH-IR-Verification** | — | — | Sector 4 Dirac PV: Reading-H Dirac operator IR bound-state verification — **OPENED 2026-05-27 (Math420-AddB §7 follow-up)** — **RESOLVED 2026-05-27 (Math420-AddD same-day parallel dispatch)** |
+| **Q-2026-05-27-Math420-AddB-Pillar8-ReadingH-Compat** | P8 | T6 | Reading H compatibility verification for 4-sector $\Lambda$-cancellation arguments (Math58 cascade) — **OPENED 2026-05-27 (Math420-AddA §5 follow-up)** — **RESOLVED 2026-05-27 (Math420-AddB same-day closure)** |
+| **Q-2026-05-27-Math420-AddB-Pillar8-ReadingH-Compat-SUPERSEDED** | P8 | T3 | Reading H compatibility verification (HIGH priority queue entry, superseded by RESOLVED entry above) — superseded marker |
+| **Q-2026-05-27-Math420-AddA-Pillar8-Attribution-Cleanup** | P8 | T6 | Pillar 8 bookkeeping cleanup: Math58-cascade content audit + reattribution + Math147 dual-attribution resolution — **OPENED 2026-05-27 (Math420 §6 HIGH-priority follow-up)** — **RESOLVED 2026-05-27 (Math420-AddA same-day closure)** |
+| **Q-2026-05-27-Math420-AddA-Pillar8-Attribution-Cleanup-SUPERSEDED** | P8 | T7 | Pillar 8 bookkeeping cleanup: Math58-cascade content audit + reattribution + Math147 dual-attribution resolution — **SUPERSEDED 2026-05-27 by Math420-AddA closure (see above)** — superseded entry marker; see resolution above |
 | **Q-2026-05-26-Math409-AddH-AddA-AddA-AddA-Exact-RG-Definitive** | P11 | T1 | Exact-RG Wetterich definitive test of TECT-Brazovskii running-G (B2 closure / refutation) — **OPENED 2026-05-26 (Math409-AddH-AddA-AddA §8 INTERIM NEGATIVE follow-up)** |
 | **Q-2026-05-26-Math409-AddH-AddA-AddA-TECT-RunningG-Calculation** | P11 | T2 | Does TECT-Brazovskii natively support asymptotic-safe Newton constant with $G_{\rm eff}(k_* \sim 0.4\,M_{\rm Pl})/G_{\rm obs} < 1/26$? — **PARTIAL CLOSE 2026-05-26 (1-loop INTERIM NEGATIVE; exact-RG follow-up queued)** |
 | **Q-2026-05-26-Math409-AddH-AddA-AddA-TECT-RunningG-Calculation** | P11 | T2 | Does TECT-Brazovskii natively support asymptotic-safe Newton constant with $G_{\rm eff}(k_* \sim 0.4\,M_{\rm Pl})/G_{\rm obs} < 1/26$? — **OPENED 2026-05-26 (Math409-AddH-AddA §6 Path B2 identification)** |

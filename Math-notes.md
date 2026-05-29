@@ -1,11 +1,27 @@
 # Math notes — chronological index
 
-*Auto-synced 2026-05-27 UTC. 572 notes total.*
+*Auto-synced 2026-05-29 UTC. 588 notes total.*
 
 Each entry links to the canonical source in `note/` (the public mirror of `Docs/math/`). The full content is at [TECT-OpenPhysics/TECT/tree/main/note](https://github.com/TECT-OpenPhysics/TECT/tree/main/note).
 
 | # | Slug | Source |
 |---|---|---|
+| Math421 | AddA-Pillar5-Comprehensive-Cascade | [TECT-Math421-AddA-Pillar5-Comprehensive-Cascade.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math421-AddA-Pillar5-Comprehensive-Cascade.tex.txt) |
+| Math421 | Pillar5-Deep-Dive-Attribution-Audit | [TECT-Math421-Pillar5-Deep-Dive-Attribution-Audit.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math421-Pillar5-Deep-Dive-Attribution-Audit.tex.txt) |
+| Math420 | AddA-Math58-Cascade-Deep-Read | [TECT-Math420-AddA-Math58-Cascade-Deep-Read.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math420-AddA-Math58-Cascade-Deep-Read.tex.txt) |
+| Math420 | AddB-Reading-H-Compatibility-4-Sector | [TECT-Math420-AddB-Reading-H-Compatibility-4-Sector.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math420-AddB-Reading-H-Compatibility-4-Sector.tex.txt) |
+| Math420 | AddC-Sector3-RH-Native-Reformulation | [TECT-Math420-AddC-Sector3-RH-Native-Reformulation.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math420-AddC-Sector3-RH-Native-Reformulation.tex.txt) |
+| Math420 | AddD-AddA-Q5-Numerical-Sandbox-Refinement | [TECT-Math420-AddD-AddA-Q5-Numerical-Sandbox-Refinement.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math420-AddD-AddA-Q5-Numerical-Sandbox-Refinement.tex.txt) |
+| Math420 | AddD-Sector4-RH-Dirac-IR-Bound-State | [TECT-Math420-AddD-Sector4-RH-Dirac-IR-Bound-State.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math420-AddD-Sector4-RH-Dirac-IR-Bound-State.tex.txt) |
+| Math420 | AddE-Recursive-Closure-4-Methodologies | [TECT-Math420-AddE-Recursive-Closure-4-Methodologies.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math420-AddE-Recursive-Closure-4-Methodologies.tex.txt) |
+| Math420 | AddF-Cross-Turn-Adversarial-Audit | [TECT-Math420-AddF-Cross-Turn-Adversarial-Audit.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math420-AddF-Cross-Turn-Adversarial-Audit.tex.txt) |
+| Math420 | Master-Pillar8-Complete-Proof-Archive | [TECT-Math420-Master-Pillar8-Complete-Proof-Archive.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math420-Master-Pillar8-Complete-Proof-Archive.tex.txt) |
+| Math420 | Pillar8-Deep-Dive-Attribution-Audit | [TECT-Math420-Pillar8-Deep-Dive-Attribution-Audit.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math420-Pillar8-Deep-Dive-Attribution-Audit.tex.txt) |
+| Math419 | C1-Sector-Final-Consolidation | [TECT-Math419-C1-Sector-Final-Consolidation.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math419-C1-Sector-Final-Consolidation.tex.txt) |
+| Math418 | C1-Cross-Consistency-Hypothesis-Graph | [TECT-Math418-C1-Cross-Consistency-Hypothesis-Graph.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math418-C1-Cross-Consistency-Hypothesis-Graph.tex.txt) |
+| Math417 | Pillar9-Math404-Reconciliation | [TECT-Math417-Pillar9-Math404-Reconciliation.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math417-Pillar9-Math404-Reconciliation.tex.txt) |
+| Math416 | Pillar3-1Loop-2Loop-Extension-Audit | [TECT-Math416-Pillar3-1Loop-2Loop-Extension-Audit.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math416-Pillar3-1Loop-2Loop-Extension-Audit.tex.txt) |
+| Math415 | Pillar1-Pillar2-Reading-H-Reformulation-Audit | [TECT-Math415-Pillar1-Pillar2-Reading-H-Reformulation-Audit.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math415-Pillar1-Pillar2-Reading-H-Reformulation-Audit.tex.txt) |
 | Math413 | AddA-Defect-Family-Enumeration-Soliton-Mass-Hierarchy-Gap | [TECT-Math413-AddA-Defect-Family-Enumeration-Soliton-Mass-Hierarchy-Gap.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math413-AddA-Defect-Family-Enumeration-Soliton-Mass-Hierarchy-Gap.tex.txt) |
 | Math413 | Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle | [TECT-Math413-Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math413-Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle.tex.txt) |
 | Math412 | AddA-T-reh-Closure-Window | [TECT-Math412-AddA-T-reh-Closure-Window.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math412-AddA-T-reh-Closure-Window.tex.txt) |
