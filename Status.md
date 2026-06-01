@@ -1,6 +1,6 @@
 # Status — TECT Stage-1 scorecard
 
-*Last sync: 2026-05-29 UTC.*
+*Last sync: 2026-06-01 UTC.*
 
 ## Per-pillar tier (canonical)
 
@@ -12,7 +12,7 @@
 | 4 | [[Pillar-4]] — Mass-spectrum closure | **T6** | PROVED CONDITIONAL on Reading H interpretive framework (Math400-AddE Path α + Math400-AddF BCC stable channel) |
 | 5 | [[Pillar-5]] — Topological charge quantisation | **T6** | PROVED CONDITIONAL |
 | 6 | [[Pillar-6]] — Gauge-group emergence | **T4** | STRONG EVIDENCE (Math406 Pathway B SO(4) identification REFUTED at the cubic algebraic level by Math408: 6-band decomposes as A_1g ⊕ E_g ⊕ T_2g, NOT T_1u ⊕ T_1g; only one 3-dim irrep present where adj(SO(4)) requires two independent 3-dim summands. Math408 contributes (i) closure of objection O1 at T7 group-theoretic level; (ii) T3 PROOF SKETCH of Stueckelberg dynamical bridge candidate (objection O2); (iii) T2 CONJECTURE of fluctuation-induced SO(4) emergence with pre-registered falsification gates F1-F4 (objection O3 conditionally resolved via LRSM Higgs cascade). Net Pillar 6: T4 ⊕ T3 ⊕ T2 hybrid; no T5/T6 promotion claimed.) |
-| 7 | [[Pillar-7]] — Lorentz emergence | **T7** | PROVED |
+| 7 | [[Pillar-7]] — Lorentz emergence | **T6** | PROVED CONDITIONAL |
 | 8 | [[Pillar-8]] — Cosmological constant suppression | **T6** | PROVED CONDITIONAL |
 | 9 | [[Pillar-9]] — Newton G derivation | **T7** | PROVED |
 | 10 | [[Pillar-10]] — Planck constant origin | **T0+T2** | REFUTED (classical) + CONJECTURE (phase-transition) |

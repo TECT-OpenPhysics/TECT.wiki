@@ -1,12 +1,18 @@
 # Math notes — chronological index
 
-*Auto-synced 2026-05-29 UTC. 588 notes total.*
+*Auto-synced 2026-06-01 UTC. 597 notes total.*
 
 Each entry links to the canonical source in `note/` (the public mirror of `Docs/math/`). The full content is at [TECT-OpenPhysics/TECT/tree/main/note](https://github.com/TECT-OpenPhysics/TECT/tree/main/note).
 
 | # | Slug | Source |
 |---|---|---|
+| Math424 | C1-T7-Bottleneck-Reading-H-Theorem-Promotion-Programme | [TECT-Math424-C1-T7-Bottleneck-Reading-H-Theorem-Promotion-Programme.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math424-C1-T7-Bottleneck-Reading-H-Theorem-Promotion-Programme.tex.txt) |
+| Math423 | Operator-Hostile-Audit-Acceptance-and-5-Patch-Plan | [TECT-Math423-Operator-Hostile-Audit-Acceptance-and-5-Patch-Plan.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math423-Operator-Hostile-Audit-Acceptance-and-5-Patch-Plan.tex.txt) |
+| Math422 | Master-Pillar7-Complete-Proof-Archive | [TECT-Math422-Master-Pillar7-Complete-Proof-Archive.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math422-Master-Pillar7-Complete-Proof-Archive.tex.txt) |
+| Math422 | Pillar7-Deep-Dive | [TECT-Math422-Pillar7-Deep-Dive.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math422-Pillar7-Deep-Dive.tex.txt) |
 | Math421 | AddA-Pillar5-Comprehensive-Cascade | [TECT-Math421-AddA-Pillar5-Comprehensive-Cascade.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math421-AddA-Pillar5-Comprehensive-Cascade.tex.txt) |
+| Math421 | AddB-c2-Derivation | [TECT-Math421-AddB-c2-Derivation.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math421-AddB-c2-Derivation.tex.txt) |
+| Math421 | Master-Pillar5-Complete-Proof-Archive | [TECT-Math421-Master-Pillar5-Complete-Proof-Archive.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math421-Master-Pillar5-Complete-Proof-Archive.tex.txt) |
 | Math421 | Pillar5-Deep-Dive-Attribution-Audit | [TECT-Math421-Pillar5-Deep-Dive-Attribution-Audit.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math421-Pillar5-Deep-Dive-Attribution-Audit.tex.txt) |
 | Math420 | AddA-Math58-Cascade-Deep-Read | [TECT-Math420-AddA-Math58-Cascade-Deep-Read.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math420-AddA-Math58-Cascade-Deep-Read.tex.txt) |
 | Math420 | AddB-Reading-H-Compatibility-4-Sector | [TECT-Math420-AddB-Reading-H-Compatibility-4-Sector.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math420-AddB-Reading-H-Compatibility-4-Sector.tex.txt) |
@@ -25,6 +31,8 @@ Each entry links to the canonical source in `note/` (the public mirror of `Docs/
 | Math413 | AddA-Defect-Family-Enumeration-Soliton-Mass-Hierarchy-Gap | [TECT-Math413-AddA-Defect-Family-Enumeration-Soliton-Mass-Hierarchy-Gap.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math413-AddA-Defect-Family-Enumeration-Soliton-Mass-Hierarchy-Gap.tex.txt) |
 | Math413 | Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle | [TECT-Math413-Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math413-Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle.tex.txt) |
 | Math412 | AddA-T-reh-Closure-Window | [TECT-Math412-AddA-T-reh-Closure-Window.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math412-AddA-T-reh-Closure-Window.tex.txt) |
+| Math412 | AddB-AddB-AddA-Z2-Charge-Derivation | [TECT-Math412-AddB-AddB-AddA-Z2-Charge-Derivation.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math412-AddB-AddB-AddA-Z2-Charge-Derivation.tex.txt) |
+| Math412 | AddB-AddB-Topological-Decay-Protection | [TECT-Math412-AddB-AddB-Topological-Decay-Protection.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math412-AddB-AddB-Topological-Decay-Protection.tex.txt) |
 | Math412 | AddB-nuR-Cosmological-Stability | [TECT-Math412-AddB-nuR-Cosmological-Stability.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math412-AddB-nuR-Cosmological-Stability.tex.txt) |
 | Math412 | RH-Sector-U1-B-L-nuR-Relic-Abundance | [TECT-Math412-RH-Sector-U1-B-L-nuR-Relic-Abundance.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math412-RH-Sector-U1-B-L-nuR-Relic-Abundance.tex.txt) |
 | Math411 | AddA-Antisymmetric-A2g-Cubic | [TECT-Math411-AddA-Antisymmetric-A2g-Cubic.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math411-AddA-Antisymmetric-A2g-Cubic.tex.txt) |
@@ -379,6 +387,7 @@ Each entry links to the canonical source in `note/` (the public mirror of `Docs/
 | Math109 | Final-Rigor-Synthesis-Rounds-17-20 | [TECT-Math109-Final-Rigor-Synthesis-Rounds-17-20.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math109-Final-Rigor-Synthesis-Rounds-17-20.tex.txt) |
 | Math108 | PV-scheme-2loop-consistency | [TECT-Math108-PV-scheme-2loop-consistency.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math108-PV-scheme-2loop-consistency.tex.txt) |
 | Math107 | Brazovskii-scope-theorem | [TECT-Math107-Brazovskii-scope-theorem.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math107-Brazovskii-scope-theorem.tex.txt) |
+| Math106 | AddA-Round-19-Intra-Sector-Stability | [TECT-Math106-AddA-Round-19-Intra-Sector-Stability.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math106-AddA-Round-19-Intra-Sector-Stability.tex.txt) |
 | Math106 | BCC-bundle-topology | [TECT-Math106-BCC-bundle-topology.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math106-BCC-bundle-topology.tex.txt) |
 | Math105 | Pillar5-PrecisionEW-Consistency | [TECT-Math105-Pillar5-PrecisionEW-Consistency.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math105-Pillar5-PrecisionEW-Consistency.tex.txt) |
 | Math104 | Math97-Brazovskii-Axioms-Uniform-Bound | [TECT-Math104-Math97-Brazovskii-Axioms-Uniform-Bound.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math104-Math97-Brazovskii-Axioms-Uniform-Bound.tex.txt) |

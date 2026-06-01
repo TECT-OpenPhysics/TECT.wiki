@@ -2,7 +2,7 @@
 
 **Tier**: T6 — PROVED CONDITIONAL  
 **Epistemic category**: C1 — Core emergence (TECT-internal, rigorously derived)  
-**Last sync**: 2026-05-29
+**Last sync**: 2026-06-01
 
 > **TECT framework positioning** (binding 2026-05-26): TECT is an emergent vacuum-and-gravity framework (7 C1 pillars at T6/T7) with an unresolved gauge-sector completion (Pillar 6 standard routes EXHAUSTED) and phenomenological dark-matter/quantum-origin pillars open. TOE-level claim SUSPENDED until non-standard rescue independently derived (per Math411-AddB §10).
 
@@ -19,6 +19,7 @@ This pillar is currently classified at tier **T6** (PROVED CONDITIONAL) per the 
 
 ## Key Math notes
 
+- [`Math420-Master-Pillar8-Complete-Proof-Archive`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math420-Master-Pillar8-Complete-Proof-Archive)
 - [`Math58-v3`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math58-v3)
 - [`Math58-v4-sublemma-closure`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math58-v4-sublemma-closure)
 - [`Math58-v5`](https://github.com/TECT-OpenPhysics/TECT/find/main?q=Math58-v5)

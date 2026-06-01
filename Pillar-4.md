@@ -2,7 +2,7 @@
 
 **Tier**: T6 — PROVED CONDITIONAL on Reading H interpretive framework (Math400-AddE Path α + Math400-AddF BCC stable channel)  
 **Epistemic category**: C2 — Secondary emergence (TECT-internal, residual gates)  
-**Last sync**: 2026-05-29
+**Last sync**: 2026-06-01
 
 > **TECT framework positioning** (binding 2026-05-26): TECT is an emergent vacuum-and-gravity framework (7 C1 pillars at T6/T7) with an unresolved gauge-sector completion (Pillar 6 standard routes EXHAUSTED) and phenomenological dark-matter/quantum-origin pillars open. TOE-level claim SUSPENDED until non-standard rescue independently derived (per Math411-AddB §10).
 
