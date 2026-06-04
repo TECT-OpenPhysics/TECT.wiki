@@ -1,11 +1,12 @@
 # Negative results
 
-*Auto-synced 2026-06-01 UTC. 33 entries.*
+*Auto-synced 2026-06-04 UTC. 34 entries.*
 
 Source: `Docs/status/NEGATIVE-RESULTS.md` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/NEGATIVE-RESULTS.md)). `R-` = retracted result; `AUDIT-` = audit-flagged (retained as warning).
 
 | ID | Kind | Summary |
 |---|---|---|
+| **AUDIT-2026-06-04-G4-Kernel-Convention-Offset** | AUDIT- | **Date**: 2026-06-04 |
 | **R-2026-05-26-Math410-AddA-PathwayB-SO4-REFUTED** | R- | **Date**: 2026-05-26 |
 | **R-2026-05-26-Math411-AddA-Stueckelberg-Direct-REFUTED** | R- | **Date**: 2026-05-26 |
 | **R-2026-05-26-Math411-AddB-PathwayA-SO10-INSUFFICIENT** | R- | **Date**: 2026-05-26 |

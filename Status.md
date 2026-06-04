@@ -1,6 +1,6 @@
 # Status — TECT Stage-1 scorecard
 
-*Last sync: 2026-06-01 UTC.*
+*Last sync: 2026-06-04 UTC.*
 
 ## Per-pillar tier (canonical)
 

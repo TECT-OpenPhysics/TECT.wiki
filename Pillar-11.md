@@ -2,7 +2,7 @@
 
 **Tier**: T4|T2-split-PROVISIONAL — SPLIT POST-MATH409-ADDH-ADDA-ADDA (B2 1-loop STRONG NEGATIVE INDICATOR): Pillar 11.A (TECT textures as dominant DM via Path B2 = TECT-Brazovskii asymptotic safety) = T2 INTERIM NEGATIVE, exact-RG pending. Math409-AddH-AddA-AddA explicit 1-loop running-G calculation gives omega_TECT = 4.42 (band [1.5, 13.3]), G_eff(k_*)/G_obs = 0.572 vs required threshold 0.0385 (factor 15 shortfall, structural — well outside scheme-dependence band). Required omega = 148, gap factor 33 above 1-loop estimate (well beyond typical higher-order corrections O(2-3)). Effective Schwarzschild with G_eff: r_tex/r_Sch^eff = 0.067 < 1 (still INSIDE Schwarzschild even with full B2 1-loop credit). PROVISIONAL qualifier RETAINED — formal removal is premature until Math409-AddH-AddA-AddA-AddA exact-RG Wetterich verdict (target 2026-12-31). Most-likely outcome (70-80%) confirms B2 FAIL -> Pillar 11.A T1 OPEN terminal -> TECT dominant DM mechanism defaults to Pillar 11.B (subdominant relic + bulk DM from nu_R via Math408 LRSM cascade, T4 STRONG EVIDENCE UNCHANGED). 11.B is now the LIKELY PRIMARY DM PATH for TECT.  
 **Epistemic category**: C3 — Phenomenological add-on (TECT does NOT predict from internal axioms)  
-**Last sync**: 2026-06-01
+**Last sync**: 2026-06-04
 
 > **TECT framework positioning** (binding 2026-05-26): TECT is an emergent vacuum-and-gravity framework (7 C1 pillars at T6/T7) with an unresolved gauge-sector completion (Pillar 6 standard routes EXHAUSTED) and phenomenological dark-matter/quantum-origin pillars open. TOE-level claim SUSPENDED until non-standard rescue independently derived (per Math411-AddB §10).
 

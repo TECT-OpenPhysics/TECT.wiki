@@ -1,11 +1,16 @@
 # Math notes — chronological index
 
-*Auto-synced 2026-06-01 UTC. 597 notes total.*
+*Auto-synced 2026-06-04 UTC. 602 notes total.*
 
 Each entry links to the canonical source in `note/` (the public mirror of `Docs/math/`). The full content is at [TECT-OpenPhysics/TECT/tree/main/note](https://github.com/TECT-OpenPhysics/TECT/tree/main/note).
 
 | # | Slug | Source |
 |---|---|---|
+| Math426 | AddA-Audit-Acceptance-Body-Corrections-G1prime-Spec | [TECT-Math426-AddA-Audit-Acceptance-Body-Corrections-G1prime-Spec.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math426-AddA-Audit-Acceptance-Body-Corrections-G1prime-Spec.tex.txt) |
+| Math426 | AddB-ThirdPass-Body-Summaries-and-AddE-Citation-Rule | [TECT-Math426-AddB-ThirdPass-Body-Summaries-and-AddE-Citation-Rule.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math426-AddB-ThirdPass-Body-Summaries-and-AddE-Citation-Rule.tex.txt) |
+| Math426 | G4-Kernel-Convention-Reconciliation | [TECT-Math426-G4-Kernel-Convention-Reconciliation.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math426-G4-Kernel-Convention-Reconciliation.tex.txt) |
+| Math425 | Math424-AddA-Audit-Acceptance-and-CS-No-Condensation-Theorem | [TECT-Math425-Math424-AddA-Audit-Acceptance-and-CS-No-Condensation-Theorem.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math425-Math424-AddA-Audit-Acceptance-and-CS-No-Condensation-Theorem.tex.txt) |
+| Math424 | AddA-PathA-Variational-Hartree-Reading-Comparison | [TECT-Math424-AddA-PathA-Variational-Hartree-Reading-Comparison.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math424-AddA-PathA-Variational-Hartree-Reading-Comparison.tex.txt) |
 | Math424 | C1-T7-Bottleneck-Reading-H-Theorem-Promotion-Programme | [TECT-Math424-C1-T7-Bottleneck-Reading-H-Theorem-Promotion-Programme.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math424-C1-T7-Bottleneck-Reading-H-Theorem-Promotion-Programme.tex.txt) |
 | Math423 | Operator-Hostile-Audit-Acceptance-and-5-Patch-Plan | [TECT-Math423-Operator-Hostile-Audit-Acceptance-and-5-Patch-Plan.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math423-Operator-Hostile-Audit-Acceptance-and-5-Patch-Plan.tex.txt) |
 | Math422 | Master-Pillar7-Complete-Proof-Archive | [TECT-Math422-Master-Pillar7-Complete-Proof-Archive.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math422-Master-Pillar7-Complete-Proof-Archive.tex.txt) |

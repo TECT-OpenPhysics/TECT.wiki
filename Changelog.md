@@ -1,8 +1,81 @@
 # Changelog (recent 50 entries)
 
-*Auto-synced 2026-06-01 UTC.*
+*Auto-synced 2026-06-04 UTC.*
 
 Full history: [`CHANGELOG.md`](https://github.com/TECT-OpenPhysics/TECT/blob/main/CHANGELOG.md) on GitHub.
+
+---
+
+## [Theory/Audit-Acceptance/Body-Summaries] Math426-AddB — third operator pass ACCEPTED: in-body corrected summaries installed in Math400-AddE / Math424-AddA / Math425 (operator exact LaTeX); BINDING AddE citation rule (papers must cite Math426-corrected values only) — 2026-06-04
+
+
+**Theory tag**: `Math426-AddB-ThirdPass-Body-Summaries-and-AddE-Citation-Rule-2026-06-04`
+**Operator third-pass verdict**: direction accepted; "body corrections complete" REJECTED — summaries still led with offset-variable conclusions. Binding state line: "Reading H survives only as corrected-canonical isotropic-Hartree evidence; G1' decides whether it survives the next serious attack."
+**Installed (operator exact LaTeX)**: Math424-AddA §0bis Corrected Summary (MF condensates EXIST at r_braz = mu2 = 0.005; surviving result = Hartree restoration A* = 0 x4; §0 box marked offset-variable historical); Math425 §0ter Final Production-Convention Statement (+ §1 corollary 3.838 phrase corrected to production 0.0876 with Hartree deferral); Math400-AddE §0bis Supersession Notice (r_R 0.4193/M 0.0960 = offset variable; corrected 0.3045/0.1094; Path-alpha qualitative survival; G6 sweep recompute) + **BINDING CITATION RULE: papers/master docs cite Math426-corrected values, never AddE's offset numbers**.
+**Layering circuit-breaker**: this is the LAST patch layer for these three notes; any further change triggers a clean Final-Consolidation re-issue (§6.3.5(c)).
+**State unchanged**: G4 closed; r_braz = K(q0) = mu2 forensic fact; axiom not theorem; corrected-canonical Reading-H = T4 STRONG EVIDENCE (single-shell isotropic-Hartree); P5/P7/P8 frozen; next gate G1' (spec in Math426-AddA §2).
+**Evidence**: `Docs/math/TECT-Math426-AddB-ThirdPass-Body-Summaries-and-AddE-Citation-Rule.tex.txt`; safe_write --verify clean on all five touched notes.
+
+---
+
+---
+
+## [Theory/Audit-Acceptance/Body-Corrections] Math426-AddA — Math426 verdict ACCEPTED twice (initial + repeat adversarial pass); operator-directed BODY corrections applied to Math425 (10 sites) + Math424-AddA (3 sites) + OPEN-QUESTIONS; G1' dispatch specification recorded — 2026-06-04
+
+
+**Theory tag**: `Math426-AddA-Audit-Acceptance-Body-Corrections-G1prime-Spec-2026-06-04`
+**Operator verdicts**: Math426 = "a correction that must be accepted" (operator verdict; Korean original in conversational layer); repeat adversarial pass UPHELD with narrowed binding phrasing: "Reading H survives at corrected canonical Hartree level, but H_RH-BCC-channel is still not a theorem." Banners alone insufficient — stale body assertions corrected directly.
+**Body corrections (global-replacement discipline; deprecated boundary −0.156966 / margin 3.838 now appear only inside supersession disclaimers)**: Math425 title de-claimed + §0bis Corrected Status (operator's exact LaTeX) + boxed region → mu^2 > 0.0570679 (production convention) + corollary/table/§4/§5/§8 fixes; Math424-AddA §5bis Corrected Canonical Reading Selection (operator's exact LaTeX: A* = 0 for all four readings at r_braz = 0.005, r_R = 0.3045, M_R = 0.1094; sub-result (a) offset-variable only, (b) load-bearing) + β-objection + G1' fixes; OPEN-QUESTIONS inline supersession.
+**G1' dispatch spec recorded** (next mainline, priority 1): inf over anisotropic-Bragg trial propagators of F_var[R; A, r̂, Σ_Bragg] ≥ F_var[R_H] at r_braz = 0.005; two-parameter Bragg-cone trial family; pre-registered failure mode = Math424 Outcome-3. Then G3' > G6 > Step-5; P5/P7/P8 tier re-judgement only after.
+**Tier state unchanged**: corrected-canonical Reading-H selection = T4 STRONG EVIDENCE (single-shell isotropic-Hartree class); axiom NOT a theorem; no pillar tier change.
+**Evidence**: `Docs/math/TECT-Math426-AddA-Audit-Acceptance-Body-Corrections-G1prime-Spec.tex.txt`; patched notes verified (safe_write --verify clean; post-patch global re-grep clean).
+
+---
+
+---
+
+## [Theory/Gate-Execution + Audit-Rollback/C1-T7-Bottleneck] Math426 — G4 FIRED + RESOLVED: kernel-convention offset found (AddE r = K(0), not shell mass); Math400-AddF reconciled; Math425 canonical claim retracted; Reading-H selection now rests on verified Hartree restoration at corrected canonical — 2026-06-04
+
+
+**Theory tag**: `Math426-G4-Kernel-Convention-Reconciliation-2026-06-04`
+**Trigger**: operator audit of Math425 (G4 designated top priority: potential contradiction between CS no-condensation theorem and Math400-AddF N=64 BCC local min).
+**Forensics (code-anchored, 10/10 asserts)**: production kernel K(q) = r_eff + Zq^2 + Yq^4 with Z = −2Yq0^2 ≡ mu2 + Y(q^2−q0^2)^2; plane-wave extraction on the production-faithful functional measures K(q0) = mu2 = +0.005 and K(0) = mu2 + Yq0^4 = +0.219 to 1e-8. The Math400-AddE mapping used K(0) as the Brazovskii mass — uniform +0.214 offset propagated AddE → Math401 → Math424-AddA → Math425 via note-to-note citation without code-level check.
+**Partial retractions (AUDIT-STATUS banners added)**: Math425 canonical no-condensation claim RETRACTED (valid region mu2 > u^2/(4v) = 0.0571; theorem mathematics unaffected); Math424-AddA sub-result (a) inverts under production convention (corrected-canonical MF discriminants +24/+5198/+30360/+182822 — condensates EXIST); Math400-AddE numbers re-scoped (corrected canonical r_R = 0.3045, M = 0.1094 vs offset-variable 0.4193/0.0960).
+**What survives (the physics)**: Math400-AddF N=64 BCC local min RECONCILED (expected at MF under correction); corrected-canonical HARTREE comparison still collapses all four condensate readings to A* = 0 — **Reading H selected by Brazovskii fluctuation restoration** (the 1975 mechanism), T4 STRONG EVIDENCE within single-shell isotropic-Hartree class; Path-alpha unique positive r_R survives; CS bound J ≤ 1 remains exact and closes condensation for mu2 > 0.0571.
+**Gate re-binding**: G4 CLOSED; **G1' anisotropic-Bragg Hartree now AT CANONICAL (load-bearing, top priority)**; G3' co-priority; G6 NEW recomputation cascade (AddE sweep, Math401 lexicon, Math424-AddA window); Step-5 unchanged. Axiom NOT promoted; no pillar tier change.
+**Recurrence-class lesson (binding)**: §6.5 theory-currency audits MUST verify mapping conventions against the production-code kernel (plane-wave extraction = standard probe), not sibling notes alone.
+**Evidence**: `Docs/math/TECT-Math426-G4-Kernel-Convention-Reconciliation.tex.txt` + `Codes/supplementary/Math426_g4_kernel_reconciliation.py` + `Runs/math/Math426/g4_kernel_reconciliation.json` + NEGATIVE-RESULTS `AUDIT-2026-06-04-G4-Kernel-Convention-Offset`.
+
+---
+
+---
+
+## [Theory/Audit-Acceptance + Theorem/C1-T7-Bottleneck] Math425 — Math424-AddA hostile audit ACCEPTED (3 attacks + sentence defect; patches P1–P3 applied) + Cauchy–Schwarz no-condensation theorem: G2 CLOSED at canonical; H2 dissolved at mean-field level for mu^2 > −0.157 — 2026-06-04
+
+
+**Theory tag**: `Math425-Math424-AddA-Audit-Acceptance-and-CS-No-Condensation-Theorem-2026-06-04`
+**Operator audit (2026-06-04) verdicts archived**: Math424-AddA = "successful partial closure"; tier T5 CLOSED@1-LOOP conditional {H2,H3,H4} correct, must not rise; Attack 1 (criterion is Q4^2/(Q2 Q6), zero-phase NOT established conservative — G2 mandatory), Attack 2 (isotropic-gap bias on mu^2<0 restoration), Attack 3 (single-shell restriction), sentence defect ("Hartree terms only ADD positive effective mass" — wrong since 3uM < 0; net correction +0.2002 is what stabilises). ALL ACCEPTED IN FULL.
+**NEW THEOREM (CS no-condensation bound)**: for the locked canonical MF functional (u=−0.86, v=+3.24, K ≥ r), any non-zero stationary configuration requires u^2 J ≥ 4rv with J = <phi^4>^2/(<phi^2><phi^6>); Cauchy–Schwarz gives J ≤ 1 for ANY real field (any phases, amplitudes, spectrum incl. multi-shell); hence NO mean-field condensate of any form for r > r* = u^2/(4v) = 0.0570679, i.e. mu^2 > mu^2* = −0.156966. Canonical margin 4rv/u^2 = 3.83812. T6 PROVED CONDITIONAL on H_F (locked functional form) + finite cell-averaged moments.
+**Consequences**: G2 closed in the strongest form for mu^2 > mu^2* (operator's sup-inequality holds with sup ≤ 1 vs threshold 3.838); H2 single-shell restriction dissolved at MF level there (spectrum-agnostic proof); Math424-AddA sub-result (a) strictly subsumed (lattice J values 0.900/0.662/0.729/0.575 — independent CS consistency check of the enumeration). Adversarial probe CONFIRMS Attack 1 (BCC J rises 0.575→0.848 under phase/amplitude optimisation) while staying ≤ 1. 18/18 scripted claims PASS.
+**Gate re-binding**: G1' residual only mu^2 < −0.157; G3' = Hartree-level ensemble comparison (MF closed); G4 NEW reconciliation gate (Math400-AddF N=64 BCC local-min snapshot vs this theorem — discretisation/convention/constraint audit, UPHELD objection, blocks over-claiming); G5 constants lock. Axiom H_RH-BCC-channel still NOT promoted; no pillar tier change (§15.5).
+**Patches applied to Math424-AddA (same commit)**: P1 §3.1 net-Hartree-correction sentence; P2 §6 beta objection corrected + resolved-at-canonical; P3 §8 gates re-scoped + G4 added. Global-replacement discipline: defect-class grep 2 hits → 0 hits.
+**Evidence**: `Docs/math/TECT-Math425-Math424-AddA-Audit-Acceptance-and-CS-No-Condensation-Theorem.tex.txt` + `Codes/supplementary/Math425_cs_no_condensation_bound.py` (18 asserts, exit 0) + `Runs/math/Math425/cs_bound_verification.json`.
+
+---
+
+---
+
+## [Theory/Path-A-Execution/C1-T7-Bottleneck] Math424-AddA — Path A Steps 1–4 closed at one loop: explicit variational-Hartree F_TECT[R] functional; Reading H uniquely minimises among enumerated readings; canonical point decided by exact arithmetic inequality; axiom NOT yet promoted (Step 5 open) — 2026-06-04
+
+
+**Theory tag**: `Math424-AddA-PathA-Variational-Hartree-Reading-Comparison-2026-06-04`
+**Status**: T5 CLOSED@1-LOOP(Hartree) PROVED CONDITIONAL on {H2 single-shell equal-amplitude zero-phase ansatz, H3 isotropic trial gap, H4 enumeration}. No pillar tier change (§15.5 respected).
+**Headline results**: (i) exact combinatorics N4/N6 = LAM 6/20, HEX 90/2040, FCC 216/8000, BCC 540/42240 (real-space periodic-grid verified to 1e-8); (ii) canonical mu^2=+0.005 mean-field condensation criterion N4^2/N6 > 7.677·n FAILS for every enumerated reading by factor >= 4.26 — an exact rational inequality, hand-verifiable, fluctuation input not required; (iii) at mu^2 <= -0.2 mean-field condensation EXISTS (BCC discriminant +2.1e6 at mu^2=-0.5) and is REMOVED by the self-consistent Hartree fluctuation terms (global minimum back at A*=0 for every reading) — Brazovskii fluctuation-restoration demonstrated inside the explicit TECT functional; (iv) disordered-side canonical reproduction r_R=+0.419271, M_R=+0.096003 vs Math400-AddE published +0.41925/+0.09600 (5e-5 relative). 48/48 scripted claims PASS.
+**Axiom status**: H_RH-BCC-channel residual content COMPRESSED from "Reading H is the admissible reading" to the strictly smaller residue (H4 enumeration exhaustiveness + H2/H3 ansatz adequacy); promotion to theorem still BLOCKED; falsification gates G1 (anisotropic-Bragg Hartree), G2 (phase/amplitude-pattern scan), G3 (full-PDE multi-shell ensemble comparison) pre-registered.
+**Evidence**: `Docs/math/TECT-Math424-AddA-PathA-Variational-Hartree-Reading-Comparison.tex.txt` + `Codes/supplementary/Math424_AddA_reading_uniqueness.py` (48 asserts, exit 0) + `Runs/math/Math424-AddA/reading_uniqueness_scan.json`.
+**Also in this commit**: `Docs/postmortem/2026-06-04-stale-index-phantom-untracked.md` + POSTMORTEM_RECURRENCE_POLICY.md §8.9 (git ls-tree ground-truth mandate; phantom-untracked recurrence class).
+
+---
 
 ---
 
@@ -2255,341 +2328,6 @@ held it.
 - The round-2 `$args` rename remains in place as a defensive measure
   even though it was not load-bearing; the rename is harmless.
 - `CLAUDE.md §11.5` (atomic-write) respected for the tect.ps1 edit.
-
----
-
----
-
-## [Infrastructure/BUGFIX] Round-2 hypothesis (RETRACTED): `$args` PowerShell reserved-variable splatting collision in `tect.ps1` — 2026-05-15 (post-noon, after operator field-test)
-
-
-**STATUS: HYPOTHESIS RETRACTED**. Operator re-test at 17:36 KST showed
-identical error output even with `$argList` in place; see the round-3
-entry above for the definitive fix.
-
-(Original hypothesis text retained below for traceability.)
-
-**Theory tag**: `Infrastructure-tect-ps1-args-splatting-bug-rootcause-2026-05-15`
-**Classification**: INFRASTRUCTURE-BUGFIX (critical root-cause, supersedes prior credential-surface hypothesis).
-
-**Smoking-gun observation (operator field-test 2026-05-15T17:29 +09:00)**:
-After installing the 4-layer token-format validation, the operator re-ran
-`tect publish -Message "Math407 cascade + doctor v2 + 4-layer token validation"`.
-The preview echoed correctly:
-```
-[tect publish] -> .\Codes\scripts\snapshot.ps1 -Message Math407 cascade + doctor v2 + 4-layer token validation -Token <TOKEN-redacted>
-[tect publish] token surface: ghp_...4I43 (40 chars)
-```
-A well-formed 40-char `ghp_`-prefix PAT was correctly resolved from a clean
-auth surface. But snapshot.ps1 then reported:
-```
- Message    : -Message
-[preflight] -Token value REJECTED: malformed (not a canonical PAT format)
-```
-The message bound to snapshot.ps1's `$Message` was the literal string
-`-Message` (the parameter name), and the value passed for `-Token` was
-the operator's commit message string — which obviously fails PAT-format
-validation.
-
-**Root cause**: `tect.ps1` used `$args` as the splatting-array variable.
-`$args` is a PowerShell *reserved automatic variable* holding the
-unbound positional arguments of the enclosing script. In a
-`[CmdletBinding()]` script the auto-`$args` is empty (any extra
-positional arg would trip strict parameter binding) but the splat
-operator `& script @args` resolves to the *automatic* `$args`, NOT the
-local variable assigned by `$args = @('-Message', $Message, ...)`. The
-result: although the preview iteration showed correct content (the
-local override is visible to expressions inside the same scope), the
-actual splatted args downstream were a different array — namely, the
-auto-populated one which contained PowerShell's misparsing of the
-unquoted positional remainder of the command line.
-
-Fix: rename the splatting array to `$argList` in all three branches of
-`tect.ps1` (publish, cascade, diagnose). Splatting `@argList` is
-unambiguous; the local array is used. The `$args` name is documented
-as forbidden in tect.ps1's inline comments.
-
-**Verification of the bug**: identical preview vs actual-binding
-divergence is the canonical PowerShell `$args`-collision symptom, and
-`Codes/scripts/build-all-papers.ps1` line 124 already carried an
-in-source warning about exactly this PowerShell trap (added during an
-earlier paper-build refactor). The lesson had not propagated to
-`tect.ps1`.
-
-**Why prior layers did not catch it**: the 4-layer token-format
-validation (this CHANGELOG entry's predecessor) DID catch the
-malformed value (snapshot.ps1 layer 2 fired correctly), but only
-after the misbound value had already destroyed the publish operation.
-The structural fix is at the entry point: never let the wrong value
-get splatted in the first place.
-
-**Files**:
-- `Codes/scripts/tect.ps1` — `$args` → `$argList` in publish, cascade,
-  diagnose branches; comment block added documenting the reserved-name
-  trap and the 2026-05-15 field test.
-
-**Operator action**: rerun `tect publish -Message "..."`. With the
-splatting fixed, the well-formed `ghp_...` PAT now reaches snapshot.ps1
-and the 4-layer validation pipeline. No re-registration of credentials
-or env vars is required; the operator's PC is already configured
-correctly.
-
-**Cross-references**:
-- The doctor v2 + 4-layer validation patch (next CHANGELOG entry below)
-  remains valid and is the durable defence; this entry corrects the
-  entry-point bug that the previous patch had masked but not fixed.
-- `CLAUDE.md §11.5` (atomic write) respected for the tect.ps1 edit.
-
----
-
----
-
-## [Infrastructure/HARDENING] 4-layer token-format validation across publish pipeline; new `tect doctor` subcommand for auth-surface diagnosis — 2026-05-15
-
-
-**Theory tag**: `Infrastructure-token-format-validation-4layer-defence-2026-05-15`
-**Classification**: INFRASTRUCTURE-HARDENING (defense-in-depth against malformed PAT propagation).
-
-**Trigger**: After the prior session added a token-existence gate to `tect.ps1`, the operator retried `tect publish` and reported the same failure mode — the URL still contained the literal string `-Token` as the password slot, producing `https://x-access-token:-Token@github.com/TECT-OpenPhysics/TECT.git`. Root cause analysis: the gate validated that *some* string was present at the auth surface, but did NOT validate that the string was a well-formed GitHub PAT. A surface (env var or Windows Credential Manager) was holding a malformed value (literal `-Token`) which propagated end-to-end into the URL.
-
-**Fix — 4 independent validation layers**, each enforcing the canonical PAT format (prefix ∈ {`ghp_`, `gho_`, `ghu_`, `ghs_`, `ghr_`, `github_pat_`}, length ≥ 30, no leading `-`, no `<...>` placeholder brackets):
-
-| # | Layer | Function | File |
-|---|---|---|---|
-| 1 | Entry-point | `Test-TokenFormat` inside `Resolve-Token` | `Codes/scripts/tect.ps1` |
-| 2 | Snapshot preflight | `Test-TokenFormat-Snapshot` on `-Token` + env var | `Codes/scripts/snapshot.ps1` |
-| 3 | Publish post-resolve | `Test-TokenFormat-Publish` after Credential Manager lookup | `Codes/scripts/publish.ps1` |
-| 4 | URL splice | inline prefix/length/dash check before `https://x-access-token:` | `Codes/tools/github_sync_push.py` |
-
-A malformed token is REJECTED at the earliest layer it reaches, with an explicit error pointing the operator at `tect doctor`. The literal `-Token` failure mode is now structurally impossible — even if a misregistered Windows credential or stale env var contains it.
-
-**New diagnostic subcommand** `Codes/scripts/tect.ps1 doctor`: scans all four authentication surfaces (`$env:GITHUB_TOKEN`, `$env:GH_TOKEN`, Windows Credential Manager `tect-github`, `gh CLI`), reports each one's value (masked) plus format validity, and prints exact remediation commands for any surface holding a malformed value. Exit codes: 0 = at least one valid surface found, 1 = malformed surface(s) detected, 2 = no token anywhere.
-
-**Acceptance test** (sandbox-validated): `-Token` (6 chars), `<PAT>` (placeholder), `""` (empty), `ghp_abc` (too short), generic `totally-not-a-token-but-long-enough-XX` (bad prefix) → all REJECTED. `ghp_` + 36 chars and `github_pat_` + 72 chars → ACCEPTED. Test reproduced via inline Python simulation of the layer-4 rule.
-
-**Files**:
-- `Codes/scripts/tect.ps1` — added `Test-TokenFormat`, `Format-MaskedToken`, `doctor` subcommand; strengthened `Resolve-Token` to reject malformed surfaces with console warning; updated `publish` gate error message.
-- `Codes/scripts/snapshot.ps1` — `Test-TokenFormat-Snapshot` inline at preflight; rejects `-Token` arg or `$env:GITHUB_TOKEN` if malformed (exit 90).
-- `Codes/scripts/publish.ps1` — `Test-TokenFormat-Publish` after token resolution; final guard before `$env:GITHUB_TOKEN` export (exit 90).
-- `Codes/tools/github_sync_push.py` — inline validation at line 423 area; rejects with explicit message + masked value + remediation pointer (exit 6, new code).
-- `Docs/policy/TECT_KR_PUBLISH_PIPELINE.md` §5 — documented the 4-layer scheme + `tect doctor` + remediation cookbook for each surface class.
-
-**Consequence**: the operator's "유저네임문제" report is correctly diagnosed as a CREDENTIAL-VALUE problem (some surface holds literal `-Token`, not a real PAT). Running `tect doctor` will now point directly at the bad surface; the publish pipeline can no longer silently propagate a malformed value. The username `x-access-token` itself is correct GitHub PAT-auth convention and is unchanged.
-
-**Cross-references**:
-- `CLAUDE.md §11.5` (universal `safe_write` discipline; respected for all four file edits in this entry).
-- `Docs/policy/POSTMORTEM_RECURRENCE_POLICY.md` (this entry follows the post-mortem-recurrence pattern: defect class observed twice → install structural protection so it cannot recur).
-
----
-
----
-
-## [Infrastructure/CORRECTION] tect.kr is self-hosted git-pull (NOT GitHub Pages); diagnose_pages.ps1 DEPRECATED → diagnose_tectkr.ps1; new server-side pull helper + revised TECT_KR_PUBLISH_PIPELINE.md — 2026-05-12
-
-
-**Theory tag**: `Infrastructure-tect-kr-self-hosted-git-pull-correction-2026-05-12`
-**Classification**: INFRASTRUCTURE-CORRECTION (operator clarification on actual tect.kr architecture).
-
-**Operator clarification 2026-05-12**: tect.kr is NOT GitHub Pages; it is a self-hosted server that runs `git pull --ff-only` against `github.com/TECT-OpenPhysics/TECT main` to fetch site/ content. The earlier `diagnose_pages.ps1` (Pages REST API checks) was wrong-architecture; replaced by `diagnose_tectkr.ps1` (HTTP-probe + git-state-aware).
-
-**3 deliverables**:
-
-(1) **`Codes/scripts/diagnose_tectkr.ps1` (NEW, 194 lines)** — 6-check self-hosted diagnostic:
-| # | Check | Fail action |
-|---|---|---|
-| 1 | Github/.git remote URL | `git remote set-url origin <url>` |
-| 2 | Github/ working tree clean | run `tect publish` |
-| 3 | Local main = remote main | `git push origin main` |
-| 4 | GitHub remote latest commit (REST API; optional Token) | provide -Token or skip |
-| 5 | tect.kr serves marker (HTTP GET probe + grep) | server-side pull lag — run pull on tect.kr |
-| 6 | Server pull lag estimate (commit age vs now, > 10 min warn) | trigger pull or fix cron |
-
-Exit codes: 0 (all PASS), 1 (push out of sync), 2 (server pull lag — actionable on tect.kr), 90 (token/network).
-
-(2) **`Codes/scripts/tectkr_server_pull.sh` (NEW, 94 lines)** — server-side helper. Deploy on tect.kr server. Three deployment modes:
-- **Cron** (recommended): `*/5 * * * * /opt/tectkr/scripts/tectkr_server_pull.sh` — 0-5 min lag
-- **GitHub webhook**: handler invokes script — 1-3 sec lag
-- **Manual**: operator SSHs and runs script
-
-Script: `cd $SITE_ROOT; git fetch; if behind, git pull --ff-only; log; optional nginx reload`. Includes --dry-run + structured logging to `/var/log/tectkr-pull.log`.
-
-(3) **`Docs/policy/TECT_KR_PUBLISH_PIPELINE.md` (REWRITTEN, 144 lines)** — replaces previous Pages-assumed version:
-- True publish architecture diagram (canonical → Website → Github/ → remote → server pull → live)
-- 6 failure modes (revised for self-hosted)
-- 3 server-automation options (cron / webhook / manual)
-- 6-check diagnose protocol
-- CNAME dormant-but-harmless policy
-- Daily operator workflow
-
-**Updates to existing files**:
-- `Codes/scripts/tect.ps1` `diagnose` sub-command now invokes `diagnose_tectkr.ps1` (not the deprecated `diagnose_pages.ps1`)
-- `Codes/scripts/diagnose_pages.ps1` reduced to 8-line DEPRECATED stub redirecting to new script
-
-**CNAME files unchanged**: `Github/site/CNAME` and `Website/CNAME` remain (8 bytes, dormant). Provide forward-compatibility if operator ever migrates to GitHub Pages.
-
-**Token-free operation note (operator question)**: `tect publish` requires GitHub token only for the push step. Three token-resolution options: (a) `cmdkey /generic:tect-github` + `snapshot.ps1 -CredentialName tect-github` direct; (b) `$env:GITHUB_TOKEN` set in `$PROFILE` (then `tect publish` works without -Token); (c) `tect publish -SkipGitHub` — local commit + cascade only, no push.
-
-**Files affected**:
-- `Codes/scripts/diagnose_tectkr.ps1` (NEW, 194 lines, 6-check self-hosted diagnostic)
-- `Codes/scripts/tectkr_server_pull.sh` (NEW, 94 lines, server-side cron / webhook helper)
-- `Docs/policy/TECT_KR_PUBLISH_PIPELINE.md` (REWRITTEN, 144 lines)
-- `Codes/scripts/tect.ps1` (`diagnose` sub-command updated to invoke diagnose_tectkr.ps1)
-- `Codes/scripts/diagnose_pages.ps1` (DEPRECATED stub, 8 lines)
-
-**Operator next step (PC-side)**:
-```powershell
-# 1. Commit + push the corrected infrastructure
-.\Codes\scripts\tect.ps1 publish -Message "tect.kr corrected to self-hosted git-pull model"
-
-# 2. Run new diagnose
-.\Codes\scripts\tect.ps1 diagnose -Token <PAT>
-
-# 3. If check 5/6 FAIL: action on tect.kr server
-#    SSH to tect.kr server
-#    Deploy tectkr_server_pull.sh (copy + chmod +x)
-#    Add cron OR set up webhook
-#    Then re-run diagnose
-```
-
-**Honest scope**: sandbox cannot directly verify tect.kr server state. The new diagnose_tectkr.ps1 is the canonical operator-PC tool for live verification. The server-side automation (cron / webhook) requires operator action on the actual tect.kr server (outside this repo).
-
----
-
----
-
-## [Infrastructure/CRITICAL-FIX] tect.kr publish pipeline diagnostic + single-CLI wrapper: CNAME added (was MISSING — root cause of partial update); diagnose_pages.ps1 (8-check); tect.ps1 (single-entry CLI replacing 6+ scripts); TECT_KR_PUBLISH_PIPELINE.md policy — 2026-05-12
-
-
-**Theory tag**: `Infrastructure-tect-kr-publish-pipeline-diagnostic-2026-05-12`
-**Classification**: INFRASTRUCTURE-CRITICAL (root-cause fix for tect.kr partial-update issue) + CLI simplification.
-
-**Trigger** (operator report 2026-05-12): "tect.kr이 GitHub /site를 mirror하는데, 업데이트는 일부만 되고 과거의 내용만 유지되는것 같아. 이번 이론 업데이트를 전체 적으로 진행했는데 tect.kr까지 내용이 업데이트가 안되는 웹사이트 인프라 문제를 근본적으로 해결해주고, cli명령 체계도 단순화시켜줘."
-
-**Root cause analysis**:
-1. Local Github/site/data/index.js IS updated with Reading H content (10/10 references) ✓
-2. snapshot-log shows all 7 recent push operations PASS with valid GitHub commit URLs ✓
-3. **`Github/site/CNAME` file was MISSING** — without CNAME, GitHub Pages serves at `<owner>.github.io/<repo>/` instead of `tect.kr` custom domain. tect.kr DNS resolution doesn't connect to the right deployment.
-4. Likely additional cause: GitHub Pages source path may not be configured to `main + /site` — diagnose_pages.ps1 check 5 verifies this.
-
-**Three-part fix**:
-
-(1) **CNAME files added**:
-- `Website/CNAME` (canonical source, contains `tect.kr`) — 8 bytes
-- `Github/site/CNAME` (immediate Pages binding, contains `tect.kr`) — 8 bytes
-- Auto-mirror via `directory_renames: Website -> site` in mirror.json ensures CNAME persists across snapshots
-
-(2) **`Codes/scripts/diagnose_pages.ps1` (NEW, 228 lines)** — 8-check tect.kr / GitHub Pages diagnostic:
-| # | Check | Fail action |
-|---|---|---|
-| 1 | Github/.git remote URL | `git remote set-url` |
-| 2 | Github/ working tree clean | run `tect publish` |
-| 3 | Local main = remote main | `git push origin main` |
-| 4 | Pages enabled (REST API) | enable at Settings > Pages |
-| 5 | Pages source = main + /site | REST API PUT /repos/.../pages |
-| 6 | Github/site/CNAME = tect.kr | `echo tect.kr > Github/site/CNAME` |
-| 7 | DNS A records = GitHub Pages IPs | update DNS at registrar |
-| 8 | Latest Pages build status | review Actions logs |
-
-Exit codes: 0 (all PASS), 1 (minor config), 2 (push out of sync), 3 (DNS), 90 (token/network).
-
-(3) **`Codes/scripts/tect.ps1` (NEW, 218 lines)** — single CLI wrapper for 6+ historical scripts:
-| Command | Wraps | Use |
-|---|---|---|
-| `tect publish -Message "..."` | snapshot.ps1 | Full publish pipeline |
-| `tect verify` | verify_website + integrity_audit + check_file_integrity | 3-stage pre-publish verification |
-| `tect cascade [-Publish]` | cascade_update.py | Canonical → derived sync |
-| `tect diagnose [-Token]` | diagnose_pages.ps1 | tect.kr 8-check diagnostic |
-| `tect status` | inline (CHANGELOG + pillar_status + git status) | Quick health snapshot |
-| `tect regen` | generate_website + extract_paper_dependencies | Regenerate Website data |
-| `tect help` | inline | Show usage |
-
-Underlying scripts continue to work directly; tect.ps1 is a single-entry wrapper, NOT a replacement.
-
-(4) **`Docs/policy/TECT_KR_PUBLISH_PIPELINE.md` (NEW, 6.4 KB)** — policy document:
-- 5-stage publish pipeline visualisation (canonical → Website → Github/ → remote → Pages → tect.kr)
-- 5 common failure modes + fixes
-- Single-command CLI table (tect.ps1 sub-commands)
-- Mandatory CNAME + Pages config requirements
-- 8-check diagnose protocol detailed
-- Recommended operator daily workflow
-
-**Operator action items (PC-side, post-snapshot)**:
-1. Run `.\Codes\scripts\tect.ps1 publish -Message "<msg>"` to commit + push CNAME files.
-2. Run `.\Codes\scripts\tect.ps1 diagnose -Token <PAT>` to verify all 8 checks PASS.
-3. If check [5] FAIL: configure GitHub Pages source via Settings > Pages OR REST API.
-4. Wait 1-3 min for Pages build, then verify tect.kr serves Reading H content.
-
-**Files affected**:
-- `Codes/scripts/tect.ps1` (NEW, 218 lines)
-- `Codes/scripts/diagnose_pages.ps1` (NEW, 228 lines)
-- `Docs/policy/TECT_KR_PUBLISH_PIPELINE.md` (NEW, 6.4 KB)
-- `Website/CNAME` (NEW, 8 bytes)
-- `Github/site/CNAME` (NEW, 8 bytes)
-
-**Honest scope**: sandbox cannot directly verify GitHub Pages settings or tect.kr DNS; the diagnose_pages.ps1 is the canonical operator-PC tool for live verification. The CNAME fix addresses the most likely root cause (custom-domain binding) and is verified locally; remaining checks (Pages source path, DNS records) must be confirmed via operator-PC `tect diagnose` run.
-
----
-
----
-
-## [Audit/ROLLBACK] Math407: Operator adversarial audit ROLLS BACK Pillar 6 T5→T4 (Math406 promotion premature); Math382 k_lock convention correction; Math402 demoted to pre-anchor exploratory — 2026-05-12
-
-
-**Theory tag**: `Math407-Math382-Klock-Convention-Correction-and-Math406-Pillar6-Rollback-Audit-2026-05-12`
-**Classification**: AUDIT-CRITICAL ROLLBACK + 3-banner correction insertions; conservative re-lock per operator hostile review.
-
-**Trigger**: Operator adversarial audit message 2026-05-12 with explicit per-note Claim → Strongest objection → Worst-case damage → What survives → Decisive test framework. Three of five flagged objections accepted as binding.
-
-**Three operator objections accepted**:
-
-1. **Math382 k_lock convention internal inconsistency**: Formula V_lock ∝ 1/k_lock implies k_lock→0 = perfect locking (consistent with Math376 v3 docstring: "penalty 1/k_lock = 1/0.15 ~ 6.67"), but §2 verbal text states "k_lock → ∞ (perfect locking)" — DIRECTION WRONG. Numerical conclusion (exp(-2/k_lock) ≈ 1.6×10⁻⁶ at k_lock=0.15) IS consistent with Math376 convention; verbal limit-direction in §2/§3/§7 requires correction. Math382 numerical conclusion SALVAGEABLE; AUDIT-FLAG banner inserted at file head.
-
-2. **Math406 Pillar 6 T5 promotion premature** — three concrete sub-objections: (i) eigenvalue degeneracy pattern (1+2+2+1) used as PROXY for representation decomposition; actual T_1u + T_1g identification requires direct eigenvector transformation test under O_h (NOT performed); (ii) scalar Hessian normal modes → gauge boson adjoint identification requires explicit dynamical/algebraic bridge (mode → connection → gauge generator); Math406 inserts representation-counting argument without dynamical content; (iii) Math403 direct SM spectroscopic mismatch (TECT band factor 1.25 vs SM hierarchy factor 50-80000) NOT resolved by "Pathway B structural closure". Math406 reclassified as PROMISING HYPOTHESIS; AUDIT-ROLLBACK banner inserted at file head.
-
-3. **Math402 obsolete under Math404 anchor**: Math402 used pre-Math404 baseline (10⁵⁸) and concluded N_e ≈ 45 closes the gap. Under canonical Math404 Planck-anchoring, excess deepens to 10¹¹⁴ requiring N_e ≈ 88 — beyond standard slow-roll (50-70). Math402 N_e≈45 closure CLAIM obsolete; four-mechanism categorization framework still valid. Math402 reclassified as PRE-ANCHOR EXPLORATORY; AUDIT-DEMOTION banner inserted at file head.
-
-**ROLLBACK enacted in pillar_status.json**:
-- **Pillar 6: T5 → T4 ROLLBACK** (label updated to "STRONG EVIDENCE [Math406 Pathway B = promising hypothesis, T5 promotion ROLLED BACK per operator adversarial audit 2026-05-12]")
-- Pillar 4 conditional_on append: Math382 closure subclaim "weakened from established to consistent-with-corrected-convention" (T6 RETAINED at structural level, independent of Math382 via Math400-AddE one-loop and Math400-AddE-AddA two-loop)
-- Pillar 11 conditional_on append: Math402 demoted to pre-anchor exploratory; Math409 (= Math402-AddA under Math404) queued
-- Stage1 summary: T5 count 2→1, T4 count 0→1 (revert to pre-Math406 state)
-
-**Math404 + Math405 verdicts UNCHANGED** (Math405 explicitly identified by operator as "adversarially-healthy honest-scope note"; Math404 acknowledged as "translation convention not derivation" — Math404 §6 + Math405 §1 already state this).
-
-**Updated Stage-1 scorecard (post-rollback)**:
-| Pillar | Tier | Note |
-|---|---|---|
-| 1 | T6 | unchanged |
-| 2 | T6 | unchanged |
-| 3 | T5 | unchanged |
-| 4 | T6 | PROVED CONDITIONAL on Reading H (Math382 closure subclaim weakened) |
-| 5 | T7 | unchanged |
-| **6** | **T4** | **ROLLBACK from premature T5 (Math406 promising hypothesis, T5 promotion withdrawn)** |
-| 7 | T7 | unchanged |
-| 8 | T7 | unchanged |
-| 9 | T7 | unchanged |
-| 10 | T0+T2 | unchanged (Math405 retained) |
-| 11 | T2 | unchanged (Math402 demoted) |
-
-**Stage-1 counts (post-rollback)**: T7×4, T6×4, T5×1, T4×1, T0+T2×1, T2×1. **T6+: 8/11, T5+: 9/11**, critical-incomplete: 6, 10, 11. Same totals as pre-Math406.
-
-**Procedural recommendation** (Math407 §7): future tier promotions should remain CONDITIONAL pending explicit operator adversarial review. Math406 T5 promotion bypassed this implicit guard; future promotions should explicitly invoke "T-1 holding pattern" until cleared by operator audit.
-
-**Operator-correction-pattern observation** (Math407 §7): Math407 is SECOND major adversarial cycle in post-Math401 era. Cycle 1 (2026-05-11) drove Reading H adoption via Math399→Math400-AddF cascade. Cycle 2 (2026-05-12, this) drove Math407 conservative re-lock via Math404-Math406 rollback. The pattern reinforces operator-led adversarial review as procedural requirement.
-
-**Math408 + Math409 + Math405-AddA queued**:
-- **Math408 (= Math406-AddA)**: explicit eigenvector O_h representation decomposition test (operator-PC numerical analysis of Math400-AddF eigenvectors) + LRSM Higgs cascade calculation.
-- **Math409 (= Math402-AddA under Math404 anchor)**: canonical N_e ≈ 88 regime explicit inflation-model verification.
-- **Math405-AddA**: Pillar 10 Pathway 10-B RG fixed-point analysis at TECT canonical operating point.
-
-**Files affected**:
-- `Docs/math/TECT-Math407-Math382-Klock-Convention-Correction-and-Math406-Pillar6-Rollback-Audit.tex.txt` (NEW, 16.5 KB)
-- `Docs/math/TECT-Math382-Multi-Channel-SU3-Projection-Reading-H-Robustness.tex.txt` (AUDIT-FLAG banner inserted at file head)
-- `Docs/math/TECT-Math406-Pillar6-Pathway-B-SO4-SU2-L-SU2-R-Adjoint-Identification.tex.txt` (AUDIT-ROLLBACK banner inserted at file head)
-- `Docs/math/TECT-Math402-Pillar11-KZ-Defect-Dilution-Mechanism-Inflationary-Stretching.tex.txt` (AUDIT-DEMOTION banner inserted at file head)
-- `Codes/config/pillar_status.json` (Pillar 6 T5→T4 ROLLBACK + Pillar 4/11 conditional caveats appended + adversarial_audit_2026_05_12 entry)
-
-**Honest scope post-Math407**: The Reading H + Math404 framework REMAINS substantively intact (Pillar 4 T6, Math404 anchoring, Math405 honest non-promotion). The only tier change is reverting Pillar 6 T5 → T4 and demoting Math402 closure claim. The operator adversarial audit is an INFRASTRUCTURE WIN: it identified premature promotion within the first 24 hours of publication, before the misclassification could propagate to external surfaces. This validates the Math401 §13 binding consensus on operator-led adversarial review.
 
 ---
 
