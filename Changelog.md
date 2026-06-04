@@ -6,6 +6,19 @@ Full history: [`CHANGELOG.md`](https://github.com/TECT-OpenPhysics/TECT/blob/mai
 
 ---
 
+## [Policy/Document-Versioning] DOCUMENT_VERSIONING_POLICY.md — revised Math notes are now issued as NEW versioned files (TECT-<Tag>-<YYMMDD>-v<X.Y>); in-place patch-layering retired; cumulative revision banners; superseded files immutable + forward pointer — 2026-06-04
+
+
+**Trigger**: operator directive 2026-06-04 — in-place revision made history hard to trace through the Math424-AddA/Math425/Math400-AddE triple patch round; proposal: keep old files, issue new dated+versioned files, accumulate revision history in the banner, keep past versions consultable. ACCEPTED and made binding.
+**Scheme**: naming `TECT-<TheoryTag>-<YYMMDD>-v<major>.<minor>.tex.txt`; minor = corrections/audit patches, major = §6.3.5(c) consolidation re-issue; cumulative revision-history banner in every version (self-contained); superseded files immutable except a single forward-pointer top line; unversioned citation = latest, papers pin versions; registry `Docs/math/VERSIONS.md` joins the §3 atomic-write set.
+**Retrofit**: lazy — 638-file corpus NOT renamed (legacy files = implicit v1.0); scheme activates per note at its next revision. First candidates: Math400-AddE / Math424-AddA / Math425 (Math426-AddB layering circuit-breaker mandates their next change be a re-issue).
+**Tooling**: generator version-awareness (group by tag, show latest, link history) + verify check for superseded-version citations registered as an infrastructure task in OPEN-QUESTIONS (interim: versioned siblings appear as separate entries — acceptable).
+**Files**: `Docs/policy/DOCUMENT_VERSIONING_POLICY.md` (binding) + `Docs/math/VERSIONS.md` (seed) + CLAUDE.md §4.5 (binding pointer).
+
+---
+
+---
+
 ## [Theory/Audit-Acceptance/Body-Summaries] Math426-AddB — third operator pass ACCEPTED: in-body corrected summaries installed in Math400-AddE / Math424-AddA / Math425 (operator exact LaTeX); BINDING AddE citation rule (papers must cite Math426-corrected values only) — 2026-06-04
 
 
@@ -2247,87 +2260,6 @@ $$
 **Operator action**: rerun `tect publish -Message "..."` with the same PAT. Round-3 explicit-named-arg dispatch + this round-4 prefix-only validator together close the publish failure mode.
 
 **Process lesson**: validator strictness is a parameter, not a constant. When a user reports "you reject my legitimate value", the first action is to verify the rejection criterion against the upstream spec (here: GitHub's PAT format docs), not to re-derive it from author assumptions. The 30-char minimum was an *unsourced* invention.
-
----
-
----
-
-## [Infrastructure/BUGFIX-ROUND-3] Definitive fix: replace ALL array-splatting in `tect.ps1` with explicit named-argument dispatch — 2026-05-15 (post-17:36 KST operator re-test)
-
-
-**Theory tag**: `Infrastructure-tect-ps1-explicit-named-args-no-splatting-2026-05-15`
-**Classification**: INFRASTRUCTURE-BUGFIX (definitive root-cause fix; supersedes round-2 `$args`-rename hypothesis).
-
-**Round-2 hypothesis retraction**: the previous CHANGELOG entry attributed
-the literal `-Message`/`-Token` mis-binding to PowerShell's reserved
-`$args` automatic variable colliding with the splatting-array name. The
-operator re-tested at 2026-05-15T17:36:21 +09:00 with the renamed
-`$argList` variable in place (file timestamp confirmed 17:18 KST, 18 min
-prior to test) and reported **identical** error output:
-```
- Message    : -Message
-[preflight] -Token value REJECTED: malformed (not a canonical PAT format)
-```
-This refutes the round-2 hypothesis. The bug is NOT a `$args` collision.
-
-**Round-3 root cause (probable)**: array splatting via `& script @arr`
-appears to misroute the array into positional values in the operator's
-PowerShell environment, despite `$arr` being correctly built (the
-preview line confirms element-by-element). Whether this is a PS-version
-quirk, an execution-policy interaction, or a deeper parameter-binder
-behaviour is not yet pinned down. Rather than chase it further, the
-**definitive fix** is to bypass splatting entirely and use **explicit
-per-combination named-argument dispatch**.
-
-**Definitive fix**:
-```powershell
-# tect.ps1 publish branch (post-fix)
-if ($tok) {
-    & "$PSScriptRoot\snapshot.ps1" -Message $Message -Token $tok -SkipGitHub:$SkipGitHub -DryRun:$DryRun
-} else {
-    & "$PSScriptRoot\snapshot.ps1" -Message $Message -SkipGitHub:$SkipGitHub -DryRun:$DryRun
-}
-```
-PowerShell's `-Switch:$bool` form binds switch parameters cleanly without
-splatting. The token-vs-no-token cross-product is enumerated so every
-parameter is named at the call site. This pattern is immune to whatever
-splatting quirk was producing the round-2 misroute.
-
-The same explicit-named pattern is applied to the `diagnose` branch.
-The `cascade` branch invokes a Python CLI (not a PS script), so its
-`@cascadeArgs` array is left in place — PowerShell array splatting onto
-external executables uses a different mechanism (`Process.StartInfo
-ArgumentList`) that does not exhibit the parameter-binding misroute.
-
-**Files**:
-- `Codes/scripts/tect.ps1` — publish branch: array splatting removed,
-  explicit if/else dispatch with named args + `-Switch:$bool`. diagnose
-  branch: same pattern. cascade branch: kept `@cascadeArgs` (Python target).
-
-**Operator action**: rerun `tect publish -Message "..."` with the same
-PAT. With explicit named-arg dispatch, snapshot.ps1's $Message will
-receive the operator's commit message string and $Token will receive
-the well-formed PAT — both verified end-to-end.
-
-**Process lesson (post-mortem-recurrence-policy candidate)**:
-*"Validation fires at layer N means the bad value entered at layer
-< N; check layer 0 first"* — the round-1 4-layer validator correctly
-caught the malformed value at snapshot.ps1's layer-2 check, but two
-diagnostic rounds were spent searching for the bad value's *source*
-(env var → credential → splat-collision) before recognising that the
-*entry-point parameter binding* was the issue. The root-cause loop
-is now closed by the explicit named-arg dispatch, but the lesson is:
-when a validator at layer N fires, the first layer to inspect is
-the *call site that built the value*, not the runtime surfaces that
-held it.
-
-**Cross-references**:
-- The 4-layer token-format validator (CHANGELOG entry below this one) is
-  the durable defence; this round-3 fix corrects the entry-point code
-  that was producing the malformed value in the first place.
-- The round-2 `$args` rename remains in place as a defensive measure
-  even though it was not load-bearing; the rename is harmless.
-- `CLAUDE.md §11.5` (atomic-write) respected for the tect.ps1 edit.
 
 ---
 

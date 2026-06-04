@@ -1,6 +1,6 @@
 # Open questions
 
-*Auto-synced 2026-06-04 UTC. 144 active, 8 archived. Newest first.*
+*Auto-synced 2026-06-04 UTC. 145 active, 8 archived. Newest first.*
 
 Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/OPEN-QUESTIONS.md)). Each active item also exists as an open GitHub Issue with prefix `[Q-...]`. Archived items have their issues closed.
 
@@ -8,6 +8,7 @@ Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysi
 
 | ID | Pillar | Tier | Summary |
 |---|---|---|---|
+| **Q-2026-06-04-Versioning-Generator-Awareness** | — | — | generate_website.py version grouping + verify check for superseded-version citations |
 | **Q-2026-06-04-Math424-AddA-PathA-Residual-Gates** | — | T5 | Path A residual closure gates: H4 exhaustiveness + G1 anisotropic-Bragg Hartree + G2 phase/amplitude-pattern scan + G3 full-PDE ensemble comparison |
 | **Q-2026-05-27-Infra-IntegrityAudit-Truncation** | — | — | `Codes/scripts/integrity_audit.py` pre-existing truncation (no `__main__` block; silently exits 0 with no output) — **OPENED 2026-05-27 (Math420 cascade verification side-finding)** — **MEDIUM priority (infrastructure)** |
 | **Q-2026-05-27-Math420-AddE-Pillar8-T7-Recursive-Closure** | P8 | T6 | Pillar 8 T7 unconditional promotion path: recursive closure of CP-pair + Casimir + PV + Brazovskii methodologies to terminal textbook axioms — **OPENED 2026-05-27 (Math420-AddC + AddD §7 follow-up)** — **MEDIUM priority (paper-grade closure |
