@@ -6,6 +6,117 @@ Full history: [`CHANGELOG.md`](https://github.com/TECT-OpenPhysics/TECT/blob/mai
 
 ---
 
+## [Audit-Verdict/Session-Handoff] Math431 operator audit PASS archived; G1'' main programme closure CONFIRMED; binding priority G3' > G6 > G1''-3b > Step-5; G3' dispatch spec registered — 2026-06-04
+
+
+**Operator verdict (archived)**: Math431 passes under stated qualifiers (FCC exact-Wick grade; LAM/HEX worst-case anchored-estimator grade with G1''-3b residual — risk bounded by smaller MF discriminants + ρ=1 band + LAM isotropy exclusion). "G1'' main programme = closed at estimator-to-exact-Wick grade across all enumerated readings; Reading H has survived the full G1/G1'' attack chain so far." H_RH-BCC-channel ≠ theorem; Reading-H selection stays T4; T5 candidacy discussed at §15.5 independent audit AFTER G3'.
+**Next decisive gate (operator)**: G3' — the question shifts from "single-shell enumerated readings" to "multi-shell / higher-harmonic ensembles": dispatch spec registered in OPEN-QUESTIONS (two-shell BCC ansatz {110}+{200}, per-shell amplitudes, anchored exact-Wick protocol, connection to Math400-AddF N=64 channel states, outcomes pre-registered). Fresh-session dispatch required (context budget).
+
+---
+
+---
+
+## [Theory/Gate-Execution/C1-T7-Bottleneck] Math431 — G1''-3 CLOSED-PASS: LAM/HEX/FCC all positive; per-lattice small-A bound c2 = n·r_R confirmed; FCC at full exact-Wick grade; G1'' programme closed across all enumerated readings — 2026-06-04
+
+
+**Theory tag**: `Math431-G1pp3-LAM-HEX-FCC-PASS-2026-06-04`. Operator audit of Math430 ("passes; next gate G1''-3") archived; spec executed.
+**Results (15/15 claims)**: worst-case ρ=1 anchored estimator (A∈[0.01,0.20]×M∈[0.4,2.5]M_R; exact per-lattice p2/p4): LAM min +3.2e-5, HEX +9.5e-5, FCC +1.26e-4 — all at (0.01, M_R), each = per-lattice analytic bound c2 A² with c2 = n·r_R (Math428 v1.1 derivation lattice-independent; 5–8%). FCC full exact-Wick Bloch (same-parity 3D reciprocal lattice, s = q0/√3; parity Engine, FFT σ, Nyquist-paired, A=0 identity 1e-10): anchored min +5.23e-4 at (0.02, M_R), positive everywhere on the 5×5 dangerous window.
+**Scoping**: LAM/HEX at Math428-accepted estimator grade (transverse-continuum Bloch geometry → residual sub-gate G1''-3b); mitigations: ρ=1 worst case, smallest MF discriminants (+24/+5198), LAM independently isotropy-excluded (Math400-AddA).
+**Programme state**: G1' theorem (427) + G1''-0 (428 v1.1) + G1''-1' (429 v1.1) + G1''-2 (430) + G1''-3 (431) — **five consecutive attack rounds survived; G1'' closed at estimator-to-exact-Wick grade across all enumerated readings**. Reading-H selection T4; next G3' > G6 > Step-5; T5 candidacy tabled for §15.5 independent audit after G3'. P5/P7/P8 frozen.
+**Evidence**: `Docs/math/TECT-Math431-G1pp3-LAM-HEX-FCC-PASS-260604-v1.0.tex.txt` + `Codes/supplementary/Math431_g1pp3_lam_hex_fcc.py` + `Runs/math/Math431/g1pp3_lam_hex_fcc.json`.
+
+---
+
+---
+
+## [Theory/Gate-Execution/C1-T7-Bottleneck] Math430 — G1''-2 CLOSED-PASS: 99-point dense (A,M) surface with ZERO negatives; surface minimum coincides with the analytic c2 A² bound; cutoff/grid convergence with mid-region margins 3–10× drift — 2026-06-04
+
+
+**Theory tag**: `Math430-G1pp2-Dense-Surface-Convergence-PASS-2026-06-04`. Operator audit verdict of Math429 v1.1 ("passes under stated qualifiers; next decisive task = G1''-2") archived; spec executed.
+**Results (11/11 claims)**: dense exact-Wick anchored surface A∈[0.01,0.20]×M∈[0.4,2.5]M_R (cut 12/48³, Nyquist-exact): 0/99 negative; min +1.91e-4 at (0.01, M_R) — equals the Math428 v1.1 analytic small-A bound c2 A² = 1.8272e-4 to 4% (independent cross-confirmation; no narrow valley). Convergence c12/48³ vs c20/64³: argmin bracket −4e-6 identical; (0.0856, 0.7M_R) +0.0234→+0.0221; (0.114, M_R) +0.0822→+0.0774 (c16 interior: drift decelerating −0.0063→−0.0073→−0.0076). Implementation: σ(x) via FFT (per-Q cosine cache OOM-killed at 64³ — replaced); Nyquist pairing enforced (cut12↔48³: 18<24; cut16/20↔64³: 24<32); A=0 identity 1e-10.
+**State**: G1''-2 CLOSED-PASS under qualifiers; Reading-H selection T4 (four consecutive attack rounds survived: Math427/428 v1.1/429 v1.1/430); next G1''-3 (LAM/HEX/FCC) > G3' > G6 > Step-5; T5 candidacy via §15.5 independent audit only; P5/P7/P8 frozen. Refinements registered: Richardson bound; shell-adapted matched race.
+**Evidence**: `Docs/math/TECT-Math430-G1pp2-Dense-Surface-Convergence-PASS-260604-v1.0.tex.txt` + `Codes/supplementary/Math430_g1pp2_dense_surface_convergence.py` + `Runs/math/Math430/g1pp2_surface_convergence.json`.
+
+---
+
+---
+
+## [Theory/Audit-Acceptance/Versioned-Re-issue] Math429 v1.1 — operator audit of Math429 ACCEPTED (PASS, 4 weaknesses); Nyquist exactness proved; self-consistency fixed points covered (extended M-window — operator objection correct); margin language corrected — 2026-06-04
+
+
+**Weakness resolutions**: (B) margin sentence replaced by operator's safer form — the +0.0077/+0.0041 positive margins are comparable to, slightly larger than, the bracket drift scale (−0.005→−0.007/step); G1''-2 convergence MANDATORY before tier action. (C) PROVED by enumeration: σ̂ support max axis component = 6 at cut 12 ⇒ k_max(σ³) = 18 < Nyquist(48³) = 24 and k_max(φ²σ²) = 14 < 24 — all cell averages exact; cut 16 ⇒ 24 = boundary ⇒ grid must scale with cutoff (G1''-2 requirement). (D) VERIFIED: M-window extended to 0.3 M_R; fixed points of M ↦ σ̄(A,M) bracketed at M_self/M_R ≈ 0.65/0.55/0.45 for A = 0.06/0.0856/0.114 — ALL inside the scanned domain (the original [0.6, 2.2] window would have missed two; operator objection correct); extended low-M branch positive throughout (new in-basis min +0.00414 at A = 0.06, M = 0.7 M_R); upper-bound-dominance argument now unconditional on the tested range. (A) dense surface = G1''-2 spec: A ∈ [0, 0.2], M ∈ [0.4, 2.5] M_R, cutoff convergence, grid scaling. Script claims 13→19 (all PASS).
+**State**: G1''-1' CLOSED-PASS (qualifiers unchanged); Reading-H selection T4; next gate G1''-2 (priority 1) > G1''-3 > G3' > G6 > Step-5; T5 candidacy after §15.5 independent audit only.
+**Evidence**: `Docs/math/TECT-Math429-...-260604-v1.1.tex.txt` (§4bis verifications; cumulative banner; v1.0 forward pointer) + extended script + refreshed JSON + VERSIONS.md.
+
+---
+
+---
+
+## [Theory/Gate-Execution/C1-T7-Bottleneck] Math429 — G1''-1' CLOSED-PASS: exact inhomogeneous Wick (σ(x) = Bloch Green diagonal) dissolves the −0.102 uniform-Wick artefact; every (A,M) point positive; M-minima interior — 2026-06-04
+
+
+**Theory tag**: `Math429-G1pp1prime-Inhomogeneous-Wick-M-Scan-PASS-2026-06-04` (first note under the explicit-v1.0 filename rule).
+**Operator spec executed verbatim**: σ(x) → G_φ(x,x) via σ̂(Q) = (1/(v_cell N_k)) Σ_k Σ_G [K^(k)]⁻¹_{G,G+Q}; exact Wick remainder −(1/2)(3uM+15vM²)σ̄ − 15vM(φ²σ)̄ + (3u/4)(σ²)̄ + (15v/2)(φ²σ²)̄ + (5v/2)(σ³)̄ with all cell averages exact (band-limited 48³ grid). With the exact remainder F_var(A,M) is a TRUE Gibbs–Bogoliubov upper bound for every (A,M); A=0 M-stationarity reproduces the disordered gap equation (reference = same-functional optimum). Implementation identities: exact ≡ diagonal at A=0 (1e-10); continuum reference zero + M-optimal at M_R.
+**Results (13/13 claims)**: every scanned point positive — A ∈ {0.06, 0.0856, 0.114} × M ∈ [0.6, 2.2] M_R: min in-basis +0.0046, min anchored +0.0077 (reference-free off-diagonal bracket + continuum diagonal anchor); M-minima INTERIOR at 0.66–0.88 M_R (no boundary escape). AUTOPSY: old artefact point (0.114, 1.6 M_R): −0.102 (uniform-Wick) → +0.060/+0.092 (exact-Wick); mechanism — σ̄ decreases monotonically with M (0.042→0.014; m_H² stiffens), so the exact remainder is self-limiting; the uniform-Wick runaway substituted the scan parameter M for the true variance. Math428's artefact classification CONFIRMED by direct computation.
+**Self-consistency note**: minimising the true upper bound over the (A,M) family dominates any self-consistent point of the family — γ-objection dismissed-as-stronger.
+**State**: G1''-1' CLOSED-PASS (qualifiers: exact-Wick family, BCC first-shell, cut-12 bracket + continuum anchor, dangerous-window scan). Reading-H selection T4 — three consecutive attack rounds survived (Math427/Math428 v1.1/Math429). T5 candidacy blocked only by G1''-2 + G1''-3 (+ §15.5 audit). P5/P7/P8 frozen.
+**Evidence**: `Docs/math/TECT-Math429-G1pp1prime-Inhomogeneous-Wick-M-Scan-PASS-260604-v1.0.tex.txt` + `Codes/supplementary/Math429_g1pp1prime_inhomogeneous_wick.py` (13 claims) + `Runs/math/Math429/g1pp1prime_inhomwick.json`.
+
+---
+
+---
+
+## [Theory/Audit-Acceptance/Versioned-Re-issue] Math428 v1.1 — operator audit of Math428 ACCEPTED ("good PASS" with 3 weaknesses); mandatory estimator qualifier installed; analytic amplitude bounds added (c2 = n·r_R exact; sextic dominance); G1''-1' designated the decisive next gate — 2026-06-04
+
+
+**Operator verdicts archived**: Math428 = strong progress, but the verdict is "G1''-0 PASS under the continuum-anchored second-order/log-det estimator, M = M_R fixed, BCC first-shell only" — NOT full G1'' closure, NOT a theorem. Weakness 1 (qualifier) and weakness 3 (amplitude range) addressed in v1.1; weakness 2 (M-scan −0.102) elevated: "the next decisive danger is the inhomogeneous Wick / self-consistent M direction" → G1''-1' priority 1.
+**v1.1 content**: mandatory qualifier in the boxed verdict; NEW §3bis analytic bounds — small-A: dF_est = c2 A^2 + O(A^4), **c2 = n[r + 3uM_R + 15vM_R^2] = n·r_R = 1.8272 > 0 exact** (numerical cross-check 0.7% at A = 0.02; closes A < 0.02); large-A: C6 = (v/6)N6 = 22809.6 sextic dominance with |off-diag^(2)| ≤ (1/4)ΣW²B(0), B(0) = −M'(r̂) ~ r̂^{-3/2}, r̂ ~ 5vN4A^4 ⇒ O(A^2) ≪ A^6 (closes A > 0.14; spot check dF(0.30) = +15.9). Script claims 16→21 (all PASS). Cumulative revision banner; v1.0 forward pointer; VERSIONS.md rows.
+**State**: Reading-H selection T4 (T5 forbidden until G1''-1'/G1''-2/G1''-3); P5/P7/P8 frozen. Priority: G1''-1' (position-dependent σ(x) Wick + M-self-consistency) > G1''-2 > G1''-3 > G3'.
+**Evidence**: `Docs/math/TECT-Math428-...-260604-v1.1.tex.txt` + extended `Codes/supplementary/Math428_g1doubleprime_bloch_logdet.py` (21/21) + refreshed `Runs/math/Math428/g1doubleprime_bloch_logdet.json`.
+
+---
+
+---
+
+## [Policy/Versioning-Amendment + Audit-Verdict] Explicit -YYMMDD-v1.0 on first issue (operator directive) + Math427 v1.1 adversarial audit PASS archived — 2026-06-04
+
+
+**Policy amendment (operator directive, second of 2026-06-04)**: NEW Math notes carry explicit `-<YYMMDD>-v1.0` in the filename from FIRST release — a never-revised note stays at v1.0 and remains directly comparable with any later v1.1. Prospective; legacy corpus unchanged (lazy retrofit). DOCUMENT_VERSIONING_POLICY.md §1/§6 + CLAUDE.md §4.5 + VERSIONS.md updated.
+**Math427 v1.1 audit verdict (operator, archived)**: "passes the adversarial audit for G1'_diagonal" — the three v1.1 reinforcements confirmed adequate (fixed UV regularisation + matched counterterm prescription as explicit hypotheses; a.e. isotropy; measure-zero Bragg-ray softening correctly separated to the discrete/Bloch sector = G1''). G1'_diagonal = CLOSED-POSITIVE upheld; Proposition tier T6 PROVED CONDITIONAL on H-diag upheld; Reading-H selection remains T4 (G1''/G3'/G6 open); P5/P7/P8 frozen — all confirmed. Operator-designated next decisive test = G1'' finite Bloch-basis one-loop log-det comparison: ALREADY EXECUTED as Math428 (G1''-0 CLOSED-PASS continuum-anchored, previous commit) — Math428 now awaits its own adversarial review.
+
+---
+
+---
+
+## [Theory/Gate-Execution/C1-T7-Bottleneck] Math428 — G1''-0 BCC Bloch log-det race: CLOSED-PASS (continuum-anchored, both bands positive); finite-basis FAIL diagnosed as shell-quadrature artefact; off-diagonal phonon softening real but insufficient — 2026-06-04
+
+
+**Theory tag**: `Math428-G1doubleprime-BCC-Bloch-LogDet-Race-PASS-Continuum-Anchored-2026-06-04`
+**Protocol**: operator G1'' direct-verification spec executed verbatim — Bloch operator K^(k)_{GG'} = [m_H^2 + c(|k+G|^2−q0^2)^2]δ + (3u+30vM)A^2 p2(G−G') + 5vA^4 p4(G−G') on exact D3 basis; matched reference K_H = r_R + c(...)^2; uniform-Wick counterterm PINNED by exact diagonal-reduction identity to Math424-AddA (1e-10).
+**Arc**: finite matched-basis race (cut 12, 4^3 mesh): min dF = −7.05e-3 (apparent FAIL) → convergence decomposition shows dF_diag drifting +0.005/shell toward its EXACT continuum value +0.0227 (D3 lattice-sum under-resolves the q0 shell) → continuum-anchored estimator (exact diagonal + convergent 2nd-order bubble per |Q| class, resummation ratio calibrated in-basis 0.416/0.414 stable) INVERTS the verdict: dF_est(A) > 0 ∀A; min +7.3e-4 calibrated, +6.7e-4 at worst-case ratio = 1. Off-diagonal softening real (−0.021 second-order at A* = 0.0856) — operator's phonon intuition confirmed — but loses everywhere. λ_min ≈ 0.55 (no soft modes; consistent with Math400-AddF n_neg = 0). 16/16 implementation claims.
+**Residual gates**: G1''-1' inhomogeneous-σ Wick + M-scan (uniform-Wick (A,M) boundary minimum −0.102 recorded UNTRUSTWORTHY — counterterm outside validity); G1''-2 shell-adapted quadrature convergence; G1''-3 LAM/HEX/FCC. Verdict recorded, not asserted (6.3.3). Reading-H selection stays T4 STRONG EVIDENCE (now robust against diagonal class [Math427] + Bloch G1''-0); no pillar tier change (15.5).
+**Also in this commit**: Math427 v1.1 re-issue — FIRST application of DOCUMENT_VERSIONING_POLICY (operator-audit qualifiers: fixed UV regularisation + matched counterterm hypotheses explicit; isotropy conclusion a.e.; cumulative revision banner; v1.0 gets single forward-pointer line; VERSIONS.md registry rows).
+**Recurrence lesson**: matched-basis internal consistency ≠ continuum convergence; when part of a race is exactly computable, anchor it before reading a verdict (candidate POSTMORTEM_RECURRENCE_POLICY entry at next policy edit).
+**Evidence**: `Docs/math/TECT-Math428-G1doubleprime-BCC-Bloch-LogDet-Race-PASS-Continuum-Anchored.tex.txt` + `Codes/supplementary/Math428_g1doubleprime_bloch_logdet.py` (16 claims) + `Runs/math/Math428/g1doubleprime_bloch_logdet.json`.
+
+---
+
+---
+
+## [Theory/Gate-Execution/C1-T7-Bottleneck] Math427 — G1' CLOSED-POSITIVE: diagonal-anisotropy isotropy theorem (any angular gap profile; cone family included); corrected-canonical restoration is the infimum of the whole diagonal class; G1'' (Bogoliubov bands) formulated as the real attack — 2026-06-04
+
+
+**Theory tag**: `Math427-G1prime-Diagonal-Isotropy-Theorem-and-G1doubleprime-Spec-2026-06-04`
+**Proposition (T6 PROVED CONDITIONAL on H-diag)**: for G^-1(q) = r_hat(q_dir) + c(q^2−q0^2)^2 with local quartic/sextic Wick interactions, interactions enter only through M_tot ⇒ pointwise EL gives r_hat(q_dir) = 2Φ'(M_tot) (direction-independent) ⇒ every stationary profile isotropic; boundary escape (r_hat→0 soft cones) excluded by on-shell M divergence + (5v/2)M^3 penalty. Corollary: the Math426-AddA §2 cone-family attack cannot lower the ordered free energy; the Math426 restoration (A* = 0 ×4 at r_braz = mu2 = 0.005, r_R = 0.3045) is the infimum of the entire diagonal class.
+**Numerics (5/5 asserts)**: cone-family F(A, r_ring, r_B, w) for BCC/HEX; identity F_cone(ρ,ρ,w) = F_iso(ρ) at 1e-10; 26×26 grid min never below the golden-refined continuum isotropic floor (≤1e-9); global min ΔF = 0 at A = 0. METHOD RECORD: initial grid-vs-grid test false-positived at 2.6e-5 (discretisation artefact) and was redesigned to the artifact-proof subset-min ≥ continuum-min form — documented as a pre-registered-tolerance lesson (§6.3.4).
+**G1'' opened (top priority)**: off-diagonal Bogoliubov-band Gibbs–Bogoliubov comparison (crystal phonons); plane-wave Bloch blocks + matched-basis Tr ln; Math374 Hessian → log-det extension; Math400-AddF n_neg = 0 = non-negativity certificate (free-energy race). Outcomes pre-registered (PASS → selection T4→T5 candidate w/ §15.5 audit; FAIL → Outcome-3). G7 methodological gate added (grid-refinement re-audit trigger).
+**State**: axiom NOT theorem; Reading-H selection stays T4 (now robust against the full diagonal class); P5/P7/P8 frozen. Priority: G1'' > G3' > G6 > Step-5.
+**Evidence**: `Docs/math/TECT-Math427-G1prime-Diagonal-Isotropy-Theorem-and-G1doubleprime-Spec.tex.txt` + `Codes/supplementary/Math427_g1prime_diagonal_isotropy.py` + `Runs/math/Math427/g1prime_diagonal_isotropy.json`.
+
+---
+
+---
+
 ## [Policy/Document-Versioning] DOCUMENT_VERSIONING_POLICY.md — revised Math notes are now issued as NEW versioned files (TECT-<Tag>-<YYMMDD>-v<X.Y>); in-place patch-layering retired; cumulative revision banners; superseded files immutable + forward pointer — 2026-06-04
 
 
@@ -1757,509 +1868,6 @@ All families $\sim M_{\rm Pl}/\sqrt{\lambda_{\rm eff}} \cdot f_X$, super-Plancki
 - **Math413-AddB**: Frogatt-Nielsen flavour-symmetry investigation (does TECT admit hidden flavour structure for $\epsilon^n$ powers?)
 
 **Cross-references**: Math401 (Reading H), Math404 (Planck anchor), Math408 §5 (LRSM cascade), Math409-AddD §3-§4 (bubble + wall identification), Math413 (meta-principle, Direction B verdict revised here), Skyrme 1962, 't Hooft 1974, Polyakov 1974, Frogatt-Nielsen 1979, PDG 2024.
-
----
-
----
-
-## [Theory/Meta] Math413 — Ontological wildness vs predictive strictness: meta-principle for post-Reading-H TECT framework; 4 candidate ontology directions with binding falsification gates — 2026-05-15
-
-
-**Theory tag**: `Math413-Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle-2026-05-15`
-**Classification**: FRAMEWORK META-NOTE (binding rule, no tier change).
-
-**Trigger**: Operator framework-level reflection 2026-05-15 post-publish-success, articulating four candidate ontological directions Reading H opens up: (A) space-matter unification, (B) mass = dissolution resistance, (C) gravity = measurement-standard renormalisation, (D) vacuum = "ordered disorder" Brazovskii-class shell-correlated medium. Meta-conclusion: *"WILD IN ONTOLOGY, STRICT IN PREDICTIONS"* (존재론은 기이해도 되고, 예측은 엄격해야 한다).
-
-**Binding meta-principle (NEW from 2026-05-15)**: any ontological extension of TECT is admissible iff it satisfies all four conditions:
-1. **Mathematical content** — formulated as explicit modification of effective action (not pure verbal speculation).
-2. **Low-energy reproduction** — SM + GR observed precision: $\Delta c/c < 10^{-19}$, gauge boson masses to MeV, PPN $eta-1, \gamma-1 < 10^{-5}$, CMB $\Delta T/T < 10^{-5}$, electroweak precision tests.
-3. **Pre-registered falsifiable prediction** — at least one beyond standard SM + GR + ΛCDM, accessible within ~10 yr experimental horizon.
-4. **No silent gate violation** — must not silently violate F1-F4 Pillar 6, G1-G4 Pillar 11, F-A through F-D, or any future binding gate.
-
-**Per-direction verdict**:
-- **A (space-matter unification)**: T2 CONJECTURE; gate F-A = cosmological isotropy of CMB to $10^{-5}$ → Math409-AddD-AddA queued.
-- **B (mass as dissolution resistance)**: T3 PROOF SKETCH (gauge bosons via Math408 LRSM cascade) ⊕ T2 CONJECTURE (fermions via defect enumeration); gate F-B = SM fermion mass hierarchy reproduction → Math413-AddA queued.
-- **C (gravity as measurement-standard renormalisation)**: T2 CONJECTURE with HIGH RISK; gate F-C = exact Lorentz invariance in continuum limit despite elastic-medium ontology → Math110-AddG extension + Math414 queued.
-- **D (vacuum as "ordered disorder")**: ALREADY ADOPTED (Math401 baseline); gate F-D = Math400-AddE-AddA two-loop check (queued, expected PASS).
-
-**Cross-framework leverage**:
-| Direction | Pillars advanced | Largest single closure |
-|---|---|---|
-| A | P5, P6, P9 | Cosmological isotropy puzzle |
-| B | P6, P11 | SM fermion mass hierarchy |
-| C | P5, P9, P10 | Pillar 9 + 10 simultaneous (most ambitious; most prone to F-C falsification) |
-| D | All 11 (foundational) | (already adopted) |
-
-**Section structure** (CLAUDE.md §6.3.1 + §6.3.5(a) observed): §0 Headline + meta-principle box; §1 Reading H baseline; §2-§5 four-direction analysis with mathematical viability + scoreboard compatibility + falsification gate per direction; §6 binding meta-principle (4 numbered conditions); §7 cross-framework compatibility table; §8 devil's-advocate (3 obj); §9 self-adversarial review (3 concrete obj including Math414 Brans-Dicke $\omega_{BD}$ extraction trigger); §10 verdict + 2 new follow-ups queued; §11 cross-references (Volovik, Wen, Padmanabhan, Verlinde, Brazovskii, Brans-Dicke).
-
-**Files (atomic-write rule §3 observed; §11.5.2 absolute prohibition compliance — Edit/Write tools NOT used)**:
-- `Docs/math/TECT-Math413-Ontological-Wildness-vs-Predictive-Strictness-Meta-Principle.tex.txt` (NEW, 306 lines, 28.6 KB)
-- `CHANGELOG.md` — this entry.
-
-**§6.3.8 exception applies**: Math413 contains no concrete numerical claims (only meta-principle articulation + per-direction qualitative falsification paths). Pure analytical / framework statement; no `cascade_verification.py` script required per §6.3.8 acceptable exceptions clause.
-
-**Process self-application**: Math413 itself is audited against its own meta-principle:
-- Condition 1 (mathematical content): YES — four directions each carry explicit formal targets (homotopy groups, soliton mass formula, elastic-modulus identity, Brazovskii Hartree gap).
-- Condition 2 (low-energy reproduction): meta-principle — does not propose specific predictions itself; defers to per-direction Math notes (Math409-AddD-AddA, Math413-AddA, Math414, Math400-AddE-AddA).
-- Condition 3 (pre-registered falsification): YES — F-A, F-B, F-C, F-D all explicit.
-- Condition 4 (no silent gate violation): YES — Direction C explicitly flags F1-F4 and G1-G4 as binding constraints; Math414 added precisely to test C's potential gate violation (Brans-Dicke $\omega_{BD}$).
-
-**New follow-ups queued**:
-- **Math413-AddA**: defect-family enumeration via $\pi_n(O(8)/H_{BCC})$ + Brazovskii bubble interfaces $	o$ candidate fermion mass hierarchy reproduction (gate F-B).
-- **Math414**: Brans-Dicke parameter $\omega_{BD}^{TECT}$ extraction from condensate elastic response (Direction C compatibility test, Cassini bound $\omega_{BD} > 40000$).
-
-**Cross-references**: Math401 (Reading H), Math110 (Pillar 9 derivation), Math408 (Direction B reference), Math409-AddD (Direction D foundation), Math394 (Direction A path-III sketch), Volovik 2003, Wen 2010, Padmanabhan 2010, Verlinde 2017, Brazovskii 1975, Brans-Dicke 1961.
-
----
-
----
-
-## [Infrastructure] tect publish — integrated cascade phase (Wiki + Issues + README sync) as default; -SkipCascade opt-out — 2026-05-15
-
-
-**Theory tag**: `Infrastructure-tect-publish-integrated-cascade-2026-05-15`
-**Classification**: INFRASTRUCTURE-USABILITY (single-command full update).
-
-**Trigger**: Operator request 2026-05-15: *"한번에 publish와 cascade까지 통합된 전체 update 가능하게 만들어 줘."* Prior workflow required two separate commands (`tect publish` for snapshot + remote push; `tect cascade -Publish` for Wiki + Issues sync). This was error-prone because cascade was easily forgotten, causing Wiki/Issues drift while remote was current.
-
-**Integrated `tect publish` workflow (post-fix)**:
-
-```
-tect publish -Message "..."
-├─ Phase 1: snapshot.ps1 (8 steps)
-│  ├─ integrity-check, stamp, generate, propagate-status, ...
-│  ├─ verify, manifest, commit
-│  └─ curate, push, meta  (publishes README + remote repo + About/Topics/Releases)
-└─ Phase 2: cascade_update.py --publish (7 steps)  [NEW DEFAULT]
-   ├─ validate canonical sources (split-tier syntax aware)
-   ├─ regenerate Website data files (idempotent)
-   ├─ regenerate README + index Overview
-   ├─ verify_website
-   ├─ build wiki preview + push to GitHub Wiki
-   ├─ sync issues (OPEN-QUESTIONS Active → GitHub Issues)
-   └─ final integrity check
-```
-
-**Phase 2 failure mode**: WARNING, NOT FATAL. Snapshot is already pushed to remote (canonical commit landed); cascade is operator-facing surface only. If cascade fails:
-- Exit code 0 still emitted (snapshot success is the primary contract).
-- Yellow warning banner printed with rerun command: `.\Codes\scripts\tect.ps1 cascade -Publish`
-- Cascade is idempotent and safe to retry.
-
-**Opt-out flags**:
-- `-SkipCascade`: snapshot-only (legacy publish behaviour).
-- `-SkipGitHub`: snapshot-only AND no remote push (local commit only); implicitly skips cascade.
-- `-DryRun`: prints cascade plan but does not execute.
-
-**Token reuse**: cascade phase reuses the snapshot phase's `Resolve-Token` chain (same `-Token` CLI arg or `$env:GITHUB_TOKEN` or `$env:GH_TOKEN`). Operator does not need to re-provide the token between phases.
-
-**Files (atomic-write rule §3 observed)**:
-- `Codes/scripts/tect.ps1` — `[switch]$SkipCascade` parameter added; publish branch invokes cascade after snapshot success; closing summary banner shows both phase verdicts.
-- `Docs/policy/TECT_KR_PUBLISH_PIPELINE.md` §5 — table updated to reflect integrated default.
-- `CHANGELOG.md` — this entry.
-
-**Process lesson** (CLAUDE.md §11.5 — TWO truncation incidents in same session): Edit tool truncated `cascade_update.py` mid-paren during the prior tier-validator generalization patch (recovered via git HEAD + atomic_write — same pattern as the earlier `github_sync_push.py` truncation). The §11.5 binding rule "AI MUST use atomic_write for ALL writes" is being intermittently violated by direct Edit-tool calls. Next CLAUDE.md revision should harden §11.5 enforcement (e.g., a sandbox-side wrapper that forces atomic_write under the hood).
-
-**Cross-references**: Math407-AddA / Math408 / Math409 / Math409-AddA / Math409-AddD cascade (the 7-note cluster that motivated this integration), CLAUDE.md §11.5 (atomic write), `Codes/scripts/cascade_update.py` (the integrated 7-step orchestrator).
-
----
-
----
-
-## [Infrastructure/Policy + Code-Archive + Honest-Correction] CLAUDE.md §6.3.8 binding rule + cascade-verification script + Math409-AddD §3 numerical correction (factor 10 error caught by self-test) — 2026-05-15
-
-
-**Theory tag**: `Infrastructure-CLAUDE-md-6.3.8-code-and-json-archival-2026-05-15`
-**Classification**: BINDING POLICY EXTENSION + RETROACTIVE CODE ARCHIVE + HONEST NUMERICAL CORRECTION.
-
-**Operator binding feedback (2026-05-15)**: *"진행했던 sandbox에 대한 수치 코드와 결과를 저장하지 않는 것 같은데, 또 잊지말고 앞으로도 항상 검증을 위한 코드와 산출물 들은 잘 정리해서 저장을 해줘. 코드이상으로 발생한 시간 낭비가 많았어, 특히 코드는 검증을 스스로 철저히 해줘."* The 2026-05-15 cascade (Math408/Math409/Math409-AddA/Math409-AddD/Math407-AddA) embedded numerics in Math note bodies but did NOT emit reproducible scripts or persistent JSON artefacts. CLAUDE.md §6.3.6 (universal numerical-run recording) covered production drivers but NOT Math-note-supporting computations. Operator binding decision: extend §6.3.6 to ALL Math-note numerical claims with explicit `assert`-based self-verification.
-
-**Three deliverables in this commit**:
-
-(1) **CLAUDE.md §6.3.8** (NEW, binding): every Math note containing a numerical claim MUST be backed by:
-- A reproducible script `Codes/supplementary/MathNN_*.py`.
-- Self-test `assert` statements covering every claim (not a representative subset).
-- A JSON artefact `Runs/math/MathNN/cascade_verification.json` with per-claim `pass: true/false` + `expected`/`actual` values.
-- Cross-references in the Math note pointing to the script + JSON.
-The script MUST be run BEFORE commit; failure of any assert means the Math note's claim is wrong and must be corrected.
-
-(2) **`Codes/supplementary/Math408_409_cascade_verification.py`** (NEW, 546 lines, 22.2 KB): inaugural reference implementation. Six verification blocks:
-- Math408 §2 — $O_h$ character decomposition (BCC 6-band → $A_{1g} \oplus E_g \oplus T_{2g}$, all asserts pass).
-- Math408 §5 — LRSM cascade ($M_{W_L} = 80.20$ GeV, $M_Z = 91.45$ GeV, see-saw $m_\nu = 0.061$ eV, all within expected ranges).
-- Math409 §1 — Math404 §5 reproduction (excess $1.297 \times 10^{114}$, $N_e = 88.03$, matches Math404 quoted values).
-- Math409 §2 — Inflation pathway evaluation ($\phi^2$: $n_s = 0.977, r = 0.090$ EXCLUDED; $\phi^4$: $n_s = 0.966, r = 0.180$ EXCLUDED; both BICEP/Keck-incompatible at $N_e = 88$).
-- Math409-AddA §3-§4 — Horizon tempering (reduction factor 40.95, length-ratio 20.07, revised excess $3.18 \times 10^{112}$, $\Delta N_e = 1.24$, Hawking lifetime $8.67 \times 10^{-40}$ s).
-- Math409-AddD §3-§4 — Brazovskii bubble count + wall density.
-
-JSON artefacts emitted to `Runs/math/Math408/cascade_verification.json` (2.0 KB), `Runs/math/Math409/cascade_verification.json` (1.8 KB), `Runs/math/Math409-AddA/cascade_verification.json` (1.1 KB), `Runs/math/Math409-AddD/cascade_verification.json` (1.3 KB).
-
-(3) **HONEST CORRECTION — Math409-AddD §3 numerical error caught by self-test**: initial Math409-AddD draft (committed earlier today) quoted
-$$n_{\rm bubble}^{\rm completion} \;\sim\; \ell_{\rm Pl}^{-3} \;\approx\; 2.4 \times 10^{105}\,\text{m}^{-3}\quad(\text{factor 200 above Math404 §5})$$
-and characterised this as "factor $\sim 200$ higher" than Math404's continuous-quench count $1.33 \times 10^{103}$/m³.
-
-The `Math408_409_cascade_verification.py` self-test detected the actual value:
-$$n_{\rm bubble} \;=\; (1.616 \times 10^{-35}\text{ m})^{-3} \;=\; 2.37 \times 10^{104}\,\text{m}^{-3}\quad(\text{factor }(2.6)^3 = 18\text{ above Math404})$$
-
-**Single-decimal-shift error** ($10^{105} \to 10^{104}$, factor 10). The order-of-magnitude conclusion (KZ in bubble-nucleation form, same magnitude as Math404 §5) is **UNCHANGED**, but the specific factor was wrong. Math409-AddD §3-§4 narrative corrected in same commit:
-- $n_{\rm bubble}$: $2.4 \times 10^{105} \to 2.4 \times 10^{104}$.
-- ratio: factor $\sim 180 \to$ factor $(\xi_{\rm KZ}/\ell_{\rm Pl})^3 = (2.6)^3 \approx 18$.
-- wall vs monopole: "$\sim 100$ times less dense" $\to$ "$\sim 20$ times less dense" (verified by script).
-- Inline "Self-verification correction" paragraph added to Math409-AddD §3 documenting the catch.
-
-**Wall density verified**: $\rho_{\rm wall}^{\rm network} \approx 3.4 \times 10^{122}$ GeV/m³ (computed by script; matches narrative within rounding).
-
-(4) **POSTMORTEM_RECURRENCE_POLICY.md §8.6** (NEW): "Numerical-claim verification at write-time, not after". Codifies the lesson that the verification script's `assert` is the primary defence against arithmetic mistakes; cost of running script ($\sim 50$ ms) << cost of catching error in operator audit (~5 min) << cost of catching in published paper (errata + reputation).
-
-**Process insight**: this is the FIRST APPLICATION of CLAUDE.md §6.3.8 in the same commit it was promulgated. The §8.6 binding rule was *simultaneously* operationalised by the script that caught the Math409-AddD error. This validates the rule's necessity within minutes of its promulgation.
-
-**Files (atomic-write rule §3 observed)**:
-- `CLAUDE.md` — §6.3.8 added between §6.3.7 and §6.5.
-- `Docs/policy/POSTMORTEM_RECURRENCE_POLICY.md` — §8.6 added between §8.5 and §9.
-- `Codes/supplementary/Math408_409_cascade_verification.py` — NEW (546 lines).
-- `Runs/math/Math408/cascade_verification.json`, `Runs/math/Math409/cascade_verification.json`, `Runs/math/Math409-AddA/cascade_verification.json`, `Runs/math/Math409-AddD/cascade_verification.json` — NEW (4 artefacts).
-- `Docs/math/TECT-Math409-AddD-KZ-Applicability-Under-Reading-H-Brazovskii-First-Order.tex.txt` — §3-§4 numerical corrections + inline §3 "Self-verification correction" paragraph.
-- `CHANGELOG.md` — this entry.
-
-**Cross-references**: CLAUDE.md §6.3.6 (parent policy), §6.3.8 (NEW), POSTMORTEM_RECURRENCE_POLICY.md §8.6 (NEW), all 2026-05-15 cascade Math notes (Math408/Math409/Math409-AddA/Math409-AddD/Math407-AddA).
-
----
-
----
-
-## [Theory] Math409-AddD — KZ applicability under Reading H: Brazovskii weak first-order CONFIRMED; KZ applies in bubble-nucleation form; defect type REVISED to walls; new wall-DM CMB constraint identified — 2026-05-15
-
-
-**Theory tag**: `Math409-AddD-KZ-Applicability-Reading-H-Brazovskii-First-Order-2026-05-15`
-**Classification**: THEORY-PREREQUISITE-CLOSURE-PARTIAL (closes Q-2026-05-15-KZ-Applicability-Under-Reading-H positively; opens new Q on wall-DM CMB constraint).
-
-**Trigger**: Math407-AddA binding decision 2 elevated Math409-AddD to highest priority (prerequisite question for all downstream Pillar 11 work). Operator-mainline immediate follow-up.
-
-**Result**: Three candidate scenarios for Reading H arrival evaluated against Brazovskii (1975) framework:
-- **Scenario (a)**: Continuous quench (Math404 §5 implicit assumption) — **REJECTED**.
-- **Scenario (b)**: Smooth crossover (KZ inapplicable, Pillar 11 collapse) — **REJECTED**.
-- **Scenario (c)**: Fluctuation-induced weak first-order (Brazovskii 1975) — **CONFIRMED**.
-
-The TECT canonical regime ($\mu^2 = +0.005$, $\lambda < 0$, $\nu > 0$) has both Brazovskii ingredients present:
-- Brazovskii peak at $k_*$ in dispersion: confirmed (TECT Hessian).
-- Sufficient fluctuation phase-space weight: confirmed ($\langle \Psi^2 \rangle = M(r_R) \approx 0.10$ from Math400-AddE).
-
-**Quantitative consequences**:
-- Bubble-nucleation count: $n_{\rm bubble}^{\rm completion} \sim H_{\rm form}^3 \approx 2.4 \times 10^{105}$/m³ (factor ~200 higher than Math404 §5's continuous-quench $1.33 \times 10^{103}$, but **same order of magnitude**).
-- Dominant defect type **REVISED**: domain walls between misaligned BCC orientation domains, NOT monopoles.
-- Sub-leading monopoles at triple-bubble junctions.
-- Math404/Math409/Math409-AddA quantitative chain SURVIVES at order-of-magnitude; structural revision is in defect *type* not defect *count*.
-
-**Self-adversarial review revised initial T2→T3 promotion claim**:
-The note initially proposed Pillar 11.A T2 → T3 promotion on grounds of "KZ-applicability prerequisite gate closed positively". However, §8 self-adversarial objection 2 identified an *opposing* effect: walls are subject to the well-known Zel'dovich-Kobzarev-Okun wall problem, with CMB constraints (Friedland-Murayama-Perelstein 2003 PRD 67 043519) restricting $\Omega_{\rm wall} \lesssim 10^{-5}$ for stable walls — incompatible with $\Omega_{\rm wall} = \Omega_{\rm DM} = 0.27$.
-
-Net effect: **Pillar 11.A T2 UNCHANGED**. The KZ-applicability promotion (+1 tier) is offset by the new wall-DM CMB constraint (-1 tier effective). 11.B remains T4 (robust under either defect type — junction monopoles or wall fragments both viable as subdominant relic).
-
-**OPEN-QUESTIONS update**:
-- Q-2026-05-15-KZ-Applicability-Under-Reading-H **CLOSED** (verdict: KZ applies in bubble-nucleation form).
-- Q-2026-05-15-Wall-DM-Bias-Mechanism **OPENED** (new follow-up): can a TECT-natural bias mechanism allow walls to escape the CMB constraint while saturating $\Omega_{\rm DM}$? Math note target: Math409-AddD-AddC.
-
-**Decisive-test priority update (post-AddD)**:
-1. ~~Math409-AddD: KZ applicability~~ — **CLOSED**.
-2. Math409-AddC: defect topology homotopy — *lower priority* (dominant type already identified).
-3. **Math409-AddD-AddA**: BCC-discrete-symmetry Brazovskii extension (NEW, §6 obj α verification).
-4. **Math409-AddD-AddB**: quantum-fluctuation initial conditions (NEW, §6 obj β verification).
-5. **Math409-AddD-AddC**: wall-DM bias mechanism (NEW, §8 obj 2; deciding test for 11.A T2 vs T1).
-6. Math409-AddF: $\tau_Q$ derivation (still relevant for bubble-nucleation timing).
-7. Math409-AddE/AddG: lower priority.
-
-**Section structure** (CLAUDE.md §6.3.1, §6.3.4, §6.3.5(a) all observed): §0 Headline; §1 Three transition-type candidates; §2 Brazovskii 1975 result + TECT applicability; §3 Bubble-nucleation counting; §4 Wall-dominated defect spectrum; §5 Implications for Math404/Math409/Math409-AddA; §6 Devil's-advocate (3 obj); §7 Quantitative sanity checks (5 sub-checks); §8 Self-adversarial review (3 obj — most consequential REVISES initial promotion claim); §9 Verdict + revised Pillar 11 status; §10 Cross-references.
-
-**Files (atomic-write rule §3 observed)**:
-- `Docs/math/TECT-Math409-AddD-KZ-Applicability-Under-Reading-H-Brazovskii-First-Order.tex.txt` (NEW, 297 lines, 28.9 KB).
-- `Codes/config/pillar_status.json` — Pillar 11 entry: Math409-AddD added to `key_math_notes`; new `conditional_on` Math409-AddD record; tier UNCHANGED (11.A=T2, 11.B=T4) with explicit explanation in label.
-- `Docs/status/OPEN-QUESTIONS.md` — Q-2026-05-15-KZ-Applicability CLOSED in-place + Q-2026-05-15-Wall-DM-Bias-Mechanism OPENED.
-- `CHANGELOG.md` — this entry.
-
-**Process lesson** (POSTMORTEM_RECURRENCE_POLICY §8.4 write-time self-adversarial review — *the rule worked exactly as intended*): the initial Math409-AddD draft proposed an 11.A T2→T3 promotion, but §8 self-adversarial review caught the wall-DM CMB constraint and *internally* downgraded the promotion claim back to T2 UNCHANGED *before* the note left the author's desk. This is the canonical example of §8.4 in action: hostile self-review at write-time prevents the kind of premature promotion that previously required external operator audit (Math407 → Math407-AddA pattern).
-
-**Cross-references**: Math401 (Reading H definition), Math402 (PRE-ANCHOR KZ), Math404 §5 (now-replaced continuous-quench count), Math409 (three pathways), Math409-AddA (G4 PARTIAL applies to monopole sector only), Math407-AddA (Round-2 operator audit binding decision 2), Brazovskii 1975, Coleman 1977 (bubble nucleation), Zel'dovich-Kobzarev-Okun 1974 (wall problem), Friedland-Murayama-Perelstein 2003 (wall-DM CMB).
-
----
-
----
-
-## [Theory/Audit] Math407-AddA — Operator Round-2 adversarial audit: Pillar 11 status SPLIT (11.A=T2 dominant + 11.B=T4 subdominant), decisive-test priority REORDER, Hawking-evaporation hidden cost FOREGROUNDED — 2026-05-15
-
-
-**Theory tag**: `Math407-AddA-Round2-Operator-Audit-Pillar-11-Split-2026-05-15`
-**Classification**: BINDING AUDIT NOTE (operator Round-2 hostile review acceptance + structural cascade).
-
-**Trigger**: Operator submitted Math408 (Pillar 6 Pathway B closure attempt), Math409 (Pillar 11 three pathways), and Math409-AddA (G4 PARTIAL) to hostile review with Claim → Strongest objection → Worst-case damage → What survives → Decisive test framework. Per-note operator verdicts:
-- Math408: *"good rollback and correction; not closure"* — ACCEPTED.
-- Math409: *"honest re-evaluation; no unique closure"* — ACCEPTED with binding split decision.
-- Math409-AddA: *"good correction; failed to close"* — ACCEPTED with Hawking-evaporation foreground.
-
-**Three binding decisions accepted**:
-
-(1) **Pillar 11 SPLIT (binding)**: single tier $T4$ in pillar_status.json replaced by explicit two-axis split:
-- **Pillar 11.A (dominant-DM claim)** = $T2$ CONJECTURE — TECT KZ defects saturate $\Omega_{\rm DM}$ via inflationary dilution. Conditional on G1, G2, G4.
-- **Pillar 11.B (subdominant-relic pathway)** = $T4$ STRONG EVIDENCE — TECT KZ defects contribute $f_{\rm def} \in [10^{-50}, 10^{-30}]$; bulk DM from separate mechanism (e.g., $\nu_R$ via Math408 LRSM cascade). Conditional on G3.
-
-The two claims are *logically parallel*, not nested: 11.A failure does not invalidate 11.B. The prior single-tier $T4$ over-credited the pillar by absorbing Path III strength into a verdict about the dominant-DM hypothesis.
-
-(2) **Decisive-test priority REORDER (binding)**: Math409-AddA §9 listed Math409-AddC (defect topology) as highest priority. Operator audit reorders to:
-$$\text{Math409-AddD} \succ \text{Math409-AddC} \succ \text{Math409-AddF} \succ \text{Math409-AddE} \succ \text{Math409-AddG}$$
-
-Justification: Math409-AddD (KZ applicability under Reading H adiabatic vs quench) is a *prerequisite question*. If Reading H is reached adiabatically (no sharp transition), the KZ mechanism does not apply and the entire defect-abundance framework (Math402/Math404/Math409/Math409-AddA + downstream AddC/AddF) is moot. Resolving AddD must come first.
-
-(3) **Math409-AddA Hawking-evaporation hidden cost FOREGROUNDED (binding)**: Math409-AddA §8 objection 1 noted that $m_{\rm def} \sim M_{\rm Pl}$ defects are Planck-mass primordial-black-hole-like with Hawking lifetime $\tau_{\rm BH} \sim t_{\rm Pl} \approx 5 \times 10^{-44}$ s — cosmologically negligible. For long-lived stability ($\tau_{\rm BH} \gtrsim 10^{17}$ s), need $M^3 \gtrsim 10^{55}\,M_{\rm Pl}^3$, absurdly super-Planckian.
-
-**Net effect of Math409-AddA**: ASYMMETRIC. The horizon-tempering correction is structurally valid but its physical interpretation:
-- HURTS Pillar 11.A (Planck-mass defects evaporate; reducing $m_{\rm def}$ further reduces $\rho_{\rm def}$, weakening dominant-DM premise).
-- HELPS Pillar 11.B (small $m_{\rm def}$ is exactly what a long-lived sub-dominant relic should have).
-
-The cleanest resolution is to abandon the dominant-DM ambition and migrate to Pillar 11.B, with bulk DM from $\nu_R$ via Math408 LRSM cascade.
-
-**Adversarial conservative scoreboard (post-Round-2)**:
-| Pillar | Adversarial-conservative tier |
-|---|---|
-| 4 | T6 conditional under Reading H + Lemmas A,B,$E_3'$ |
-| 6 | T4 ⊕ T3 (bridge) ⊕ T2 (SO(4) emergence) — no T5 yet |
-| 10 | T0 (classical no-go) + T2 (phase-transition origin) |
-| 11 | **T2 (dominant-DM, 11.A) | T4 (subdominant-relic, 11.B)** |
-
-**Files (atomic-write rule §3 observed)**:
-- `Docs/math/TECT-Math407-AddA-Round2-Operator-Adversarial-Audit-of-Math408-Math409-AddA.tex.txt` (NEW, 292 lines, 26.0 KB).
-- `Codes/config/pillar_status.json` — Pillar 11 entry: `tier` field changed `T4` → `T4|T2-split`; new structured `tier_split` field with `A_dominant_DM_claim` (T2) and `B_subdominant_relic_pathway` (T4) sub-entries with falsification gates and source notes; updated `label`; new `conditional_on` Math407-AddA record.
-- `Docs/status/OPEN-QUESTIONS.md` — two new Active Q registered:
-  - `Q-2026-05-15-KZ-Applicability-Under-Reading-H` (HIGHEST PRIORITY for Pillar 11): does BCC condensation under Reading H admit non-equilibrium quench? Math note target Math409-AddD.
-  - `Q-2026-05-15-Pillar-11-Hawking-Stability`: stable mass scale admitting both KZ formation AND Hubble-time stability? Likely $m_{\rm def}^{\rm stable} \sim 10^{15}$-$10^{17}$ GeV (WIMPzilla-class). Math note target Math409-AddH (NEW).
-- `CHANGELOG.md` — this entry.
-
-**Devil's-advocate self-test (CLAUDE.md §6.3.1)**: 3 concrete objections — α (self-reinforcing pessimism) DISMISSED with explicit grounding-in-textbook-physics counter; β (split increases scoreboard complexity) VALID-with-mitigation (textual label retains both tiers); γ (Math409-AddD priority elevation effectively concedes all upstream may be moot) ACCEPTED — Math407-AddA serves as audit-trail record of the implicit conditional.
-
-**Self-adversarial review (CLAUDE.md §6.3.5(a))**: 3 concrete objections — 1 (operator audit may be wrong) VALID-handled-procedurally; 2 (Pillar 11 split is artificial) ACCEPTED-PARTIALLY (representation artifact, not physical division); 3 (if KZ inapplicable, BOTH 11.A and 11.B fall) ACCEPTED — principal risk Math409-AddD will resolve.
-
-**Process lessons** (POSTMORTEM_RECURRENCE_POLICY §8.4): Round-2 operator audit is an *external* application of the §8.4 write-time self-adversarial-review rule. The fact that Math408/Math409/Math409-AddA all *passed* their internal §6 self-tests but still required external audit demonstrates that internal self-tests have systematic blindspots (here: failure to split logically-parallel claims, and failure to elevate prerequisite questions). Future Math notes proposing tier promotions should include an explicit "what would an operator round-2 reviewer ELEVATE that I am DOWNPLAYING?" sub-section in §6.
-
-**New follow-up queued**: `Math409-AddH` — stable defect mass scale identification (Q-2026-05-15-Pillar-11-Hawking-Stability resolution).
-
-**Cross-references**: Math407 (Round-1 audit; this is Round-2), Math408 (audit target — Pillar 6), Math409 + Math409-AddA (audit targets — Pillar 11), Math401 (Reading H adoption — central to Q-AddD), Math404 §5 (super-Planckian source corrected by Math409-AddA), POSTMORTEM_RECURRENCE_POLICY §8.4 (write-time self-adversarial review — externally validated by this audit).
-
----
-
----
-
-## [Theory] Math409-AddA — Horizon-tempered defect mass: gate G4 PARTIAL; factor 41 reduction insufficient, four higher-leverage follow-ups identified — 2026-05-15
-
-
-**Theory tag**: `Math409-AddA-Horizon-Tempered-Defect-Mass-G4-PARTIAL-2026-05-15`
-**Classification**: THEORY-NEGATIVE-RESULT-PARTIAL (gate G4 of Math409 §8 yields factor 41 reduction; insufficient alone for Pillar 11 closure).
-
-**Trigger**: Math409 §5 objection β flagged Math404 §5's $m_{\rm def} \approx 5.0 \times 10^{20}\,\text{GeV} \approx 41\,M_{\rm Pl}$ as super-Planckian, physically forbidden by horizon-mass bound. Math409-AddA executes the explicit horizon-tempering recalculation.
-
-**Two independent corrections coincide**:
-
-(1) **Internal-consistency correction**: Math404 §5 used two different length scales — $\xi_{\rm KZ}$ for defect spacing and $a_{\rm cond}$ for defect volume — with $a_{\rm cond}^3/\xi_{\rm KZ}^3 = 20.1$. Replacing $a_{\rm cond}^3$ with $\xi_{\rm KZ}^3$ in the mass estimate gives factor 20.1 reduction → $m_{\rm def} \approx 2.0\,M_{\rm Pl}$.
-
-(2) **Horizon-mass bound**: $m_{\rm def} \leq M_{\rm horizon}(H_{\rm form}) \sim M_{\rm Pl}$ at Planck-epoch formation. Math404's $41\,M_{\rm Pl}$ violates by factor 41 → corrected $m_{\rm def} = M_{\rm Pl} = 1.22 \times 10^{19}$ GeV.
-
-**Numerical results**:
-- Corrected $m_{\rm def} = M_{\rm Pl} = 1.22 \times 10^{19}$ GeV (reduction factor 41).
-- Revised excess: $\rho_{\rm def}/\rho_{\rm crit} = 3.13 \times 10^{112}$ (from $1.30 \times 10^{114}$).
-- Revised $N_e$ requirement: $86.8$ e-folds (from $87.6$). **$\Delta N_e \approx 0.8$ — far below the $\sim 26$ e-folds gap to standard slow-roll.**
-
-**Verdict on gate G4**: **PARTIAL**. Factor 41 = $10^{1.6}$ is logarithmically small; the gap from $N_e = 87$ to standard slow-roll $N_e = 60$ requires factor $\sim 10^{34}$ cumulative reduction. Horizon-tempering contributes one of several required orders of magnitude.
-
-**Four higher-leverage follow-ups identified (§5)**:
-
-| Lever | Mechanism | Estimated reduction | Follow-up |
-|---|---|---|---|
-| (i) | Defect-type classification (walls/strings vs monopoles): topology change → no $\xi_{\rm KZ}^{-3}$ enhancement | $10^{2-5}$ | **Math409-AddC** (highest priority): $\pi_n(O(8)/H_{\rm BCC})$ homotopy analysis |
-| (ii) | Defect annihilation in scaling regime (Kibble bound) | $10^{1-10}$ | **Math409-AddE**: at-formation vs scaling-regime density transition |
-| (iii) | TECT cosmological cooling rate $\tau_Q$ (slower quench → larger $\xi_{\rm KZ}$) | $10^{3-6}$ | **Math409-AddF**: explicit TECT $\tau_Q$ derivation |
-| (iv) | Delayed defect formation (multi-stage BCC condensation) | $10^{3-13}$ for 5-10 Hubble delays | **Math409-AddG**: BCC condensation timeline |
-
-Optimistic combination: $\sim 10^{19}$ cumulative — would bring $N_e$ from 88 to $\sim 71$ (upper-edge slow-roll, no longer "extreme"). Independence assumption is acknowledged.
-
-**Devil's-advocate + self-adversarial review (§6-§8)**: 6 concrete objections addressed honestly. Most severe: objection 1 of §8 ("Planck-mass primordial black holes Hawking-evaporate within $t_{\rm Pl}$ — corrected $m_{\rm def}$ must be sub-Planckian to be stable AND localised") UPHELD — further weakens Pillar 11 KZ-defect-as-DM premise. Objection γ of §6 (KZ mechanism may not apply if Reading H reached adiabatically rather than via sharp transition) VALID-and-FOREGROUNDED — would falsify the Pillar 11 KZ premise altogether (queued as **Math409-AddD**).
-
-**Pillar 11 status (post-Math409-AddA)**: $\text{T4 STRONG EVIDENCE} \oplus \text{T2 CONJECTURE} \times 2$ — **UNCHANGED**. No tier promotion claimed; Math409-AddA correctly identifies G4 as not the easy fix and refocuses on the four higher-leverage follow-ups.
-
-**Section structure** (CLAUDE.md §6.3.1, §6.3.4, §6.3.5(a) all observed): §0 Headline; §1 Math404 §5 recap; §2 Horizon-mass bound; §3 Combined correction; §4 Revised excess + $N_e$; §5 Why insufficient + four levers; §6 Devil's-advocate (3 objections); §7 Quantitative sanity checks (5 sub-checks); §8 Self-adversarial review (3 concrete objections); §9 Verdict + 5 new Math409-AddC..AddG queued; §10 Cross-references.
-
-**Files (atomic-write rule §3 observed)**:
-- `Docs/math/TECT-Math409-AddA-Horizon-Tempered-Defect-Mass-G4-PARTIAL.tex.txt` (NEW, 221 lines, 22.4 KB)
-- `Codes/config/pillar_status.json` — Pillar 11 entry: Math409-AddA added to `key_math_notes`; new `conditional_on` Math409-AddA entry with G4 PARTIAL verdict. Tier T4 UNCHANGED.
-- `CHANGELOG.md` — this entry.
-
-**Process lesson (per POSTMORTEM_RECURRENCE_POLICY §8.1)**: Math404 §5 used two different length scales ($\xi_{\rm KZ}$ vs $a_{\rm cond}$) in the same calculation without explicit justification. This is the kind of "author-imposed unsourced constant" §8.1 warns against; the Math409-AddA correction is the recurrence-prevention application. Future Math404-class scale-derivation notes should cite their length-scale choice with a verbatim source (which physics determines it?).
-
-**Cross-references**: Math404 §5 (source of corrected estimate), Math409 §5 objection β + §8 gate G4 (the explicit queue), Math402 (KZ-defect framework), Kibble 1976, Zurek 1985, Hindmarsh-Kibble 1995, Vilenkin-Shellard 1994.
-
----
-
----
-
-## [Theory] Math409 — Pillar 11 KZ closure under Math404 Planck anchor: three inflation-model pathways evaluated, no unique closure; Pillar 11 honest tier T6 → T4 demotion — 2026-05-15
-
-
-**Theory tag**: `Math409-Pillar11-KZ-Closure-Math404-Anchor-Three-Inflation-Pathways-2026-05-15`
-**Classification**: THEORY-RECALCULATION + STATUS-CORRECTION (post-Math404 anchor + post-Math407 audit).
-
-**Trigger**: Math407 reclassified Math402 to PRE-ANCHOR EXPLORATORY (its $N_e \approx 45$ closure conclusion was based on $10^{58}$ excess at GUT scale; obsolete under Math404 Planck anchor which deepens excess to $1.30 \times 10^{114}$). Math409 supplies the canonical follow-up: explicit-pathway evaluation under the Math404 boundary condition $N_e \approx 87.6$ e-folds.
-
-**Three-pathway evaluation against Planck 2018 + BICEP/Keck 2021 ($n_s = 0.9649 \pm 0.0042$, $r_{0.05} < 0.036$ at 95% C.L.)**:
-
-(1) **Path I — single-field slow-roll at $N_e = 88$**: T2 CONJECTURE
-- $\phi^2$ inflation: $n_s = 0.977$ ($+2.7\sigma$), $r = 0.090$ — **EXCLUDED** by BICEP/Keck.
-- $\phi^4$ inflation: $n_s = 0.966$ ($+0.2\sigma$), $r = 0.180$ — **STRONGLY EXCLUDED**.
-- Viable only with TECT-derivable low-tensor inflaton (Starobinsky-$R^2$, $\alpha$-attractor, D-brane class). Falsification gate G1.
-
-(2) **Path II — TECT-natural multi-stage inflation**: T2 CONJECTURE
-- Stage 1: pre-BCC hill-top inflation on Mexican-hat $V_1 = -\tfrac{1}{2}|\mu|^2|\phi|^2 + \tfrac{\lambda_1}{4}|\phi|^4$ (low-r Boubekeur-Lyth class).
-- Stage 2: post-BCC quasi-flat $A_{1g}$ breathing-mode direction (Math408 §2 identified) as secondary slow-roll.
-- $N_e^{(1)} + N_e^{(2)} = 88$ relaxes single-field $r$-constraint via partial-spectrum splitting.
-- Falsification gate G2: explicit derivation of $V_1, V_2$ from TECT effective Lagrangian deferred to Math409-AddB.
-
-(3) **Path III — KZ defects sub-dominant + bulk DM from $\nu_R$ via Math408 LRSM cascade**: T4 STRONG EVIDENCE
-- $N_e \geq 88 - X/1.303$ for $f_{\rm def} = 10^{-X}$. Standard slow-roll $N_e \in [50, 70]$ admits $f_{\rm def} \in [10^{-50}, 10^{-30}]$.
-- Bulk DM: gravitationally-reheated $\nu_R$ at $T_{\rm reh} \sim 10^{15}$ GeV with $M_{\nu_R} \sim 10^{13}$ GeV gives $\Omega_{\nu_R} \sim 0.27$ for natural Yukawa $y_\nu \sim 0.1$-1.
-- Honest scope reduction: Pillar 11 from "TECT defects = 100% DM" to "TECT defects contribute $f_{\rm def}$, bulk DM is separate".
-- Falsification gate G3: explicit $\nu_R$ relic abundance computation deferred to Math412.
-
-**Net Pillar 11 status (post-Math409)**:
-$$\text{Pillar 11: T4 STRONG EVIDENCE} \oplus \text{T2 CONJECTURE} \times 2\,(\text{Paths I, II})$$
-
-**Tier demotion T6 → T4**: the prior Pillar 11 tier T6 was based on Math402's pre-anchor optimistic closure window. Math407 reclassified Math402 to PRE-ANCHOR EXPLORATORY; Math409's three pathways each yield T2 or T4, none reaches T5/T6. Honest conservative tier = **T4**, matching Pillar 6's post-Math408 floor (symmetric audit posture).
-
-**Pre-registered falsification gates** (CLAUDE.md §6.3.3):
-- **G1**: derive TECT-natural inflaton with $r < 0.036$ at $N_e = 88$. If derivable, Path I T2 → T4. If not within 6 months, Path I REFUTED.
-- **G2**: derive TECT effective two-stage potential with $N_e \in [85, 90]$ and $n_s, r$ within Planck/BICEP. If derivable, Path II T2 → T4.
-- **G3**: compute $\nu_R$ relic abundance via gravitational reheating at $T_{\rm reh} \sim 10^{15}$ GeV; if $\Omega_{\nu_R} \in [0.20, 0.30]$ for $y_\nu \sim 0.1$-1, Path III T4 → T5.
-- **G4**: recompute Math404 §5 excess factor with horizon-tempered defect mass (Math409 §5 objection β); if revised excess $< 10^{80}$, $N_e$ requirement $\lesssim 60$, Path I viable with standard inflation.
-
-**Self-adversarial review (CLAUDE.md §6.3.5(a))**: 3 concrete objections — α (defect formation epoch) VALID-with-mitigation, β (super-Planckian $m_{\rm def}$) ACCEPTED PARTIALLY (gate G4), γ (Path III is Pillar 11 retreat, not closure) VALID-and-honestly-recorded. Math409 explicitly flags Path III as honest scope reduction, not a hidden retreat.
-
-**Section structure** (CLAUDE.md §6.3.1, §6.3.4, §6.3.5(a) all observed): §0 Headline; §1 Setup (Math404 boundary conditions); §2 Path I (single-field $N_e=88$); §3 Path II (multi-stage TECT-natural); §4 Path III (sub-dominant); §5 Devil's-advocate self-test; §6 Quantitative sanity checks (5 sub-checks all pass); §7 Self-adversarial review; §8 Verdict + 4 falsification gates; §9 Cross-references.
-
-**Files (atomic-write rule §3 observed)**:
-- `Docs/math/TECT-Math409-Pillar11-KZ-Closure-Math404-Anchor-Three-Inflation-Pathways.tex.txt` (NEW, 261 lines, 21.5 KB)
-- `Codes/config/pillar_status.json` — Pillar 11 entry: tier T6 → T4 (honest demotion); Math409 added to `key_math_notes`; new `conditional_on` Math409 entry + tier-demotion record; `promotion_target` revised to G1-G4 conditional with confidence 50%.
-- `CHANGELOG.md` — this entry.
-
-**Open follow-ups (queued)**:
-- **Math409-AddA**: horizon-tempered KZ defect mass calculation (gate G4) — likely cheapest near-term win; could reduce $10^{114}$ excess to $\sim 10^{80}$ and bring $N_e$ requirement back into standard slow-roll range.
-- **Math409-AddB**: explicit TECT two-stage inflaton potential derivation (gate G2).
-- **Math412** (also Math408 follow-up): $\nu_R$ relic abundance via gravitational reheating (gate G3).
-
-**Cross-references**:
-- Math402 (PRE-ANCHOR EXPLORATORY, superseded), Math404 §5 (the $10^{114}$ excess + $N_e \approx 87.6$ derivation), Math407 (the audit that reclassified Math402), Math408 §5 (LRSM cascade supplying $\nu_R$ candidate for Path III).
-- Planck 2018 X (A&A 641, A10); BICEP/Keck 2021 (PRL 127, 151301); Boubekeur & Lyth 2005 (JCAP 0507, 010); Kibble 1976; Zurek 1985.
-
----
-
----
-
-## [Theory] Math408 — Pillar 6 Pathway B closure attempt: explicit O_h eigenvector decomposition refutes Math406 algebraic identification; T3 PROOF SKETCH + T2 CONJECTURE added without T5/T6 promotion — 2026-05-15
-
-
-**Theory tag**: `Math408-Pillar6-Pathway-B-Closure-Attempt-Oh-Decomp-Bridge-LRSM-2026-05-15`
-**Classification**: THEORY-ADVANCEMENT, structural correction + extension of Math406 / Math407.
-
-**Trigger**: Math407 ROLLBACK closed Pillar 6 Pathway B at T4 STRONG EVIDENCE pending three follow-ups (objections O1 = eigenvalue ≠ representation, O2 = missing dynamical bridge, O3 = SM mass mismatch). Math408 addresses each.
-
-**Three-objection resolution**:
-
-(1) **O1 — Explicit O_h decomposition of the 6-mode quasi-Goldstone band** (CLOSED at T7 group-theoretic):
-Direct character computation on the BCC star (12 vectors organised as 6 unordered $\{\mathbf{k}, -\mathbf{k}\}$ pairs) gives
-$$
-\mathbf{6}_{\text{BCC band}}^{(O_h)} = A_{1g} \oplus E_g \oplus T_{2g}\quad(1+2+3=6\,\checkmark)
-$$
-with all three irreps **gerade**. The Math406 implicit identification $\mathbf{6} \stackrel{?}{=} T_{1u} \oplus T_{1g}$ (or any other two 3-dim split) is **REFUTED** at the cubic algebraic level: only one 3-dim irrep ($T_{2g}$) is present, while the $SO(4)$ adjoint $(\mathbf{3},\mathbf{1}) \oplus (\mathbf{1},\mathbf{3})$ requires two independent 3-dim summands.
-
-(2) **O2 — Dynamical bridge from scalar Hessian modes to gauge connections** (T3 PROOF SKETCH):
-Stueckelberg embedding
-$$
-A^a_\mu(x) := \frac{1}{m_*}\,\partial_\mu \delta\phi^a(x) + \mathcal{O}(\delta\phi^2/m_*^2)
-$$
-identified as candidate. Two open technical items:
-- **B1**: Maxwell kinetic-term matching ($-\tfrac{1}{4}F^2$ coefficient positivity from TECT higher-derivative operators);
-- **B2**: non-abelian structure-constant matching ($f^{abc} = \epsilon^{abc}$ from cubic vertices of $T_{2g}$ self-interactions, plus Jacobi identity).
-Both deferred to Math410. Schematic estimate of emergent coupling $g_*^2 \sim |\lambda_3|/m_* \sim \mathcal{O}(1)$, compatible with $g_L \approx 0.65$ at unification scales modulo standard RG running.
-
-(3) **O3 — EW vs TECT scale mismatch** (T4 STRONG EVIDENCE conditional on parent group):
-TECT supplies parent gauge group $G_{\text{parent}} = SU(2)_L \times SU(2)_R \times U(1)_{B-L}$ at $M_* = M_\mathrm{Pl}$ (Math404 anchor). Standard LRSM Higgs cascade
-$$
-G_{\text{parent}} \xrightarrow{\langle\Delta_R\rangle = v_R} SU(2)_L \times U(1)_Y \xrightarrow{\langle\Phi\rangle = v_{\text{EW}}} U(1)_{\text{em}}
-$$
-with $v_R \sim 10^{14}{-}10^{16}$ GeV and $v_{\text{EW}} = 246$ GeV gives $M_{W_L} \approx 80$ GeV, $M_Z \approx 91$ GeV as outputs of the cascade, not inputs. Hierarchy $v_R/M_* \sim 10^{-5}$ is in natural one-loop RG range over $\sim 4$ decades.
-
-**Net Pillar 6 status (post-Math408)**:
-$$
-\text{Pillar 6 Pathway B: T4 STRONG EVIDENCE} \oplus \text{T3 PROOF SKETCH (bridge)} \oplus \text{T2 CONJECTURE (SO(4) emergence)}
-$$
-**No T5 promotion claimed** (CLAUDE.md §6.3.5(a) self-adversarial review explicitly enforced). Math407 T4 floor preserved; Math408 *adds* T3 + T2 strata + closes O1 at T7 + identifies items B1/B2 + supplies LRSM cascade conditional on parent group.
-
-**Pre-registered falsification gates** (per §6.3.3):
-- **F1**: one-loop $\beta_{\text{cubic}}$ in TECT regime ($\lambda < 0$ Brazovskii peak) — if $A > 0$, SO(4) emergence supported (T2 → T3); if $A \leq 0$, Pathway B REFUTED.
-- **F2**: residual shift symmetry $\delta\phi^a \to \delta\phi^a + m_*\,\alpha^a$ at BCC orbit — if present, gauge invariance partially established (T3 → T4).
-- **F3**: Maxwell kinetic-term positivity (item B1) — if positive coefficient, T3 → T6 conditional; if negative, REFUTE.
-- **F4**: Jacobi identity for matched $f^{abc}$ (item B2) — if satisfied with $f^{abc} = \epsilon^{abc}$ up to normalisation, full SU(2) structure emerges (T6).
-
-**Section structure** (CLAUDE.md §6.3.1, §6.3.4, §6.3.5(a) all observed):
-- §0 Headline; §1 Setup + notation; §2 O_h character table + 6-band decomposition (objection O1); §3 Stueckelberg dynamical bridge (objection O2); §4 SO(4) emergence via Brazovskii fluctuations (objection O2 cont.); §5 LRSM Higgs cascade calibrated to Math404 anchor (objection O3); §6 Devil's-advocate self-test (3 objections α/β/γ, two VALID-with-mitigation, one UPHELD); §7 Quantitative sanity checks (6 sub-checks all pass); §8 Self-adversarial review (3 concrete objections all addressed honestly); §9 Verdict + falsification gates; §10 Cross-references.
-
-**Files (atomic-write rule §3 observed)**:
-- `Docs/math/TECT-Math408-Pillar6-Closure-Attempt-Oh-Decomp-Dynamical-Bridge-LRSM.tex.txt` (NEW, 339 lines, 29.3 KB)
-- `Codes/config/pillar_status.json` — Pillar 6 entry: Math408 added to `key_math_notes`; updated `label` + new `conditional_on` Math408 entry; `promotion_target` revised to Math410+411+412 closure with confidence 60% (honestly downgraded from 75% per §6.3.5(a)).
-- `CHANGELOG.md` — this entry.
-
-**Open follow-ups (queued)**:
-- **Math410**: explicit $T_{2g}$ eigenvector basis at the BCC orbit + parity-conjugate $T_{2u}$ shell second-triplet test + one-loop $\beta_{\text{cubic}}$ computation (gates F1, F2).
-- **Math411**: items B1/B2 of §3 (Maxwell kinetic + non-abelian structure constants) (gates F3, F4).
-- **Math412**: right-handed sector + $U(1)_{B-L}$ identification within TECT.
-
-**Cross-references**:
-- Math401 (Reading H adoption), Math404 (Planck anchor), Math406 (refuted at algebraic level), Math407 (the ROLLBACK whose 3 objections are addressed), Math394 (Path III β-function sketch invoked in §4).
-- Mohapatra-Pati / Senjanović-Mohapatra (LRSM construction); Brazovskii (1975); Aharony (1976) cubic anisotropy β-function.
-
----
-
----
-
-## [Infrastructure/CORRECTION] Validator over-strictness fix: drop arbitrary 30-char minimum in `Test-TokenFormat`; prefix-only check across all 4 layers — 2026-05-15 (post-operator-feedback)
-
-
-**Theory tag**: `Infrastructure-token-validator-prefix-only-no-length-floor-2026-05-15`
-**Classification**: INFRASTRUCTURE-CORRECTION (over-strict validator was rejecting legitimate operator PATs).
-
-**Operator feedback 2026-05-15**: "토큰값을 확인하는 부분이 잘못된거잖아. 토큰 길이가 짧은걸 사용중이야." (The token-checking part is wrong; I'm using a short token.)
-
-**Cause**: the prior 4-layer validator (round-1 hardening, this CHANGELOG below) imposed a 30-char minimum on every token. This floor was author-imposed, NOT a GitHub spec; GitHub does not publish a minimum PAT length, and shorter legitimate tokens (e.g. installation tokens, OIDC short-lived tokens, custom-issued tokens) were being incorrectly rejected.
-
-**Fix — prefix-based validation across all 4 layers**:
-- Drop the 30-char floor everywhere.
-- Keep the canonical-prefix whitelist `{ghp_, gho_, ghu_, ghs_, ghr_, github_pat_}`.
-- Keep the placeholder rejects (leading `-`, `<...>`, bare `TOKEN`/`PAT`).
-- Add a minimal entropy check: at least `prefix.length + 4` total chars (i.e. ≥4 chars of token entropy after the prefix). Catches `ghp_` alone (4 chars) but admits any short PAT GitHub may issue.
-
-**Sandbox-validated test matrix** (9 cases, all correctly classified):
-- `-Token` → REJECT (dash)
-- `<PAT>` → REJECT (brackets)
-- `""` → REJECT (empty)
-- `ghp_abcd` (8 chars) → ACCEPT (operator's short-PAT scenario)
-- `ghp_4I43` (8 chars) → ACCEPT
-- `ghp_` + 36 chars (40 chars) → ACCEPT (canonical classic)
-- `github_pat_xxxx` (15 chars) → ACCEPT (minimal fine-grained)
-- `totally-not-a-token-but-long-enough-XX` → REJECT (no prefix)
-- `-Message` → REJECT (dash)
-
-**Files**:
-- `Codes/scripts/tect.ps1` — `Test-TokenFormat`: prefix-only + entropy budget.
-- `Codes/scripts/snapshot.ps1` — `Test-TokenFormat-Snapshot`: same.
-- `Codes/scripts/publish.ps1` — `Test-TokenFormat-Publish`: same.
-- `Codes/tools/github_sync_push.py` — inline prefix check + entropy budget at URL splice site.
-
-**Truncation incident (CLAUDE.md §11.5 lesson)**: the Edit tool truncated `github_sync_push.py` from 774 to 756 lines mid-docstring during the layer-4 edit attempt. Caught immediately by `python3 -c "import ast; ast.parse(...)"` post-write check. Recovered by reading git HEAD content, re-applying the validation block via `atomic_write`, re-verifying. The post-write `ast.parse` + `safe_write.py --verify` defence stack worked exactly as §11.5 specifies — defect was caught BEFORE commit.
-
-**Operator action**: rerun `tect publish -Message "..."` with the same PAT. Round-3 explicit-named-arg dispatch + this round-4 prefix-only validator together close the publish failure mode.
-
-**Process lesson**: validator strictness is a parameter, not a constant. When a user reports "you reject my legitimate value", the first action is to verify the rejection criterion against the upstream spec (here: GitHub's PAT format docs), not to re-derive it from author assumptions. The 30-char minimum was an *unsourced* invention.
 
 ---
 

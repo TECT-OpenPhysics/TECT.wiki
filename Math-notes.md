@@ -1,11 +1,19 @@
 # Math notes — chronological index
 
-*Auto-synced 2026-06-04 UTC. 602 notes total.*
+*Auto-synced 2026-06-04 UTC. 610 notes total.*
 
 Each entry links to the canonical source in `note/` (the public mirror of `Docs/math/`). The full content is at [TECT-OpenPhysics/TECT/tree/main/note](https://github.com/TECT-OpenPhysics/TECT/tree/main/note).
 
 | # | Slug | Source |
 |---|---|---|
+| Math431 | G1pp3-LAM-HEX-FCC-PASS-260604-v1.0 | [TECT-Math431-G1pp3-LAM-HEX-FCC-PASS-260604-v1.0.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math431-G1pp3-LAM-HEX-FCC-PASS-260604-v1.0.tex.txt) |
+| Math430 | G1pp2-Dense-Surface-Convergence-PASS-260604-v1.0 | [TECT-Math430-G1pp2-Dense-Surface-Convergence-PASS-260604-v1.0.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math430-G1pp2-Dense-Surface-Convergence-PASS-260604-v1.0.tex.txt) |
+| Math429 | G1pp1prime-Inhomogeneous-Wick-M-Scan-PASS-260604-v1.0 | [TECT-Math429-G1pp1prime-Inhomogeneous-Wick-M-Scan-PASS-260604-v1.0.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math429-G1pp1prime-Inhomogeneous-Wick-M-Scan-PASS-260604-v1.0.tex.txt) |
+| Math429 | G1pp1prime-Inhomogeneous-Wick-M-Scan-PASS-260604-v1.1 | [TECT-Math429-G1pp1prime-Inhomogeneous-Wick-M-Scan-PASS-260604-v1.1.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math429-G1pp1prime-Inhomogeneous-Wick-M-Scan-PASS-260604-v1.1.tex.txt) |
+| Math428 | G1doubleprime-BCC-Bloch-LogDet-Race-PASS-Continuum-Anchored | [TECT-Math428-G1doubleprime-BCC-Bloch-LogDet-Race-PASS-Continuum-Anchored.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math428-G1doubleprime-BCC-Bloch-LogDet-Race-PASS-Continuum-Anchored.tex.txt) |
+| Math428 | G1doubleprime-BCC-Bloch-LogDet-Race-PASS-Continuum-Anchored-260604-v1.1 | [TECT-Math428-G1doubleprime-BCC-Bloch-LogDet-Race-PASS-Continuum-Anchored-260604-v1.1.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math428-G1doubleprime-BCC-Bloch-LogDet-Race-PASS-Continuum-Anchored-260604-v1.1.tex.txt) |
+| Math427 | G1prime-Diagonal-Isotropy-Theorem-and-G1doubleprime-Spec | [TECT-Math427-G1prime-Diagonal-Isotropy-Theorem-and-G1doubleprime-Spec.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math427-G1prime-Diagonal-Isotropy-Theorem-and-G1doubleprime-Spec.tex.txt) |
+| Math427 | G1prime-Diagonal-Isotropy-Theorem-and-G1doubleprime-Spec-260604-v1.1 | [TECT-Math427-G1prime-Diagonal-Isotropy-Theorem-and-G1doubleprime-Spec-260604-v1.1.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math427-G1prime-Diagonal-Isotropy-Theorem-and-G1doubleprime-Spec-260604-v1.1.tex.txt) |
 | Math426 | AddA-Audit-Acceptance-Body-Corrections-G1prime-Spec | [TECT-Math426-AddA-Audit-Acceptance-Body-Corrections-G1prime-Spec.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math426-AddA-Audit-Acceptance-Body-Corrections-G1prime-Spec.tex.txt) |
 | Math426 | AddB-ThirdPass-Body-Summaries-and-AddE-Citation-Rule | [TECT-Math426-AddB-ThirdPass-Body-Summaries-and-AddE-Citation-Rule.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math426-AddB-ThirdPass-Body-Summaries-and-AddE-Citation-Rule.tex.txt) |
 | Math426 | G4-Kernel-Convention-Reconciliation | [TECT-Math426-G4-Kernel-Convention-Reconciliation.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math426-G4-Kernel-Convention-Reconciliation.tex.txt) |
