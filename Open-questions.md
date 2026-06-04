@@ -1,6 +1,6 @@
 # Open questions
 
-*Auto-synced 2026-06-04 UTC. 145 active, 8 archived. Newest first.*
+*Auto-synced 2026-06-04 UTC. 145 active, 5 archived. Newest first.*
 
 Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/OPEN-QUESTIONS.md)). Each active item also exists as an open GitHub Issue with prefix `[Q-...]`. Archived items have their issues closed.
 
@@ -161,9 +161,6 @@ Last 30 entries; full archive in source file. Each entry's issue is closed on Gi
 | ID | Resolution | Pillar | Summary |
 |---|---|---|---|
 | **Q-2026-04-28-Math204-Cartan** | RESOLVED | P4 | reduction (Task #151, HIGH PRIORITY) |
-| **Q-2026-04-28-Math208-Equivariance** | RESOLVED | — | Type (Task #150-revised, REOPENED, NOW SPLIT) |
-| **Q-2026-04-28-RR1a-base** | RESOLVED | — | antiholomorphism (Task #150-revised PART A) — [CLOSED 2026-04-28 late+1 by Math207 + Math208-AddA] |
-| **Q-2026-04-28-RR1b-bundle-lift** | RESOLVED | — | type (Task #150-revised PART B) — [CLOSED 2026-04-28 late+2 by Math209 with NEGATIVE forcing verdict: Type B confirmed via Math162 explicit transition; c_1=0 from σ_I-equivariance FALSIFIED] |
 | **Q-2026-04-26-Math157-RHN-singlet-documentation** | RESOLVED 2026-04-27 | — | Document the right-handed neutrino N singlet in the Math157 SO(10) anomaly cancellation explicitly |
 | **Q-2026-04-21-IV-shell-adaptive** | RESOLVED 2026-04-21 late | P8 | Shell-adaptive interval-arithmetic certificate for $c_4(\epsilon)>0$ |
 | **Q-2026-04-20-PR1** | RESOLVED 2026-04-21 later | P6 | Replacement bundle for Pillar 6 after Math49d-R3-v2 physical retraction |
