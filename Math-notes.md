@@ -1,11 +1,13 @@
 # Math notes — chronological index
 
-*Auto-synced 2026-06-04 UTC. 615 notes total.*
+*Auto-synced 2026-06-04 UTC. 617 notes total.*
 
 Each entry links to the canonical source in `note/` (the public mirror of `Docs/math/`). The full content is at [TECT-OpenPhysics/TECT/tree/main/note](https://github.com/TECT-OpenPhysics/TECT/tree/main/note).
 
 | # | Slug | Source |
 |---|---|---|
+| Math435 | G6-Corrected-Variable-Recomputation-Cascade-260604-v1.0 | [TECT-Math435-G6-Corrected-Variable-Recomputation-Cascade-260604-v1.0.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math435-G6-Corrected-Variable-Recomputation-Cascade-260604-v1.0.tex.txt) |
+| Math435 | G6-Corrected-Variable-Recomputation-Cascade-260604-v1.1 | [TECT-Math435-G6-Corrected-Variable-Recomputation-Cascade-260604-v1.1.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math435-G6-Corrected-Variable-Recomputation-Cascade-260604-v1.1.tex.txt) |
 | Math434 | AddA-T5-Promotion-Record-ReadingH-Selection-260604-v1.0 | [TECT-Math434-AddA-T5-Promotion-Record-ReadingH-Selection-260604-v1.0.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math434-AddA-T5-Promotion-Record-ReadingH-Selection-260604-v1.0.tex.txt) |
 | Math434 | Section15p5-Independent-Audit-ReadingH-T5-Candidacy-PASS-260604-v1.0 | [TECT-Math434-Section15p5-Independent-Audit-ReadingH-T5-Candidacy-PASS-260604-v1.0.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math434-Section15p5-Independent-Audit-ReadingH-T5-Candidacy-PASS-260604-v1.0.tex.txt) |
 | Math433 | ReadingH-Attack-Chain-Final-Consolidation-260604-v1.0 | [TECT-Math433-ReadingH-Attack-Chain-Final-Consolidation-260604-v1.0.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math433-ReadingH-Attack-Chain-Final-Consolidation-260604-v1.0.tex.txt) |

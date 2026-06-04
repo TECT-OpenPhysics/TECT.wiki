@@ -6,6 +6,33 @@ Full history: [`CHANGELOG.md`](https://github.com/TECT-OpenPhysics/TECT/blob/mai
 
 ---
 
+## [Audit-Verdict] Math435 operator audit PASS archived: G6 CLOSED-PASS CONFIRMED ("executed version passes adversarial audit"); Math435 v1.1 issued (3 documentation residuals); NO tier action; priority G1''-3b-HEX > Step-5 > G3'-b with Step-5 = the substantive T6-discussion gate — 2026-06-04
+
+
+**Operator verdict (archived)**: "Math435 executed version passes adversarial audit. G6 = CLOSED-PASS. No tier action; Reading-H remains pinned T5_estimator-grade." Confirmed: G6_Layer1 = CLOSED, G6_Layer2 = EXECUTED-PASS, G6_total = CLOSED-PASS; 17/17 corrected sweep rows unique-root Path α (deep rows −1.0/−0.9/−0.8 executed: r_R = 0.099081/0.107142/0.116540); SIGN-FLIP gate fully evaluated NOT FIRED; RESTORATION gate NOT FIRED (A* = 0, ΔF = 0 at all corrected-window rows × four readings — "strongly stabilises the post-Math424/426 Reading-H restoration narrative"); ξ dimension fix correct (retired form L³-defective; ξ = 2q0√(c/r_R) = 2.46512); r_R/r_braz = 60.905 ⇒ corrected canonical is strongly fluctuation-dominated, which STRENGTHENS (not weakens) the Reading-H interpretation. Re-affirmed forbidden: "H_RH-BCC-channel = full theorem"; "T6/T7 reached".
+**Math435 v1.1 (versioned re-issue, same day)**: three audit residuals fixed — (1) section title "scripted and pending" → "executed-pass"; (2) §2.3 demoted to "Pre-execution estimator table (methodology archive)" with §2.5 the sole citable sweep record; (3) execution-status paragraph split into "Agent drafting session: file-tools-only" / "Dispatcher post-processing: script executed, JSON emitted". NO numerical content changed (101 claim values identical to v1.0/JSON). v1.0 carries the superseded forward-pointer.
+**Priority (operator)**: **1. G1''-3b-HEX exact-Wick bracket (close the residual fast; vectorised LAM engine reuse) > 2. Step-5 exhaustiveness (the substantive gate for any T6 discussion) > 3. G3'-b higher shells / anisotropic harmonics.** P5/P7/P8 frozen.
+**Evidence**: `Docs/math/TECT-Math435-G6-Corrected-Variable-Recomputation-Cascade-260604-v1.1.tex.txt` (canonical) + v1.0 (superseded pointer) + `Runs/math/Math435/g6_corrected_cascade.json`.
+
+---
+
+---
+
+## [Theory/Gate-Execution] Math435 — G6 corrected-variable recomputation cascade CLOSED-PASS (same-day two-stage: file-tools agent exact layer + dispatcher first execution 101/101, exit 0): corrected boundaries/thresholds/discriminants + Math401 lexicon + ξ-formula dimension fix; 17/17 corrected sweep rows unique-root Path α; restoration A*=0 at all 7 window rows × 4 readings; both pre-registered gates NOT FIRED — 2026-06-04
+
+
+**Theory tag**: `Math435-G6-Corrected-Variable-Recomputation-Cascade-2026-06-04`. Fresh-session dispatch per operator priority (G6 > G1''-3b-HEX > Step-5 > G3'-b). Session constraint self-flagged: file-tools-only (no shell; Math434 precedent) — §11.5.2 deviation (Write/Edit on tracked files; operator must run `check_file_integrity.py --staged --strict` before commit) + [GEN-CHAIN-FAIL no-bash-capability] declared. **Dispatcher same-day resolution**: integrity verified (safe_write --verify clean ×2; AST clean), script EXECUTED (101/101 asserts, exit 0, single sandbox call), generator chain run, atomic commit performed — the execution debt declared by the agent is discharged in the same calendar day.
+**Layer 1 (exact arithmetic) CLOSED — citable now**: (a-structure) the disordered gap equation depends only on r_bare, so the Math426 convention fix is a pure relabeling mu2 ↦ r_bare (offset r_bare = mu2 + Yq0⁴ vs production r_bare = mu2); the corrected sweep at mu2 = X probes the executed offset run's physics at r_bare = X. Path γ excluded analytically on the whole corrected grid (sextic forces root existence); Path α ⇔ unique positive root. (b-lexicon) corrected Math401 lexicon at the Math426 certified executed anchors (r_R = 0.30452570866744433, M_R = 0.10941432918723439): √r_R 0.647495 → 0.551838; M_R 0.0960 → 0.109414; **ξ formula DIMENSION-CORRECTED**: the written ξ = √(c/(4r_R q0²)) (AddE §8.1 / Math401 §6.3 / Math426 §2) has dimension L³ — corrected ξ = 2q0√(c/r_R) (pole derivation), values 2.10094 (old) → 2.46512 (corrected); a_condensate = 2π/q0 = 9.23760 unchanged; gap identity hand-closes to 2e-9; r_R/r_braz = 60.9 (corrected canonical is DEEP fluctuation-dominated, ratio was 1.9 in the offset picture). (c-boundaries) r* = u²/(4v) = (43/180)² = 0.0570679 exact rational (old −0.157 = offset image); per-reading zero-phase MF thresholds r_c = J·r* with exact rational J (9/10, 45/68, 0.729, 405/704); all 7 corrected-window discriminant rows exact — the canonical column reproduces the executed Math426 JSON to ALL printed digits (+24.0336 / +5197.608 / +30359.5776 / +182821.536); MF-discriminant sign flip moves from (−0.2, 0) to (+0.005, +0.1) in the corrected window.
+**Layer 2 EXECUTED (first execution, dispatcher)**: corrected 16-pt sweep mu2 ∈ [−1.0, +0.5] + canonical — 17/17 rows unique-root Path α, including the 3 deep rows {−1.0, −0.9, −0.8} (r_R = 0.099081/0.107142/0.116540) that were outside the executed offset range; deepest restoration row mu2 = −0.5 (0.214 deeper bare mass than any prior scan) restores: A* = 0, ΔF = 0 — as do ALL seven corrected-window rows for ALL four readings. Sweep-grade vs anchor-grade canonical delta 3.4e-5 absolute (1.1e-4 relative), inside the declared 2e-3 inter-pipeline budget; the [EST] interpolation table verified to ≲1e-3 relative throughout. Pre-execution citation block on corrected sweep values LIFTED (note §2.5 + JSON).
+**Gates (first execution)**: SIGN-FLIP gate (Math426 §7) — NOT FIRED, fully evaluated (17/17 unique-root Path α; the multi-root residual at the 3 deep rows is excluded by execution); RESTORATION gate (new) — NOT FIRED (A* = 0 at every corrected-window row); mandatory Math426 canonical cross-check ≤1e-6 relative — PASS to ALL printed digits (r_R = 0.30452570866744433, M_R = 0.10941432918723439).
+**No tier action** (G6 mandate). Reading-H selection stays T5 CLOSED@ESTIMATOR-GRADE under the Math434-AddA pinned wording.
+**Registered follow-ups**: Math401 v1.1 re-issue (corrected lexicon table + ξ formula fix); errata banners Math400-AddE §8.1 + Math426 §2 (defective ξ form); KZ ξ⁻³ lineage check (factor (4q0²)³ ≈ 6.3 if propagated); TOE-FACT-SHEET Pillar-4 gate-residue line 'G6 queued' → 'G6 executed' at the operator's next status pass.
+**Evidence**: `Docs/math/TECT-Math435-G6-Corrected-Variable-Recomputation-Cascade-260604-v1.0.tex.txt` + `Codes/supplementary/Math435_g6_corrected_variable_cascade.py` (101 asserts, checkpointed; FIRST EXECUTION 2026-06-04, exit 0) + `Runs/math/Math435/g6_corrected_cascade.json`.
+
+---
+
+---
+
 ## [Audit-Verdict] Math434-AddA + Math432 v1.1 operator audit PASS archived: T5 promotion CONFIRMED legitimate within pinned scope; BINDING scope-language trio pinned for all future documents/talks — 2026-06-04
 
 
@@ -1454,122 +1481,6 @@ The Brazovskii medium has a distinguished scale $q_* \sim 1$ TECT $\sim 1.3\,M_{
 **Cross-references**: R-2026-05-26-Math409-AddH-CompactnessSignError (audit trigger), Math409-AddH (AUDIT-FLAGGED parent), Math409-AddD-AddD (AUDIT-FLAGGED upstream), Math110-AddI (emergent G base for B2), Math200-AddC (1-loop $\hbar$ running, methodological precedent for B2), Math413-AddA ($\pi_3 = \mathbb{Z}$ topology), Math404 (Planck-anchor units), Math401 (Reading H), Thorne 1972 (hoop conjecture, A3), Penrose 1965 (singularity theorem, B1), Weinberg 1979 (asymptotic safety, B2), Reuter 1996 (functional RG flow, B2), Bonanno-Reuter 2002 (running-G phenomenology, B2), Wheeler 1955 (geon hypothesis, B1).
 
 **Honest scoping**: this is a SCOPING note, not a closure note. CLAUDE.md §7 T2 = "we conjecture, partial evidence, pre-registered falsification gate"; Math409-AddH-AddA serves the falsification-gate refinement role. The texture-DM hypothesis lives or dies by Math409-AddH-AddA-AddA. If B2 closes positively, Pillar 11.A advances to T3 with explicit dependency on TECT-internal asymptotic safety. If B2 fails, 11.A is permanently demoted and TECT's dominant DM mechanism defaults to 11.B (subdominant relic + $\nu_R$ via LRSM cascade).
-
----
-
----
-
-## [Audit/Rollback] Math409-AddH compactness sign-direction error — Pillar 11.A T3 → T2 PROVISIONAL rollback — 2026-05-26
-
-
-**Theory tag**: `Audit-rollback-Math409-AddH-compactness-sign-error-2026-05-26`
-**Classification**: AUDIT-ROLLBACK (operator adversarial review caught classical-GR sign-direction error).
-**Pillar**: 11.A (and 11 master).
-**Tier transition**: 11.A T3 PROOF SKETCH → **T2 PROVISIONAL (rollback, retain)**. Master 11 `T4|T3-split` → `T4|T2-split-PROVISIONAL`.
-
-**Trigger**: Operator adversarial review of today's Math409-AddD-AddD + Math409-AddH cascade identified that BOTH notes mis-interpret the Schwarzschild compactness inequality. The notes read
-
-$$r_{\rm tex}/r_{\rm Sch} = 0.0385 \ll 1 \;\;\Longrightarrow\;\; \text{no event horizon}$$
-
-which is the OPPOSITE of the correct classical-GR reading:
-
-$$r_{\rm tex} < r_{\rm Sch}(M_{\rm tex}) \;\;\Longleftrightarrow\;\; \text{texture INSIDE its Schwarzschild radius} \;\;\Longrightarrow\;\; \text{horizon forms; BH collapse expected; Hawking evap in } t_{\rm evap} \sim 10^{-39}\,\mathrm{s}.$$
-
-The Math409-AddH channel (a) Hawking-class "INAPPLICABLE" verdict is therefore wrong; channel (a) is in fact the *strongest REFUTING* channel under standard physics. Without a TECT-internal mechanism preventing horizon formation, the texture configuration ($r_{\rm tex} = 2.43\,\ell_{\rm Pl}$, $M_{\rm tex} = 31.6\,M_{\rm Pl}$) classically collapses to a BH and Hawking-evaporates instantaneously.
-
-**Compactness inequality (correct form for BH avoidance)**:
-
-$$M_{\rm tex} < \frac{r_{\rm tex}}{2\,\ell_{\rm Pl}}\,M_{\rm Pl}.$$
-
-For $r_{\rm tex} = 2.43\,\ell_{\rm Pl}$: required $M_{\rm tex} < 1.215\,M_{\rm Pl}$. Actual $M_{\rm tex} = 31.6\,M_{\rm Pl}$ violates by factor **26**.
-
-**Rollback actions**:
-
-| Artefact | Action |
-|---|---|
-| `Docs/math/TECT-Math409-AddH-...tex.txt` | AUDIT-FLAG banner added; T3 verdict retracted |
-| `Docs/math/TECT-Math409-AddD-AddD-...tex.txt` | AUDIT-FLAG banner added; "(no Schwarzschild collapse)" phrase flagged as upstream sign error |
-| `Codes/config/pillar_status.json` | 11.A T3 → T2-PROVISIONAL; master 11 `T4|T3-split` → `T4|T2-split-PROVISIONAL`; promotion_history extended with rollback entry |
-| `Docs/status/STATUS-HISTORY.md` | 2026-05-26 §1 audit-rollback entries (11 + 11.A) via `tect tier-change` CLI |
-| `Docs/status/NEGATIVE-RESULTS.md` | R-2026-05-26-Math409-AddH-CompactnessSignError entry added |
-| `Docs/status/OPEN-QUESTIONS.md` | Q-Math409-AddH-AddA SCOPE-REVISED to compactness-corrected stability theorem |
-| `Docs/status/TOE-FACT-SHEET.md` | banner reverted to T2 PROVISIONAL state |
-| `Docs/status/EVIDENCE-INDEX.md` | top row rewritten with audit-rollback narrative |
-
-**Corrective script**: `Codes/supplementary/Math409_AddH_compactness_audit.py` v1.0 (255 lines, 7.7 KB, 5/5 self-test asserts PASS). JSON artefact at `Runs/math/Math409-AddH-compactness/cascade_verification.json`. Output:
-
-```
-r_tex/r_Sch = 0.0385 < 1 (texture INSIDE Schwarzschild)
-M_tex > compactness bound 1.215 M_Pl (VIOLATED, factor 26.0 over)
-t_evap = 1.7e-39 s << tau_0 (factor 10^57 less)
-Verdict: ROLLBACK Math409-AddH T3 promotion → retain T2 PROVISIONAL
-```
-
-**Root cause analysis**:
-- CLAUDE.md §6.3.4 quantitative-sanity-check (sign-direction physics): FAILED to catch — the §6 sanity checks in Math409-AddH did examine dimensional, magnitude, limit-case, exponential-magnitude, and conservation but did NOT include an explicit Schwarzschild compactness check (the most elementary GR sanity check applicable here).
-- CLAUDE.md §6.3.5(a) self-adversarial review: FAILED to catch — the three §7 self-meta-objections considered Schwinger-analog, super-Planck QG collapse, and bounce prefactor uncertainty, but missed the elementary $r_{
-m tex} < r_{
-m Sch}$ inversion. The "super-Planck QG collapse" meta-obj (VALID-with-mitigation → AddA) was the closest to catching it but was framed as "future QG correction" rather than "current classical-GR refutation".
-- Upstream propagation: the same defect appeared in Math409-AddD-AddD's "(no Schwarzschild collapse)" assertion in §3; the four-axis test should have flagged this directly, but it was treated as PASS without explicit compactness arithmetic.
-
-**Policy lesson** (queued for CLAUDE.md POSTMORTEM_RECURRENCE_POLICY §8.7 addition): every Math note touching GR / compactness / horizon physics MUST include an explicit Schwarzschild ratio sanity check ($r_{\rm obj}$ vs $r_{\rm Sch}(M_{\rm obj}) = 2 G M_{\rm obj}/c^2$) in §6.3.4 quantitative checks. Add as new mandatory sub-class.
-
-**Revised Math409-AddH-AddA scope**: previously "Wheeler-DeWitt / LQG-analog QG stability theorem"; now "**compactness-corrected stability theorem**" — decisive test is either (i) demonstrate TECT-internal mechanism preventing horizon formation for sub-Schwarzschild topological solitons (e.g., topological obstruction to horizon formation in Brazovskii regime), OR (ii) re-derive $(r_{\rm tex}, M_{\rm tex})$ from Brazovskii physics yielding $r_{\rm tex} \geq r_{\rm Sch}(M_{\rm tex})$. Required mass reduction: factor 26 (to satisfy $M_{\rm tex} < 1.215\,M_{\rm Pl}$ at current $r_{\rm tex}$).
-
-**Confidence**: 11.A T2-PROVISIONAL retention until Math409-AddH-AddA settles. T2-PROVISIONAL → T3 within 6 months ~20% (compactness inequality is a hard GR constraint with no obvious TECT-internal escape route). The texture-DM pathway remains the *best* candidate for Pillar 11.A but is structurally blocked by classical GR at current parameters.
-
-**Cross-references**: Math409-AddH (audit-flagged target), Math409-AddD-AddD (upstream audit-flagged), Math409_AddH_compactness_audit.py (corrective script), R-2026-05-26-Math409-AddH-CompactnessSignError (NEGATIVE-RESULTS), STATUS-HISTORY 2026-05-26 §1 (rollback entries). Operator adversarial review verdict; CLAUDE.md §6.3.4 / §6.3.5(a) failures registered for policy update.
-
----
-
----
-
-## [Theory/Promotion] Math409-AddH — Texture-DM stability proof sketch: Pillar 11.A T2 PROVISIONAL -> T3 PROOF SKETCH (PROVISIONAL qualifier lifted; QG framework gap explicit) — 2026-05-26
-
-
-**Theory tag**: `Math409-AddH-texture-stability-pillar-11A-T3-promotion-2026-05-26`
-**Pillar**: 11 (split: 11.A dominant-DM, 11.B subdominant-relic)
-**Tier transition**: 11.A T2 PROVISIONAL → **T3 PROOF SKETCH** (PROVISIONAL qualifier LIFTED).
-**Parent**: Math409-AddD-AddD (PROVISIONAL rescue note).
-
-**Trigger**: Q-2026-05-26-Math409-AddH-Hawking-Stability — registered as critical dependency for the T2 PROVISIONAL → T3 promotion of Math409-AddD-AddD's texture-DM rescue verdict. The PROVISIONAL qualifier was added because lifetime of $M_{\rm tex} \approx 31.6\,M_{\rm Pl}$ super-Planck-mass textures was not yet evaluated. Math409-AddH provides the explicit three-channel analysis.
-
-**Method**: Per-channel decay-time analysis:
-
-| Channel | Mechanism | Verdict | Lifetime ratio | Tier |
-|---|---|---|---|---|
-| (a) Hawking-class | Horizon radiation | INAPPLICABLE | $\tau = \infty$ (null hyp.) | T3 (QG gap) |
-| (b) Tunnelling | Coleman-de Luccia bounce | SUPPRESSED | $\tau / \tau_0 = 10^{596}$ | T3 (prefactor) |
-| (c) Annihilation | Defect-antidefect | NEGLIGIBLE | $\tau / \tau_0 = 7 \times 10^{65}$ | T6 (rigorous) |
-| **Composite** | min over channels | **STABLE** | $\tau / \tau_0 = 7 \times 10^{65}$ | **T3 PROOF SKETCH** |
-
-Channel (a) is INAPPLICABLE because $r_{\rm Sch}(M_{\rm tex})/r_{\rm tex} = 26 \gg 1$ (no event horizon); Schwinger-analog pair-production additionally fails because Goldstones are neutral scalars (no Schwinger U(1) coupling) and Compton wavelength $\sim r_{\rm tex}$ violates slow-varying-background assumption.
-
-Channel (b) uses standard Hopf-class bounce $S_{\rm bounce} = 2\pi^2 M_{\rm tex} r_{\rm tex} = 1516$ in units of $\hbar$; even factor-10 prefactor reduction ($S_{\rm bounce} \to 150$) still gives $\tau \sim 10^{42}\tau_0$ overwhelming stability.
-
-Channel (c) uses geometric cross-section + DM number density: $\sigma_{\rm ann} \sim \pi r_{\rm tex}^2 \sim 4.8 \times 10^{-69}$ m², $n_{\rm tex} \sim 3.3 \times 10^{-21}$/m³, $\Gamma_{\rm ann} \sim 3.2 \times 10^{-84}$/s, $\tau \sim 3 \times 10^{83}$ s. Robust against $10^{16}$ enhancement from halo concentration.
-
-**Verdict**: Pillar 11.A **T2 PROVISIONAL → T3 PROOF SKETCH**. PROVISIONAL qualifier LIFTED. Parent Pillar 11 tier: `T4|T2-split-PROVISIONAL` → `T4|T3-split`.
-
-**Self-test asserts** (per CLAUDE.md §6.3.8): 7 assertions in `Codes/supplementary/Math409_AddH_texture_stability.py` covering Schwarzschild ratio, Brazovskii Schwinger marginality, bounce action threshold, tunnelling lifetime ratio, annihilation lifetime ratio, composite minimum lifetime, and tier-transition verdict. All 7 PASS.
-
-**OPEN GAPs blocking T3 → T4 promotion** (registered in OPEN-QUESTIONS):
-- **GAP α (Q-Math409-AddH-AddA-QG-Framework)**: Wheeler-DeWitt or LQG-analog rigorous QG stability theorem for super-Planck topological solitons in Brazovskii regime. Theoretical viability gate.
-- **GAP β (Q-Math409-AddH-AddB-Texture-CMB)**: Hopf-instanton CMB temperature anisotropy spectrum vs Planck 2018 non-Gaussianity / isocurvature constraints. Phenomenological viability gate.
-
-Both GAPs must close (PASS verdicts) for 11.A T3 → T4 STRONG EVIDENCE promotion.
-
-**Cascade artefacts**:
-- Math note: `Docs/math/TECT-Math409-AddH-Hawking-Stability-of-Texture-DM.tex.txt` (473 lines, 24.9 KB).
-- Verification script: `Codes/supplementary/Math409_AddH_texture_stability.py` (290 lines, 12 KB, 7 asserts all PASS).
-- JSON artefact: `Runs/math/Math409-AddH/cascade_verification.json`.
-- pillar_status.json: 11.tier_split.A_dominant_DM_claim.tier T2-PROVISIONAL → T3; master 11.tier T4|T2-split-PROVISIONAL → T4|T3-split; Math409-AddH appended to key_math_notes; conditional_on extended; promotion_history extended (3 entries: T2→T1, T1→T2-PROV, T2-PROV→T3).
-- STATUS-HISTORY.md: §1 (2026-05-26) Pillar 11 + 11.A entries via `tect tier-change` CLI.
-- OPEN-QUESTIONS.md: Q-Math409-AddH-Hawking-Stability CLOSED; Q-AddA + Q-AddB OPENED.
-
-**Cross-references**: Math409-AddD-AddD (PROVISIONAL parent), Math409-AddD-AddC (wall-DM REFUTED motivator), Math413-AddA ($\pi_3 = \mathbb{Z}$ topology), Math404 (Planck-anchor units), Math401 (Reading H background); Hawking 1974 (BH evaporation, reference); Coleman 1977 (bounce framework); Skyrme 1962 (defect-antidefect); Belavin-Polyakov 1975 ($\sigma$-model textures); Hopf 1931 (topology); Schwinger 1951 (pair-production analog, inapplicable).
-
-**Honest scoping**: T3 PROOF SKETCH is "we sketch the proof, gaps explicitly marked" — NOT a closure verdict. Confidence: 70% T3 retention against future audit; 30% for T3 → T4 within 6 months (requires both AddA + AddB PASS). The PROVISIONAL qualifier is justifiably LIFTED because Math409-AddH provides explicit per-channel analysis with quantitative bounds, fulfilling T3's "proof sketch with gaps marked" requirement under CLAUDE.md §7 TECT-Status-Tier semantics.
 
 ---
 
