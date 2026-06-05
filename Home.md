@@ -49,4 +49,4 @@ unresolved, **[[How-to-read]]** for the recommended reading order.
 - ⚙️ **Numerical code**: `code/pde/`, `code/supplementary/`
 
 ---
-*Maintained by Jusang Lee (jtkor@outlook.com). Last sync: 2026-06-04.*
+*Maintained by Jusang Lee (jtkor@outlook.com). Last sync: 2026-06-05.*

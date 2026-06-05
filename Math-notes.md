@@ -1,11 +1,23 @@
 # Math notes — chronological index
 
-*Auto-synced 2026-06-04 UTC. 617 notes total.*
+*Auto-synced 2026-06-05 UTC. 629 notes total.*
 
 Each entry links to the canonical source in `note/` (the public mirror of `Docs/math/`). The full content is at [TECT-OpenPhysics/TECT/tree/main/note](https://github.com/TECT-OpenPhysics/TECT/tree/main/note).
 
 | # | Slug | Source |
 |---|---|---|
+| Math442 | F10-Closure-Math437v1p2-CERTIFIED-260605-v1.0 | [TECT-Math442-F10-Closure-Math437v1p2-CERTIFIED-260605-v1.0.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math442-F10-Closure-Math437v1p2-CERTIFIED-260605-v1.0.tex.txt) |
+| Math441 | F10-SecondLook-Math437v1p1-Repair-PARTIAL-260605-v1.0 | [TECT-Math441-F10-SecondLook-Math437v1p1-Repair-PARTIAL-260605-v1.0.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math441-F10-SecondLook-Math437v1p1-Repair-PARTIAL-260605-v1.0.tex.txt) |
+| Math440 | Section15p5-Consolidated-Audit-SecondWave-PARTIAL-260605-v1.0 | [TECT-Math440-Section15p5-Consolidated-Audit-SecondWave-PARTIAL-260605-v1.0.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math440-Section15p5-Consolidated-Audit-SecondWave-PARTIAL-260605-v1.0.tex.txt) |
+| Math439 | Second-Wave-Consolidation-and-15p5-Audit-Entry-260604-v1.0 | [TECT-Math439-Second-Wave-Consolidation-and-15p5-Audit-Entry-260604-v1.0.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math439-Second-Wave-Consolidation-and-15p5-Audit-Entry-260604-v1.0.tex.txt) |
+| Math439 | Second-Wave-Consolidation-and-15p5-Audit-Entry-260604-v1.1 | [TECT-Math439-Second-Wave-Consolidation-and-15p5-Audit-Entry-260604-v1.1.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math439-Second-Wave-Consolidation-and-15p5-Audit-Entry-260604-v1.1.tex.txt) |
+| Math438 | G3prime-b-ThreeShell-Aniso-Harmonic-Races-PASS-260604-v1.0 | [TECT-Math438-G3prime-b-ThreeShell-Aniso-Harmonic-Races-PASS-260604-v1.0.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math438-G3prime-b-ThreeShell-Aniso-Harmonic-Races-PASS-260604-v1.0.tex.txt) |
+| Math438 | G3prime-b-ThreeShell-Aniso-Harmonic-Races-PASS-260604-v1.1 | [TECT-Math438-G3prime-b-ThreeShell-Aniso-Harmonic-Races-PASS-260604-v1.1.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math438-G3prime-b-ThreeShell-Aniso-Harmonic-Races-PASS-260604-v1.1.tex.txt) |
+| Math437 | Step5-Pattern-Universal-Restoration-Isotropic-Layer-260604-v1.0 | [TECT-Math437-Step5-Pattern-Universal-Restoration-Isotropic-Layer-260604-v1.0.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math437-Step5-Pattern-Universal-Restoration-Isotropic-Layer-260604-v1.0.tex.txt) |
+| Math437 | Step5-Pattern-Universal-Restoration-Isotropic-Layer-260604-v1.1 | [TECT-Math437-Step5-Pattern-Universal-Restoration-Isotropic-Layer-260604-v1.1.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math437-Step5-Pattern-Universal-Restoration-Isotropic-Layer-260604-v1.1.tex.txt) |
+| Math437 | Step5-Pattern-Universal-Restoration-Isotropic-Layer-260604-v1.2 | [TECT-Math437-Step5-Pattern-Universal-Restoration-Isotropic-Layer-260604-v1.2.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math437-Step5-Pattern-Universal-Restoration-Isotropic-Layer-260604-v1.2.tex.txt) |
+| Math436 | G1pp3b-HEX-Exact-Wick-Bracket-PASS-260604-v1.0 | [TECT-Math436-G1pp3b-HEX-Exact-Wick-Bracket-PASS-260604-v1.0.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math436-G1pp3b-HEX-Exact-Wick-Bracket-PASS-260604-v1.0.tex.txt) |
+| Math436 | G1pp3b-HEX-Exact-Wick-Bracket-PASS-260604-v1.1 | [TECT-Math436-G1pp3b-HEX-Exact-Wick-Bracket-PASS-260604-v1.1.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math436-G1pp3b-HEX-Exact-Wick-Bracket-PASS-260604-v1.1.tex.txt) |
 | Math435 | G6-Corrected-Variable-Recomputation-Cascade-260604-v1.0 | [TECT-Math435-G6-Corrected-Variable-Recomputation-Cascade-260604-v1.0.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math435-G6-Corrected-Variable-Recomputation-Cascade-260604-v1.0.tex.txt) |
 | Math435 | G6-Corrected-Variable-Recomputation-Cascade-260604-v1.1 | [TECT-Math435-G6-Corrected-Variable-Recomputation-Cascade-260604-v1.1.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math435-G6-Corrected-Variable-Recomputation-Cascade-260604-v1.1.tex.txt) |
 | Math434 | AddA-T5-Promotion-Record-ReadingH-Selection-260604-v1.0 | [TECT-Math434-AddA-T5-Promotion-Record-ReadingH-Selection-260604-v1.0.tex.txt](https://github.com/TECT-OpenPhysics/TECT/blob/main/note/TECT-Math434-AddA-T5-Promotion-Record-ReadingH-Selection-260604-v1.0.tex.txt) |

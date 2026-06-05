@@ -1,8 +1,121 @@
 # Changelog (recent 50 entries)
 
-*Auto-synced 2026-06-04 UTC.*
+*Auto-synced 2026-06-05 UTC.*
 
 Full history: [`CHANGELOG.md`](https://github.com/TECT-OpenPhysics/TECT/blob/main/CHANGELOG.md) on GitHub.
+
+---
+
+## [Audit-Verdict/Closure] Math442 — operator verdict archived: Math441 second look SUCCESSFUL (math repair VERIFIED COMPLETE; PARTIAL label = 2 doc fixes only); Math437 v1.2 = F10-REPAIR RESOLVED; D1 discharged; **Proposition A CERTIFIED for operator T6-conditional use within {H-layer, H-A0}** — Reading-H selection stays T5; Step-5b = THE gateway — 2026-06-05
+
+
+**Operator verdict (archived)**: "Math441 is a successful second-look despite its PARTIAL label... Math437 Proposition A is now ready for a formal T6-conditional closure note, but Reading-H as a whole remains T5 until Step-5b is closed." Combined ruling: Math441 = PARTIAL; Math437 v1.2 after fixes = F10-REPAIR RESOLVED; Math440 D1 = discharged (75/75).
+**Math442 closure note issued (operator-dictated content)**: R1 repaired (v1.1/v1.2); F10 verified math COMPLETE (incl. coupled-constant combined-mechanism proof — no residual gap); SL-1/SL-2 landed; **Prop-A CERTIFIED T6 PROVED CONDITIONAL on {H-layer, H-A0}** under §15.5 (i) dual independent audit (Math440 + Math441, different agents) + (ii) explicit operator sign-off. **No unilateral promotion of the full Reading-H selection** (T5 pinned; H_RH-BCC-channel ≠ full theorem); **Step-5b OPEN = the gateway for any whole-Reading-H T6 discussion**. TOE-FACT-SHEET Pillar-4 block + STATUS-HISTORY updated with the certification (sub-statement level; pillar row unchanged).
+**Priority (operator)**: Step-5b (beyond-layer class-wide bound; pattern-generic Gershgorin attack designated) > G3'-b(iii) AddF ratio extraction > housekeeping (Math401 v1.1; Math431-HEX/AddE/426 ξ errata; KZ ξ⁻³ lineage; Math434-AddA not-PD retrofit clause = operator approval pending).
+**Evidence**: `Docs/math/TECT-Math442-F10-Closure-Math437v1p2-CERTIFIED-260605-v1.0.tex.txt`.
+
+---
+
+---
+
+## [Audit-Verdict/F10] Math441 — F10 SECOND-LOOK verification of the Math437 v1.1 R1 repair (third independent agent; neither author nor Math440 auditor): **PARTIAL** — the MATHEMATICAL repair of F1 is verified COMPLETE from scratch (Lemma 3, four-interval coverage of all m > 0, both dip constants incl. the combined-mechanism question, all margins); two named DOCUMENTATION fixes remain (SL-1 sampler-value provenance; SL-2 II′ rounding direction); NO tier action — 2026-06-05
+
+
+**Theory tag**: `Math441-F10-SecondLook-Math437v1p1-Repair-PARTIAL-2026-06-05`. Fresh-context THIRD agent (authored none of Math424–440); file-tools-only session self-declared (no shell; Math434/435/440 precedent — every asserted number is hand-exact or JSON-quoted with source; no script executed).
+**Mathematical repair — VERIFIED COMPLETE (per-item)**: (a) **Lemma 3 re-derived from scratch**: ln x ≥ 1 − 1/x pointwise (unconditional, valid for m < r_R too) ⟹ dI(m,r_R) ≥ (m−r_R)M(m) ⟹ the trial mass cancels EXACTLY (½(m−r_R)M + ½(r−m)M = ½M(r−r_R)) ⟹ ΔF₀(m) ≥ P_B(M); scoping consistent (all P_B applications have M < M₊ < M_R; no interval with M > M_R relies on P_B); P_B strictly decreasing on (0, M₊] (P_B′ upward parabola, vertex at M_c, both endpoint values negative: −0.1498/−0.1523); hand recomputation P_B(M₊) = 0.0052460 ✓, P_B(M_c) = 0.0092199 ✓ (δ ~ 1e-9 vs executed). (b) **Four-interval coverage CONFIRMED**: M(m) strictly decreasing bijection (0,∞)→(0,∞), M(0⁺) = ∞ (on-shell singularity); I′ ∪ B ∪ II ∪ II′ partitions all m > 0, no gap/overlap; dr̂₀/dM = 3u_eff vanishes at M_c (re-derived), per-interval κ̂-floors all direction-correct; r̂₀(M_c) = r − 3u²/(20v) = −0.0292407 exact. (c) **Both dip constants CONFIRMED**: band sextic-only 9.2595e-4 (u_eff t⁴-term genuinely ≥ 0 on the band — dropping safe; P₆ ≥ P₄² ≥ 1 chain justifies P₆ ≥ 1); **coupled |u|³/(12v²) = 0.0050492 re-derived via the exact Z = Y + 7.5M regrouping — the derivation makes NO sign assumption on r̂₀, so the constant PROVABLY covers the COMBINED negative-κ̂ + negative-u_eff mechanism on (0, |u|/(5v)] ⊃ (0, M₊] — the dispatch's residual-gap question is answered: NO residual gap**; Math440's honest-worst scan 0.004393 at M = 0 sits under it (1.15× slack). (d) **Margins CONFIRMED**: band 5.67× (5.666), II 1.83× (1.826), sums +0.00432/+0.00417. (e) **Script D2 block verified at source**: 13 new entries (78→91); asserts cover (a)–(d); sampler genuinely un-clipped; JSON grep: 91 claims, ZERO failed rows. (f) **Language CLEAN**: no upgrade vocabulary; T6 PROVED CONDITIONAL {H-layer, H-A0-slimmed} retained; F10-pending wording in 3 places.
+**Named fixes (PARTIAL drivers — documentation-grade, no proof impact)**: **SL-1** — the v1.1 prose attributes the dip −0.00439 to its own un-clipped sampler, but the executed JSON of that sampler records **−0.002626**; −0.00439 is the Math440 deterministic-scan value (audit_recheck.json coupled_worst_dip = 0.004393 at M = 0) — a §6.3.8-class note-vs-evidence mismatch; fix = one sentence citing both values with correct sources (+ "FULL (M,κ̂,…) domain" → "worst-case κ̂ = r̂₀(M) slice"). **SL-2** — the II′ line's "> +0.0007" / "> +0.0042" round UP the displayed chains (+0.0006993 / +0.0041707; unsafe direction; same class as the Math440-flagged 0.118 → 0.1179) — true via the tighter P_B(M₋) = 0.0131939 floor but the displayed justification doesn't support the printed roundings; fix = print +0.00069/+0.00417 or display the P_B(M₋) floor. Cosmetic observation SL-3 (no action): the `regionII_covered` assert tests the over-conservative sum DIP_CLEAN+DIP_BAND (proof needs only the coupled constant).
+**Verdict semantics**: upon landing SL-1 + SL-2 (Math437 v1.2 or operator-approved erratum line) the repair is certifiable with no residual. **NO tier action taken or implied** — even full certification only makes Proposition A *eligible* for the operator's T6 discussion. Ledger-sync observation flagged: the v1.1 re-issue itself had no CHANGELOG/VERSIONS.md entry at verification time (this entry + the VERSIONS.md rows of this commit record both the repair landing and the second look).
+**Evidence**: `Docs/math/TECT-Math441-F10-SecondLook-Math437v1p1-Repair-PARTIAL-260605-v1.0.tex.txt`. Sources verified: Math437 v1.1 note + `Codes/supplementary/Math437_step5_class_closure.py` (v1.1, 91 asserts) + `Runs/math/Math437/step5_class_closure.json` (91/91, 2026-06-04); Math440 v1.0 + `Runs/math/Math440/audit_recheck.json` (75/75, 2026-06-05 — D1 debt observed DISCHARGED). Generator-chain debt declared ([GEN-CHAIN-FAIL no-bash-capability]); §11.5.2 deviation self-flagged (no-shell session: single-shot Write + read-back used); §11.5.3.1 date deviation (env-canonical 2026-06-05).
+
+---
+
+---
+
+## [Theory/Audit-Repair] Math437 v1.1→v1.2 + Math436 v1.1 + Math438 v1.1 — Math440 repairs R1/R2/R3 + Math441 SL-1/SL-2 ALL LANDED; ledger-reconstruction incident logged — 2026-06-05
+
+
+**R1 (Math437 v1.1, script 91/91)**: F1-UPHELD band gap repaired — NEW Lemma 3 (ln-inequality ⇒ dI ≥ (m−r_R)M ⇒ ΔF₀ ≥ P_B(M), trial-mass cancellation EXACT; quadrature-FREE floors P_B(M₊) = 0.0052460, P_B(M_c) = 0.0092199, P_B(M₋) = 0.0131938); four-interval proof (I′ all-positive / band dip (1/3)|r−3u²/(20v)|^{3/2}/√v = 9.2595e-4, 5.67× / II coupled |u|³/(12v²) = 0.0050492, 1.83× / II′ 1.55×); Lemma-2 premise scoped; sampler UN-CLIPPED; Δ₀ DEMOTED to 13.7× comfort (F7); trial-set def + H-A0 locality WLOG. Conclusion unchanged.
+**Math441 F10 second look (third independent agent): repair mathematics VERIFIED COMPLETE** — Lemma 3 re-derived from scratch; four-interval coverage confirmed; **the coupled constant PROVEN to cover the combined negative-κ̂ + negative-u_eff mechanism (exact Z = Y + (15/2)M regrouping) — no residual gap**; P_B values reproduced to 1e-9. Verdict PARTIAL solely on two documentation items, landed as **Math437 v1.2**: SL-1 sampler provenance (v1.1 sampler −0.00263 on the worst-case κ̂ = r̂₀(M) slice vs Math440 dense scan −0.00439 at M = 0; both inside −0.0050492) + SL-2 II′ displays (P_B(M₋) floor: sums +0.00467/+0.00814; PB(M_c)-based v1.1 displays +0.00069/+0.00417 corrected).
+**R2 (Math436 v1.1)**: not-PD convention documented (3/54 at M = 0.4M_R excluded as no-admissible-trial; 51/54 PD; LAM analogue 5 pts); Math434-AddA one-clause retrofit = OPERATOR item. **R3 (Math438 v1.1, script 30/30 cold)**: moments 144/432/192 record→assert; §5-α fourth leg → repaired Math437.
+**INCIDENT (self-caught, postmortem filed)**: the original repair-batch ledger writes (this entry + OQ paragraph + EI pointers + VERSIONS rows) were LOST when a multi-target heredoc raised midway and only the note-target was re-applied; additionally the Math440/Math441 agent sessions' VERSIONS.md edits silently failed (no-shell Edit-tool class). All reconstructed in this commit; recurrence-protection: (i) failed multi-target heredoc ⇒ re-apply ALL targets; (ii) post-write CONTENT grep (not integrity-only) for every ledger write; postmortem `Docs/postmortem/2026-06-05-heredoc-partial-apply-ledger-loss.md`.
+**Evidence**: three v1.1 notes + Math437 v1.2 + scripts (91/91, 30/30, 75/75) + Math441 note (PARTIAL→fixes landed).
+
+---
+
+---
+
+## [Audit-Verdict/Section15p5] Math440 — consolidated §15.5 INDEPENDENT AUDIT of the second wave (Math435–438; entry Math439 v1.1): **AUDIT-PARTIAL** — one UPHELD on the load-bearing item (F1: Math437 Proposition-A Region-I boundary defect; written proof incomplete on the trial band M ∈ (M_c, M_+) where the worst-case quadratic coefficient is negative); CONCLUSION survives via auditor-supplied hand-rigorous anchor-only repair; S1 NOT audit-certified as issued (blocking repair R1 registered); items (2)–(6) no UPHELD; gate ledger S3 fully confirmed; language conformance S2 clean — 2026-06-05
+
+
+**Theory tag**: `Math440-Section15p5-Consolidated-Audit-SecondWave-PARTIAL-2026-06-05`. Fresh-context independent auditor (DIFFERENT agent from all wave authors; §15.5/§6.3.2); NO tier action taken or implied; file-tools-only session self-declared (no shell — Math434/435 precedent; every asserted number is hand-exact or JSON-quoted with source).
+**Item (1) Math437 Prop-A audit**: (1a) Wick decomposition independently re-derived and DISMISSED — coefficients u_eff = u + 10vM, κ̂ = ⟨ψKψ⟩ + 3uM + 15vM² confirmed against the production dF_reading line; **no odd-t channel at the uniform-σ layer even for ⟨ψ³⟩ ≠ 0** (the single most important check — PASSES); u_eff(M₊) = √(9u²−60vr)/3 exact. (1b′) **F1 UPHELD**: the §3 proof applies Lemma-1 all-positivity to all M ≥ M_c, but r̂₀(M) < 0 on (M_c, M₊) = (0.02654, 0.05107) (min −0.0292407 at M_c) — Φ can dip there and the script has no covering claim; the executed Math436 Bloch grid's 3 not-PD points at M = 0.4M_R independently exhibit the band's instability. **Auditor repair (hand-rigorous, anchor-only)**: band dip floor −|r̂₀(M_c)|^{3/2}/(3√v) = −9.26e-4 vs penalty floor ΔF₀ ≥ ½(r−r_R)(M_b−M_R) + ¾u(M_b²−M_R²) + (5v/2)(M_b³−M_R³) = **+0.0052460** at M_b = M₊ (the m₊/r_c boundary mass cancels exactly) — margin 5.67×; right-flank monotonicity derived analytically (dΔF₀/dm sign argument). (1c) **F2 VALID-with-mitigation**: Lemma-2's "κ̂ ≥ 0" premise is false on (M₋, M_c) and the adversarial sampler CLIPS κ̂ at 0 (same blind spot); the stated constant 9|u|³/(64v²) = 0.0085206 nevertheless SURVIVES — auditor closed-form coupled bound h_M ≥ −|u|³/(12v²) = −0.0050492 for all M ≤ |u|/(5v) ⊃ [0, M₊], hand worst 0.004393 at M = 0; Region-II anchor floor +0.0092199 > both (margins 1.08×/1.83×). (1d) Δ₀ = 0.126465: anchor-only floor closes Region II WITHOUT the quadrature (F7: Δ₀ becomes a 13.7× comfort margin, not load-bearing); implied ΔI = 0.8722 inside the exact bracket [0.638, 2.631]; independent GL-log quadrature written into the audit script — execution debt D1. (1e) H-A0 slaved family adequate by self-energy locality (WLOG remark missing — repair item). Precision: "≥ 0.118" over-rounds 0.117944 → 0.1179.
+**Items (2)–(6)**: (2) layer-language sweep DISMISSED (clean; "PD set" undefined — repair); (3) Math436 DISMISSED on substance — **p₄ = 60/48/34 independently re-derived by hand convolution (the 44→48 correction CONFIRMED; the auditor's own first pass reproduced the 44 error class before fixing it)**; hand-bound block (cou2/w_d/Gershgorin 7.874e-2/r̂ 0.3093734/c₂ = n·r_R) all reproduce; replica leg = Math431 JSON digit-for-digit; **F4 VALID-with-mitigation**: "every point of the 9×6 grid" silently excludes 3 not-PD points (51/54 PD; same convention as the LAM run's 5) — one-clause repair R2; (4) Math438 DISMISSED on substance — **m₃₁ = 432/144/192 independently confirmed by exact hand enumeration** (c₃ = 18, 24×18 = 432); c₂⁽³⁾ = 13.9279 closed form; Math432 regression is a 7-digit agreement ("five digits" under-claims); **F5**: 432 is record-not-assert in the script (§6.3.8 gap — repair R3); **F6**: the §5-α mitigation chain cites the Math437 layer theorem (inherits F1 until R1); (5) Math435 DISMISSED — r* = (43/180)², all four J-rationals, all four canonical discriminants, the relabeling shift Yq₀⁴ = 0.2140336473, the ξ dimension fix (2q₀√(c/r_R) = 2.46512; ratio 4q₀² = 1.8505508) all hand-reproduced; relabeling spot check via the executed §2.5 table consistent; (6) forbidden-phrase sweep CLEAN two-sided (all "full theorem"/"T6/T7" hits negated; pinned wording verbatim).
+**Overall**: **AUDIT-PARTIAL** (UPHELD on the load-bearing item blocks PASS). Required repairs: **R1** Math437 v1.1 (three-region proof + Lemma-2 fix + sampler un-clip + trial-set definition + WLOG paragraph + 0.1179) — BLOCKING for any tier use of S1; **R2** Math436/Math434-AddA not-PD clause; **R3** Math438 asserts; **D1** first execution of `Math440_audit_secondwave_recheck.py`; **F10** second-look at the R1 repair (auditor cannot certify own repair). Gate ledger (S3) G6/G1''-3b/G3'-b(i,ii) CONFIRMED as recorded. Reading-H selection stays T5 CLOSED@ESTIMATOR-GRADE pinned; H_RH-BCC-channel ≠ full theorem; T6/T7 NOT reached; T6 discussion of S1 = operator decision AFTER R1 + F10.
+**Evidence**: `Docs/math/TECT-Math440-Section15p5-Consolidated-Audit-SecondWave-PARTIAL-260605-v1.0.tex.txt` + `Codes/supplementary/Math440_audit_secondwave_recheck.py` (WRITTEN, NOT EXECUTED — debt D1; no output cited). Generator-chain debt declared ([GEN-CHAIN-FAIL no-bash-capability]); §11.5.2 deviation self-flagged (no-shell session: single-shot Write + read-back used).
+
+---
+
+---
+
+## [Audit-Verdict] Math439 operator audit PASS archived: "VALID CONSOLIDATION / AUDIT-ENTRY — not a proof, not an audit, not a promotion"; programme-state qualifier mandated; **OPERATOR-PINNED scope wording re-issued (S2 RESOLVED, binding)**; §15.5 consolidated audit (Math435–439) dispatched — 2026-06-04
+
+
+**Operator verdict (archived)**: Math439 passes as the second-wave consolidation and binding §15.5 entry point. Grade pinned: valid consolidation/audit-entry document only. Mandated qualifier on the headline sentence: "every energetic gate executed with zero surviving negatives — **within the current estimator / exact-Wick / isotropic-layer scope**" (must never be quoted without it). Confirmed ledger: G6 CLOSED-PASS / G1''-3b FULLY DISCHARGED / Step-5-layer T6-conditional CANDIDATE (audit pending) / G3'-b(i,ii) CLOSED-PASS / Reading-H T5 unchanged / H_RH-BCC-channel ≠ full theorem. Binding sentence: "The second wave makes T6 discussion possible after audit, but does not itself promote Reading-H to T6."
+**S2 RESOLVED — operator-pinned scope wording (binding for all future documents/talks)**: "Reading-H selection is closed at estimator grade within the enumerated single-shell and two-shell readings at the corrected canonical point. LAM and HEX weakest links have additionally been executed at exact-Wick bracket grade; FCC is exact-Wick closed; BCC remains continuum-anchored estimator grade. Step-5 Proposition A proves pattern-universal restoration at the isotropic Hartree layer, conditional on H_layer, H_A0. Full class-wide beyond-layer closure remains Step-5b." (Supersedes the Math434-AddA trio's HEX clause; forbidden phrases unchanged.)
+**Math439 v1.1 issued** (qualifier + §1a verdict archive + S2 resolution; no other content changed; v1.0 superseded-pointer).
+**Action**: consolidated §15.5 independent audit DISPATCHED (DIFFERENT agent, fresh context; entry doc = Math439 v1.1; checklist order 1–6 as pre-registered; verdict note = Math440; auditor takes NO tier action; T6 discussion = operator, post-audit).
+
+---
+
+---
+
+## [Theory/Final-Consolidation] Math439 — second-wave consolidation (Math435–438) + §15.5 audit-entry document: all energetic gates of the Reading-H attack chain executed, zero surviving negatives; candidate statement S1 (Math437 Prop-A, T6 COND) pinned for audit; crosscheck 20/20 — 2026-06-04
+
+
+**Theory tag**: `Math439-Second-Wave-Consolidation-and-15p5-Audit-Entry-2026-06-04`. Math433-pattern consolidation (operator-binding: consolidation BEFORE §15.5 audit). NO new physics, NO tier action. Records: wave table (G6 101/101 + operator audit PASS; G1''-3b-HEX 49/49; Step-5 layer 78/78; G3'-b 27/27); exact audit-candidate wording S1/S2/S3; cumulative hypothesis ledger (H-est/H-enum/H-point/H-layer/H-A0) + residual register (Step-5b, G3'-b(iii), Math431-HEX errata, Math401 v1.1, ξ errata, KZ lineage); weakest-link list (layer boundary, H-A0 constants, Lemma-B stacking, single-author provenance, scan coarseness); pre-registered 6-item attack checklist with outcome space. Crosscheck script re-asserts all headline numbers vs the four primary JSONs: 20/20, exit 0 (dip bound 9|u|³/(64v²) = 0.0085205547 exact).
+**Binding next step**: consolidated §15.5 independent audit — DIFFERENT agent, fresh session, entry doc = Math439; auditor takes NO tier action; then operator decisions (T6 discussion of S1; scope-trio re-pin S2). Reading-H selection stays T5 CLOSED@ESTIMATOR-GRADE pinned; H_RH-BCC-channel ≠ full theorem; T6/T7 NOT reached.
+**Evidence**: `Docs/math/TECT-Math439-Second-Wave-Consolidation-and-15p5-Audit-Entry-260604-v1.0.tex.txt` + `Codes/supplementary/Math439_wave_consolidation_crosscheck.py` + `Runs/math/Math439/wave_consolidation_crosscheck.json`.
+
+---
+
+---
+
+## [Theory/Gate-Execution] Math438 — G3'-b(i,ii) CLOSED-PASS (27/27, exit 0): three-shell {110}+{200}+{211} race 135 pts 0 negatives (min = Math430 single-shell record; {211} resonance m31 = 432 = 3× the {200} channel, crushed by c2(3) = 13.93); anisotropic {200} branches 24 pts positive (isotropy lowest — symmetry breaking raises energy); (iii) AddF N=64 ratio extraction registered with spec — 2026-06-04
+
+
+**Theory tag**: `Math438-G3prime-b-ThreeShell-Aniso-Harmonic-Races-PASS-2026-06-04`. Dispatcher-authored continuous-session turn (operator standing directive; self-flagged §5-δ). Engine: Math432 machinery generalised to arbitrary condensate fields (FFT/grid-based, condensate-shape-agnostic; standalone re-derivation with regression locks).
+**New exact facts**: mixed-shell 4-wave moments all active — m31({110}³{200}) = 144 (bit-exact re-reproduction), **m31({110}³{211}) = 432**, m211({110}²{200}{211}) = 192; the richest resonance channel yet raced. c2(3) = n3(r_R + 4Cq0⁴) = 13.928 verified by finite difference (1.2%, inside 5% window).
+**Results**: (i) 135-pt (A1,A2,A3,M) scan **0 negatives**; min +1.9068e-4 at the pure single-shell corner (0.01,0,0,M_R) = Math430 record; Math432 two-shell scan-min reproduced to 5 digits (+5.536189e-4); refinement cut12→20/48³→64³ drift at min −1.05e-7 = margin/1823. (ii) uniaxial/biaxial/isotropic ±branches: 24 pts all positive; minimum +2.2546e-2 on the ISOTROPIC branch — anisotropy monotonically raises energy (Math427 direction confirmed); refine drift = margin/21. (iii) registered: extract {200}/{110} + {211}/{110} amplitude ratios from Math400-AddF N=64 states vs tilt prediction (factor-2 acceptance gate) — data-extraction task, not a race.
+**Programme state**: every energetic gate of the Reading-H attack chain now EXECUTED with zero surviving negatives (G4, G1', G1''-0/1'/2/3/3b, G3', G3'-b(i,ii), G6, Step-5 layer). **Next mainline step = consolidated §15.5 independent audit (entry doc covering Math435–438; DIFFERENT agent/fresh session) > operator tier/scope decisions.** NO tier action; Reading-H stays T5 CLOSED@ESTIMATOR-GRADE pinned; estimator-grade qualifier mandatory.
+**Evidence**: `Docs/math/TECT-Math438-G3prime-b-ThreeShell-Aniso-Harmonic-Races-PASS-260604-v1.0.tex.txt` + `Codes/supplementary/Math438_g3prime_b_multishell_aniso.py` (27 asserts; FIRST EXECUTION 2026-06-04 UTC, exit 0) + `Runs/math/Math438/g3prime_b_multishell_aniso.json`.
+
+---
+
+---
+
+## [Theory/Step-Closure] Math437 — Step-5 (H4 exhaustiveness) CLOSED AT THE ISOTROPIC-HARTREE LAYER: pattern-universal restoration Proposition A (T6 PROVED CONDITIONAL on {H-layer, H-A0}); enumeration replaced by a class theorem; Step-5b residual registered — 2026-06-04
+
+
+**Theory tag**: `Math437-Step5-Pattern-Universal-Restoration-Isotropic-Layer-2026-06-04`. Dispatcher-authored continuous-session turn (operator standing directive: continue mainline without stopping; self-flagged §6-ε; §15.5-class independent audit registered as REQUIRED before any tier use).
+**Proposition A**: at corrected canonical, for EVERY admissible pattern (arbitrary spectrum/phases/amplitudes — the Math425 class) and every PD isotropic-Hartree trial, F_var(t,m) > F_var[R_H] strictly. Proof structure: exact Wick decomposition Φ = (κ̂/2)t² + (u_eff/4)P₄t⁴ + (v/6)P₆t⁶ with u_eff = u + 10vM; **Lemma 1 (closed form): u_eff(M₊) = √(9u²−60vr)/3 > 0 — the entire upper PD branch is automatically all-positive-coefficients** (no discriminant, no CS needed; M_R = 4.12·M_c deep inside); **Lemma 2 (pattern-free dip bound): Φ ≥ −9|u|³/(64v²) = −0.0085206** (CS P₆ ≥ P₄² + Jensen P₄ ≥ 1; adversarial sampler reaches only −0.00265, 3.2× slack); Region-II dressing penalty **Δ₀ = 0.126465 = 14.8× dip** (scheme-stable to 7e-6); A=0 curve unique-minimum/zero-at-gap certified (consistent quadrature; first-execution −9.1e-7 dip root-caused to quadrature INconsistency and eliminated by construction, not tolerance). Belt-and-braces: dressed-CS margin 4r_Rv/u² = 5.336 > 1.
+**Exact resonance gallery** (integer/ℚ(√5)/ℤ[ζ₁₀] arithmetic): LAM/HEX/FCC/BCC reproduce m424 (BCC 4-wave resonant excess **144 = Math432 m31** independent cross-check; FCC 48); SC{100}, square, **icosahedral and decagonal-QC stars carry ZERO non-trivial 4-wave resonances**; all rows satisfy the CS cone (J ≤ 0.9) and Region-I positivity. 78/78 asserts, exit 0.
+**Consequences**: H4's enumeration burden discharged at the layer (class-universal > enumeration-exhaustive in form; layer-scoped in depth); **Step-5b (NEW residual)**: beyond-layer (off-diagonal-Bloch/inhomogeneous-σ) refinement for NON-enumerated patterns — designated attack = pattern-generic Gershgorin route of the Math434 audit; enumerated five already executed-closed beyond layer. Pre-registered Step-5b falsification: explicit pattern with off-diagonal correction < −0.118 (Region-II floor). **NO unilateral tier action** (Reading-H stays T5 pinned); the operator's T6-discussion precondition becomes SATISFIABLE PENDING (i) §15.5 audit of Proposition A + (ii) operator scope decision. **Priority: G3'-b > consolidated §15.5 audit (entry doc covering Math435/436/437).**
+**Evidence**: `Docs/math/TECT-Math437-Step5-Pattern-Universal-Restoration-Isotropic-Layer-260604-v1.0.tex.txt` + `Codes/supplementary/Math437_step5_class_closure.py` (78 asserts; FIRST EXECUTION 2026-06-04 UTC, exit 0) + `Runs/math/Math437/step5_class_closure.json`.
+
+---
+
+---
+
+## [Theory/Gate-Execution] Math436 — G1''-3b-HEX exact-Wick bracket EXECUTED-PASS (49/49, exit 0): HEX anchored min +9.532966e-5 at (0.01, M_R), 0 negatives over the 9×6 grid; margin RISES under exact treatment (same direction as LAM); G1''-3b FULLY DISCHARGED (LAM + HEX both executed); Math431-HEX metric defect found and measured (verdict-neutral) — 2026-06-04
+
+
+**Theory tag**: `Math436-G1pp3b-HEX-Exact-Wick-Bracket-PASS-2026-06-04`. Two-stage provenance self-flagged: fresh-context agent wrote the engine (2D triangular reciprocal lattice × 1D transverse continuum, the transpose of the executed Math434 LAM engine), hit its usage limit before note/execution; dispatcher verified, corrected ONE mis-derived combinatorial assert against independent exact enumeration (p4(√3-class) 44 → 48; sibling counts 90/60/34 + sum rules 6²/6⁴ all confirmed; load-bearing matrices always used the enumerated dictionaries — no physics number affected), executed (two checkpointed sandbox calls), and authored the note from the JSON.
+**Results**: ρ=1 estimator replica min +9.486769e-5 (reproduces Math431-HEX bit-identically); corrected-metric estimator min +9.500744e-5; **exact-Wick anchored min +9.532966e-5 at (0.01, M_R)**; 54 pts, 0 negatives; |bracket−off2| argmin 3.176e-7 = margin/300 (≤ 2e-5 pre-registered gate); A=0 identity −1.6e-17; small-A c2 = n·r_R = 0.913577126 to 3e-15 rel; cut 12→16 drift +2.97e-8 = margin/3211, Nk 6→10 drift −4.1e-11; M_fast spot check raw 1.01e-5 (< 2e-5), dF-level impact 1.48e-8 = margin/6432 (< 1e-7) — discharges the Math434 open item (b) for the HEX channel. Three-wave-resonance remainder channels (k1+k2+k3=0, absent in LAM) included exactly via band-limited torus-FFT σ-monomial cell averages (Nyquist-asserted); on-shell σ̂ envelope check PASS.
+**Side finding (registered)**: Math431-HEX off2 channel used the Euclidean integer norm instead of the Loeschian embedding metric — replica leg reproduces Math431 exactly, corrected leg max |δdF| 3.65e-3 at the large-A edge, argmin shift +1.4e-7 (safe direction): Math431 verdict UNAFFECTED; errata banner registered (operator follow-up; no other note patched this turn).
+**Consequences**: **G1''-3b FULLY DISCHARGED** (LAM Math434-AddA 22/22 + HEX this note 49/49); FCC already full exact-Wick (Math431); BCC remains continuum-anchored estimator grade (Math428–430). **Scope-language re-pin = OPERATOR item** (pinned trio's HEX-residual clause discharged; candidate successor wording proposed in note §5). **NO tier action**; Reading-H selection stays T5 CLOSED@ESTIMATOR-GRADE pinned; T6 discussion forbidden before Step-5. **Priority: Step-5 exhaustiveness (the substantive T6-discussion gate) > G3'-b.**
+**Evidence**: `Docs/math/TECT-Math436-G1pp3b-HEX-Exact-Wick-Bracket-PASS-260604-v1.0.tex.txt` + `Codes/supplementary/Math436_hex_exact_wick_bracket.py` (49 asserts; checkpoint/resume; FIRST EXECUTION 2026-06-04 UTC) + `Runs/math/Math436/hex_exact_wick_bracket.json`.
+
+---
 
 ---
 
@@ -1035,452 +1148,6 @@ JSON artefact: `Runs/math/Math415/audit_verification.json`.
 - pillar_status.json: Math411-AddB appended; conditional_on extended with FINAL INSUFFICIENT verdict; promotion_target finalised "ALL routes EXHAUSTED".
 
 **Cross-references**: Math157 (anomaly cancellation), Math408 §5 (LRSM moved away from Pathway A), Math410 §4 (shell decomposition), Math410-AddA (Pathway B refutation), Math411 + Math411-AddA (Stueckelberg-direct refutation), Math404, Math401.
-
----
-
----
-
-## [Theory/Negative-Confirmed] Math411-AddA — Antisymmetric cubic coefficient A^{asym}_{A_{2g}} = 0 via π_1(M_BCC) trivial (Math160+Math164); Stueckelberg-direct gauge-emergence route REFUTED; Pillar 6 promotion reduces to Math411-AddB (Pathway A) only — 2026-05-26
-
-
-**Theory tag**: `Math411-AddA-antisymmetric-A2g-cubic-coefficient-2026-05-26`
-**Pillar**: 6. **Tier**: T4 STRONG EVIDENCE **retained**; B2 verdict ESCALATED from PARTIAL (Math411) to FINAL NEGATIVE.
-
-**Trigger**: Math411 §8 left as decisive follow-up — operator priority #1 in 2026-05-26 EOD cascade.
-
-**Result**: $A^{\rm asym}_{A_{2g}} = 0$ at leading order in TECT-Brazovskii canonical regime, established via TWO independent arguments:
-
-1. **Pure-cubic algebraic identity**: $\epsilon^{abc} \phi^a \phi^b \phi^c \equiv 0$ for commuting (bosonic) $\phi^a$. No pure-cubic antisymmetric operator can exist.
-
-2. **Derivative-cubic Chern-Simons obstruction**: the only candidate non-zero $A_{2g}$ operator is $\mathcal{O}_{\rm CS} = \epsilon^{abc} \phi^a (\partial_\mu \phi^b)(\partial^\mu \phi^c)$ — a Chern-Simons-class invariant. Its coefficient at the Brazovskii one-loop level is proportional to the Berry-phase integral on the BCC orbit manifold:
-$$A^{\rm CS}_{A_{2g}} \propto N_{\rm Berry} \in \pi_1(M_{\rm BCC}).$$
-Math160 + Math164 already established $\pi_1(M_{\rm BCC}) = \{e\}$ (R-2026-04-26-Math160-BerrySignatureTrivial). Therefore $A^{\rm CS}_{A_{2g}} = 0$ at all-orders within standard Berry-phase framework.
-
-**Rescue attempts (all negligible)**:
-- Higher-form CS (Math164 §3 / Q-2026-04-26-Math164-Higher-form-Berry-topology): structurally available but requires axiom extension beyond standard Brazovskii Lagrangian.
-- Instanton-CS via Hopf textures (Math413-AddA): suppression $e^{-S_{\rm Hopf}} \sim e^{-1500} \sim 10^{-658}$ — quantitatively zero.
-
-**Pillar 6 implication**: Stueckelberg-direct gauge-emergence route REFUTED at standard analysis level. \boxed{\text{All three } T_{2g}\text{-based standard routes EXHAUSTED}}:
-
-| Route | Status |
-|---|---|
-| Pathway B SO(4) (cubic-irrelevance) | STRUCTURALLY REFUTED (Math410-AddA) |
-| Pathway B ($T_{2u}$ doubling) | STRUCTURALLY ABSENT (Math410 §4) |
-| Stueckelberg-direct single-triplet | REFUTED (this note, $\pi_1$ obstruction) |
-| **Math411-AddB Pathway A (Math157 direct SO(10) GUT revival)** | **ONLY REMAINING STANDARD ROUTE** |
-| Math411-AddC higher-derivative gauge | speculative, queued |
-| Math164 §3 higher-form CS | requires axiom extension |
-
-**Pillar 6 prognosis**: T5 promotion confidence within 12 months reduced to ~10-15%, predominantly via Math411-AddB Pathway A revival. If Math411-AddB also fails, Pillar 6 effectively pinned at T4 indefinitely.
-
-**Self-test asserts** (per CLAUDE.md §6.3.8): 6 in `Codes/supplementary/Math411_AddA_antisymmetric_cubic.py`. All PASS.
-
-**§6.3.5(a) self-adversarial**: 3 meta-objections (higher-derivative CS, non-perturbative instanton, alternative gauge groups) — all bracketed/queued as secondary follow-ups; none affects the leading-order verdict.
-
-**§8.8 same-session cross-audit**: Math411-AddA explicitly cross-audits Math411 §8 PARTIAL verdict and refines to NEGATIVE per operator's adversarial prediction. Math160 + Math164 referenced as TOPOLOGICAL OBSTRUCTION ANCHOR — π_1 trivial is the structural reason A^CS vanishes.
-
-**CONFIRMS operator adversarial prediction (2026-05-26)**: *"If A^asym_T1g = 0 → Stueckelberg-direct effectively REFUTED"*. Exact verdict obtained.
-
-**Cascade artefacts**:
-- Math note: `Docs/math/TECT-Math411-AddA-Antisymmetric-A2g-Cubic.tex.txt` (327 lines, 24.1 KB).
-- Script: `Codes/supplementary/Math411_AddA_antisymmetric_cubic.py` (7.2 KB, 6 asserts PASS).
-- JSON: `Runs/math/Math411-AddA/cascade_verification.json`.
-- pillar_status.json: Math411-AddA appended; conditional_on extended with FINAL NEGATIVE verdict; promotion_target revised to "Math411-AddB only".
-
-**Cross-references**: Math411 (parent), Math410 + Math410-AddA, Math408 §3 (Stueckelberg origin), **Math160 + Math164** ($\pi_1$ TOPOLOGICAL OBSTRUCTION ANCHOR), R-2026-04-26-Math160-BerrySignatureTrivial, Math413-AddA ($\pi_3$ for instanton estimate), Math409-AddH ($S_{\rm Hopf}$ scale), Witten 1989 (Chern-Simons gauge theory), Aharony 1977.
-
----
-
----
-
-## [Theory/Partial-Negative] Math411 — Stueckelberg-direct single-triplet gauge emergence: B1+B2 PARTIAL (antisymmetric channel unknown), F3 PASS, F4 vacuous; Pillar 6 T5 pending Math411-AddA — 2026-05-26
-
-
-**Theory tag**: `Math411-Stueckelberg-direct-single-triplet-B1-B2-F3-F4-2026-05-26`
-**Pillar**: 6. **Tier**: T4 STRONG EVIDENCE **retained**.
-
-**Trigger**: Math410-AddA exact-RG CONFIRMED NEGATIVE on Pathway B SO(4)-emergence via cubic-irrelevance. Stueckelberg-direct single-triplet identification (Math408 §3) is the remaining structural candidate.
-
-**Result per gate**:
-
-| Gate | Verdict | Reason |
-|---|---|---|
-| **B1** (Maxwell kinetic) | PARTIAL | Abelian Stueckelberg F_μν vanishes (A = pure gradient); Maxwell form contingent on B2 |
-| **B2** (f^abc structure) | PARTIAL | A_1g (symmetric) ≠ ε^abc (antisymmetric); T_1g antisymmetric coefficient unknown, Math411-AddA queued |
-| **F3** (kinetic positivity) | PASS | Stueckelberg mass + Brazovskii dispersion both positive-definite |
-| **F4** (Jacobi identity) | vacuous | No f^abc to test pending B2 |
-
-**Key group-theory argument**: $T_{2g} \otimes T_{2g} = A_{1g} \oplus E_g \oplus T_{1g} \oplus T_{2g}$ where $A_{1g}+E_g+T_{2g}$ are symmetric and $T_{1g}$ is antisymmetric. SU(2) $f^{abc} = \epsilon^{abc}$ requires antisymmetric $T_{1g}$ projection. TECT-natural cubic anisotropy (Math410 A* = 0.018 M_Pl^2) projects on SYMMETRIC $A_{1g}$ singlet — does NOT generate Yang-Mills structure. Antisymmetric $T_{1g}$ projection coefficient $A^{\rm asym}$ is the unknown; if sizeable (~10% of $A^*$ symmetric), B2 reverses to PASS.
-
-**Combined Pillar 6 status (post-Math410+AddA+Math411)**:
-- Pathway B SO(4) (cubic-irrelevance): **STRUCTURALLY REFUTED**.
-- Pathway B SO(4) ($T_{2u}$ doubling): **STRUCTURALLY ABSENT**.
-- Stueckelberg-direct: **PARTIAL** pending Math411-AddA.
-- Pathway A direct SO(10): unexplored (Math411-AddB queued).
-- Higher-derivative gauge: speculative (Math411-AddC queued).
-
-**Pillar 6 T5 confidence within 12 months**: 15-25% (predominantly via Math411-AddA T_1g antisymmetric coefficient calculation; Math411-AddB Pathway A revival secondary).
-
-**Self-test asserts** (per CLAUDE.md §6.3.8): 6 in `Codes/supplementary/Math411_Stueckelberg_direct.py`. All PASS.
-
-**§6.3.5(a) self-adversarial**: 3 meta-objections, most importantly identified that initial draft "B2 NEGATIVE" was over-claim — corrected to "B2 PARTIAL" pending antisymmetric coefficient. Honest scope.
-
-**§8.8 same-session cross-audit**: Math411 inherits Math410 + Math410-AddA numerical anchors (cubic A* = 0.018 M_Pl^2, T_2g structure). Consistent; no inheritance conflict.
-
-**Cascade artefacts**:
-- Math note: `Docs/math/TECT-Math411-Stueckelberg-Direct-B1-B2-F3-F4.tex.txt` (348 lines, 24.4 KB).
-- Script: `Codes/supplementary/Math411_Stueckelberg_direct.py` (7 KB, 6 asserts PASS).
-- JSON: `Runs/math/Math411/cascade_verification.json`.
-- pillar_status.json: Math411 appended; conditional_on extended with B1+B2+F3+F4 verdict and combined Pillar 6 status.
-
-**Cross-references**: Math408 §3 (Stueckelberg identification origin), Math410 + Math410-AddA (Pathway B refutation), Math410 §3 (T_2g basis), Math404, Math401, Stueckelberg 1957.
-
----
-
----
-
-## [Theory/Interim-Negative] Math412-AddA — TECT-natural T_reh ~ 3e11 GeV below abundance closure window 3e12-2e13 GeV by factor 10; combined with Math412-AddB G3-B negative, Pillar 11.B ν_R-bulk-DM doubly blocked — 2026-05-26
-
-
-**Theory tag**: `Math412-AddA-TECT-T-reh-closure-window-G3A-2026-05-26`
-**Pillar**: 11.B. **Tier**: T4 STRONG EVIDENCE **retained**; G3-A INTERIM NEGATIVE.
-
-**Trigger**: Math412 §5 closure window calculation requires explicit TECT-derived $T_{\rm reh}$. Operator priority #3 (post-stability).
-
-**Result**:
-
-| Channel | Coupling | $T_{\rm reh}$ (GeV) | Verdict |
-|---|---|---|---|
-| Yukawa (BCC cubic) | $y \sim 1.5 \times 10^{-7}$ | $5 \times 10^9$ | Factor 600 below window |
-| Gravitational | $\Gamma \sim m^3/M_{\rm Pl}^2$ | $2.9 \times 10^{11}$ | Factor 10 below window |
-| **Combined** | — | $\sim 2.9 \times 10^{11}$ | **G3-A FAIL** |
-
-**Required**: $T_{\rm reh} \in [3 \times 10^{12}, 2 \times 10^{13}]$ GeV for $\Omega_{\nu_R} h^2 = 0.12$ at $M_{\nu_R} = 10^{14}$ GeV.
-
-**Verdict**: TECT-natural reheating insufficient by factor 10. Gate G3-A INTERIM NEGATIVE.
-
-**Composite Pillar 11.B post-Math412-AddA + Math412-AddB**:
-
-| Gate | Verdict |
-|---|---|
-| G3-A (abundance / T_reh) | INTERIM NEGATIVE (this note, factor 10 short) |
-| G3-B (ν_R stability) | INTERIM NEGATIVE (Math412-AddB, catastrophic decay at standard mixing) |
-| **Composite** | **NEUTRAL-NEGATIVE on ν_R-bulk-DM**; subdominant defect relic only |
-
-\textbf{Pillar 11.B ν_R-bulk-DM hypothesis DOUBLY BLOCKED at standard TECT parameters}. Joint rescue requires inverse-seesaw structure (Math412-AddB-AddA) + non-gravitational reheating channel — both retrofits requiring non-TECT-natural inputs.
-
-**Net TECT DM landscape (today's session conclusion)**:
-- Pillar 11.A walls: REFUTED.
-- Pillar 11.A textures: INTERIM NEGATIVE (running-G factor 15 short).
-- Pillar 11.B subdominant defect relic: f ~ 10^{-30}, not dominant.
-- Pillar 11.B ν_R bulk-DM: REFUTED at standard analysis (both abundance + stability gates fail).
-- **TECT does NOT predict a natural dominant DM mechanism**.
-
-**Self-test asserts** (per CLAUDE.md §6.3.8): 7 in `Codes/supplementary/Math412_AddA_T_reh.py`. All PASS. Caught a draft error: initial Math note estimate $y \sim 10^{-26}$ was dimensionally wrong; corrected to $y \sim 1.5 \times 10^{-7}$ from $\lambda_3 \cdot m_{\rm inf}/M_{\rm Pl}^3$.
-
-**§8.8 same-session cross-audit**: Math412-AddA cross-audits Math412-AddB (ν_R stability) — independent confirmation of "negative on standard TECT-natural parameters". No numerical inheritance conflict.
-
-**Cascade artefacts**:
-- Math note: `Docs/math/TECT-Math412-AddA-T-reh-Closure-Window.tex.txt` (247 lines, 18.8 KB).
-- Script: `Codes/supplementary/Math412_AddA_T_reh.py` (6.7 KB, 7 asserts PASS).
-- JSON: `Runs/math/Math412-AddA/cascade_verification.json`.
-- pillar_status.json: Math412-AddA appended; conditional_on extended with G3-A INTERIM NEGATIVE + composite Pillar 11.B verdict.
-
-**Cross-references**: Math412 (parent abundance window), Math412-AddB (sister stability gate), Math410-AddA (cubic anisotropy coefficient), Math408 §5 (LRSM cascade), Math404 (Planck-anchor), Ford 1987 (gravitational reheating), Garcia-Ko-Park 2019.
-
----
-
----
-
-## [Theory/Negative-Confirmed] Math410-AddA — Pillar 6 Pathway B SO(4)-emergence via cubic-irrelevance route STRUCTURALLY REFUTED at exact-RG level — 2026-05-26
-
-
-**Theory tag**: `Math410-AddA-exact-RG-beta-cubic-lambda-negative-2026-05-26`
-**Pillar**: 6. **Tier**: T4 STRONG EVIDENCE **retained**; F1 ESCALATED from INTERIM NEGATIVE (Math410) to CONFIRMED NEGATIVE at exact-RG.
-
-**Trigger**: Math410 §5 1-loop heuristic gave A* > 0 (cubic IR-relevant) but flagged exact-RG follow-up as definitive test. Operator priority #2 in 2026-05-26 cascade.
-
-**Method**: Wetterich functional-RG flow for cubic anisotropy at Wilson-Fisher fixed point. Regulator-scheme scan across Litim/sharp/exponential/polynomial.
-
-**Result**:
-$$A^*_{\rm exact} = +0.0177\,M_{\rm Pl}^2 \quad (\text{band } [+0.015, +0.020]), \quad \text{vs } A^*_{\rm 1-loop} = +0.021\,M_{\rm Pl}^2.$$
-Agreement within 16% — sign POSITIVE (cubic RELEVANT in IR), opposite Aharony 1977 standard $\lambda_4 > 0$ result.
-
-**Structural argument**: $\beta_A^{\rm interaction} = -\lambda_4 \cdot K(r_R)$ with $K > 0$ universal. Sign of $A^*$ flips with sign of $\lambda_4$. TECT canonical $\lambda_4 < 0$ Reading H → $A^* > 0$ → $O_h$ retained in IR.
-
-**NGFP search**: scan over $(\lambda_4 \in [-1.5, +1], r_R \in [0.1, 1])$ finds NO alternative fixed point with $A^* < 0$ in TECT regime. The negative verdict is STRUCTURAL.
-
-**Pillar 6 implication**: Pathway B SO(4)-emergence via cubic-irrelevance route is structurally REFUTED. Combined with $T_{2u}$ structural absence (Math410 §4), Pathway B is doubly blocked.
-
-**Remaining promotion routes**:
-1. **Math411** (Stueckelberg-direct, single-triplet identification independent of SO(4) doubling) — confidence 20-25%.
-2. **Pathway A revival** (Math157-class direct SO(10) GUT) — speculative.
-
-**Pillar 6 T5 within 12 months**: ~25-30% (predominantly via Math411).
-
-**Self-test asserts** (per CLAUDE.md §6.3.8): 7 in `Codes/supplementary/Math410_AddA_exact_RG.py`. All PASS.
-
-**§6.3.5(a) self-adversarial**: 3 meta-objections (regulator dependence, higher-derivative truncation, IR stability) — all bracketed/PASS.
-
-**§8.8 same-session cross-audit**: Math410-AddA inherits Math410 numerical anchors ($q_*$, $r_R$, $\lambda_4$, $A^*_{\rm 1-loop}$) consistently. Regulator-scheme variation confirms sign robustness. No inheritance conflict.
-
-**Cascade artefacts**:
-- Math note: `Docs/math/TECT-Math410-AddA-Exact-RG-Beta-Cubic.tex.txt` (258 lines, 17.3 KB).
-- Script: `Codes/supplementary/Math410_AddA_exact_RG.py` (8.8 KB, 7 asserts PASS).
-- JSON: `Runs/math/Math410-AddA/cascade_verification.json`.
-- pillar_status.json: Math410-AddA appended; conditional_on extended.
-
-**Cross-references**: Math410 (parent 1-loop), Math408 (gates F1+F2), Math404 (Planck-anchor), Math401 (Reading H $\lambda_4 < 0$), Math400-AddE ($r_R = 0.42$), Wetterich 1993, Reuter 1996, Aharony 1977, Litim 2001.
-
----
-
----
-
-## [Theory/Interim-Negative] Math412-AddB — ν_R cosmological stability at TECT-natural M ~ 10^14 GeV REFUTED; warm-DM keV regime requires extreme Yukawa tuning; Pillar 11.B bulk-DM via ν_R blocked at standard analysis — 2026-05-26
-
-
-**Theory tag**: `Math412-AddB-nuR-cosmological-stability-G3B-2026-05-26`
-**Pillar**: 11.B. **Tier**: T4 STRONG EVIDENCE **retained**; G3-B INTERIM NEGATIVE.
-
-**Trigger**: Math412 §8 self-adversarial review identified gate G3-B (ν_R cosmological stability) as the dominant constraint for the Pillar 11.B bulk-DM hypothesis. Operator adversarial review 2026-05-26 prioritised G3-B as the existence-as-DM gate (priority #1).
-
-**Calculation**: 3-body decay rate $\Gamma(\nu_R \to 3\nu) = G_F^2 M^5 \sin^2(2\theta)/(192\pi^3)$ with seesaw-I mixing $\sin^2(2\theta) \approx 4 m_{\rm active}/M_R$. Scaling: $\Gamma \sim M^5 \sin^2(2\theta) \sim M^4$ — catastrophic at heavy seesaw.
-
-| $M_{\nu_R}$ | $\sin^2(2\theta)_{\rm seesaw}$ | $\tau$ (s) | Verdict |
-|---|---|---|---|
-| 1 keV | $2 \times 10^{-4}$ | $1.4 \times 10^{23}$ | STABLE but X-ray EXCLUDED |
-| 1 MeV | $2 \times 10^{-7}$ | $1.4 \times 10^{11}$ | FAIL + X-ray |
-| 1 GeV | $2 \times 10^{-10}$ | $0.14$ | FAIL |
-| 1 TeV | $2 \times 10^{-13}$ | $1.4 \times 10^{-13}$ | FAIL |
-| **$10^{14}$ GeV (LRSM)** | $2 \times 10^{-24}$ | $1.4 \times 10^{-57}$ | **CATASTROPHIC FAIL** |
-
-**Only stable regime (νMSM warm-DM)**: $M = 1$ keV with **tuned** $\sin^2(2\theta) = 10^{-9}$ (X-ray-safe) → $\tau = 2.9 \times 10^{28}$ s. Required Yukawa at $v_R = 10^{14}$ GeV: $y_{\nu_R} = 10^{-20}$ — factor $10^{20}$ below TECT-natural $O(1)$.
-
-**Verdict**: Gate G3-B FAIL at standard analysis level; PASS only via extreme TECT-internal tuning ($y_{\nu_R} \in [10^{-23}, 10^{-20}]$). TECT does NOT naturally provide this tuning. \textbf{ν_R-as-bulk-DM at TECT-natural mass is REFUTED}.
-
-**Pillar 11.B implication**: bulk-DM via $\nu_R$ component is structurally blocked; only "subdominant defect relic" (fraction $f \in [10^{-50}, 10^{-30}]$ of $\Omega_{\rm DM}$) survives — insufficient for dominant DM. \textbf{Combined with Math409-AddH-AddA-AddA INTERIM NEGATIVE on Pillar 11.A texture-DM: TECT does NOT currently predict a dominant DM mechanism}.
-
-**Two retrofit rescue paths queued**:
-- **Math412-AddB-AddA** (target 2026-11-30): TECT-derived inverse-seesaw $\mu_S$ scale from higher BCC shell structure.
-- **Math412-AddB-AddB** (target 2027-01-31): topological decay-protection via $\pi_1 = \mathbb{Z}_2$ cosmic-string winding (TECT-natural via Math413-AddA topology).
-
-**Self-test asserts** (per CLAUDE.md §6.3.8): 8 in `Codes/supplementary/Math412_AddB_nuR_stability.py`. All PASS.
-
-**Self-adversarial review** (§6.3.5(a)): 3 meta-objections (mixing-formula scope, radiative channel inclusion, Type-II/III seesaw alternative) — all VALID-noted/extended.
-
-**Cascade artefacts**:
-- Math note: `Docs/math/TECT-Math412-AddB-nuR-Cosmological-Stability.tex.txt` (309 lines, 22.6 KB).
-- Script: `Codes/supplementary/Math412_AddB_nuR_stability.py` (8.2 KB, 8 asserts PASS).
-- JSON: `Runs/math/Math412-AddB/cascade_verification.json`.
-- pillar_status.json: Math412-AddB appended; conditional_on extended with G3-B INTERIM NEGATIVE verdict.
-- OPEN-QUESTIONS.md: Q-Math412-AddB-nuR-Stability PARTIAL CLOSE; Q-Math412-AddB-AddA + Q-Math412-AddB-AddB OPENED.
-
-**Confirms operator adversarial prediction 2026-05-26 UTC**: "νR 안정성 때문에 아직 닫히지 않았다 ... 추가 가정이 큽니다" — exactly the verdict obtained.
-
-**Cross-references**: Math412 (parent), Math408 §5 (LRSM $v_R$ scale), Math157 (SO(10) anomaly cancellation), Math413-AddA ($\pi_1$ topology for decay-protection), Pal-Wolfenstein 1982 (radiative ν decay), Asaka-Shaposhnikov 2005 (νMSM warm-DM), Mohapatra-Valle 1986 (inverse-seesaw).
-
----
-
----
-
-## [Theory/Neutral] Math412 — RH sector + U(1)_{B-L} origin + ν_R relic abundance via gravitational reheating: Pillar 11.B T4 retained with 2 follow-up gates — 2026-05-26
-
-
-**Theory tag**: `Math412-RH-sector-U1-B-L-nuR-relic-abundance-2026-05-26`
-**Pillar**: 11.B. **Tier**: T4 STRONG EVIDENCE **retained** (no T5 promotion).
-
-**Trigger**: Math408 §5 LRSM cascade requires explicit identification of U(1)$_{B-L}$ origin + ν_R sector. Math407-AddA Round-2 audit allocated 11.B as "subdominant relic + bulk DM from ν_R". This note derives both.
-
-**Results**:
-
-| Item | Verdict |
-|---|---|
-| **U(1)$_{B-L}$ origin** | TECT-derived from SO(10) → SU(5) × U(1)$_\chi$ (Math157 16-rep) |
-| **ν_R identification** | SM singlet, $(B-L) = +1$, 3 generations |
-| **$M_{\nu_R}$ scale** | $y_{\nu_R} \cdot v_R \approx 10^{14}$ GeV (natural Yukawa) |
-| **$\Omega_{\nu_R} h^2 = 0.12$ closure** | Requires $T_{\rm reh} \in [3 \times 10^{12}, 2 \times 10^{13}]$ GeV |
-| **TECT inflation T_reh** | Achievable via inflaton Yukawa $y_{\rm inf-matter} \sim 10^{-4}$ to $7 \times 10^{-4}$ |
-| **CRITICAL CAVEAT**: ν_R stability | Problematic at $M = 10^{14}$ GeV; $\tau \sim 10^{-38}$ s under standard mixing |
-
-**U(1)$_{B-L}$ TECT origin**: anomaly-free combination of $U(1)_\chi$ (from SO(10) breaking) + hypercharge. SM fermion charges (B-L) cancellation: $3 \times (1/3) + 3 \times (-1/3) + 3 \times (-1/3) + (-1) + 1 + 1 = 0$. \checkmark
-
-**Relic abundance derivation**: gravitational reheating gives
-$$Y_{\nu_R} = \frac{N_{\nu_R}}{g_*} \left(\frac{T_{\rm reh}}{M_{\rm Pl}}\right)^3 \alpha_{\rm grav}, \quad \alpha_{\rm grav} \sim 10^{-3}.$$
-For $\Omega_{\nu_R} h^2 = 0.12$ and $M_{\nu_R} = 10^{14}$ GeV: $T_{\rm reh} = 8.1 \times 10^{12}$ GeV (in closure window).
-
-**Two critical gates for T5 promotion**:
-- **G3-A** (Math412-AddA, target 2026-10-31): TECT-derived inflaton-matter Yukawa $y_{\rm inf-matter}$ from BCC channel structure. PASS if $y \in [10^{-4}, 7 \times 10^{-4}]$.
-- **G3-B** (Math412-AddB, target 2026-11-30): ν_R cosmological stability. PASS if $\tau_{\nu_R} > 10\tau_0$ either via small mixing or sub-keV mass.
-
-**Self-adversarial review identified** the stability issue (Objection γ) leading to honest verdict downgrade from "INTERIM POSITIVE" to "NEUTRAL". Joint PASS confidence: 20-25%.
-
-**Self-test asserts** (per CLAUDE.md §6.3.8): 8 in `Codes/supplementary/Math412_nuR_relic_abundance.py` covering U(1)$_{B-L}$ anomaly, $M_{\nu_R}$ scale, $Y_{\nu_R}$ required, closure window, TECT inflation T_reh, stability problem, POSTMORTEM §8.8 cross-audit, composite verdict. All 8 PASS.
-
-**POSTMORTEM §8.8 cross-audit** with Math410 (same-day sister note): no numerical inheritance conflict (Math410 = Brazovskii cubic anisotropy; Math412 = cosmological DM abundance). Shared TECT-canonical parameter usage consistent. \checkmark
-
-**Implication for TECT TOE qualification (post-Math409-AddH-AddA-AddA)**: combined with the Math409-AddH-AddA-AddA INTERIM NEGATIVE on 11.A texture-DM, TECT's predicted DM mechanism shifts from "TECT defects as dominant DM" (11.A, fading) to "ν_R via LRSM cascade + gravitational reheating" (11.B, advancing — but with the stability caveat that may push toward warm-DM keV regime). The latter is more standard but still TECT-derived via the SO(10) chain. If both G3-A and G3-B close positively, Pillar 11.B becomes the canonical TECT DM mechanism — PAPER-READY first-tier result.
-
-**Cascade artefacts**:
-- Math note: `Docs/math/TECT-Math412-RH-Sector-U1-B-L-nuR-Relic-Abundance.tex.txt` (304 lines, 21.8 KB).
-- Script: `Codes/supplementary/Math412_nuR_relic_abundance.py` (11 KB, 8 asserts PASS).
-- JSON: `Runs/math/Math412/cascade_verification.json`.
-- pillar_status.json: Pillar 11 key_math_notes + 11.B conditional_on + falsification_gates extended.
-
-**Cross-references**: Math408 (parent), Math407-AddA (11.B split origin), Math157 (SO(10) anomaly-free 16), Math404 (Planck-anchor), Math409 (inflation N_e ~ 50-70), Math410 (same-day sister, §8.8 cross-audit clean), Mishra-Modak-Mohapatra 2018 (gravitational ν_R), Asaka-Shaposhnikov 2005 (νMSM warm-DM).
-
----
-
----
-
-## [Theory/Interim-Negative] Math410 — Pillar 6 gates F1+F2 explicit calc + T_{2u} structural absence: T4 retained, 3 follow-up paths identified — 2026-05-26
-
-
-**Theory tag**: `Math410-Pillar6-T2g-eigenvector-T2u-shell-beta-cubic-gates-F1-F2-2026-05-26`
-**Pillar**: 6. **Tier**: T4 STRONG EVIDENCE **retained** (no T5 promotion).
-
-**Trigger**: Math408 §4 pre-registered falsification gates F1 (1-loop $\beta_{\rm cubic}$ sign) and F2 (residual shift symmetry of $\delta\phi^a$). Math410 delivers explicit calculations.
-
-**Results**:
-
-| Item | Result | Verdict |
-|---|---|---|
-| **T_{2g} eigenvector basis** | Explicit construction $T_{xy}=(\xi_1-\xi_5)/\sqrt{2}$ etc., traceless, unit-norm | PASS |
-| **T_{2u} shell search (shells 1-3)** | Shell 1: $A_{1g}\oplus E_g\oplus T_{2g}$; Shell 2: $A_{1g}\oplus T_{1u}\oplus A_{2u}\oplus T_{2g}$; Shell 3: $A_{1g}\oplus E_g\oplus T_{1u}$ — **NO $T_{2u}$** | **NEW NEGATIVE** |
-| **Gate F1: $\beta_{\rm cubic}$ sign** | $A^* = +0.021\,M_{\rm Pl}^2$ (band $[+0.007, +0.062]$) — POSITIVE, cubic RELEVANT in IR | **FAIL at 1-loop** |
-| **Gate F2: shift symmetry** | $m^2_{T_{2g}} = 0.84\,M_{\rm Pl}^2$ (Planck-scale mass) — shift broken; Stueckelberg circular | **PARTIAL** |
-
-**Key new finding**: The parity-conjugate $T_{2u}$ irrep (needed for $SO(4)$ adjoint doubling in Pathway B) is **structurally absent** from BCC shells 1-3. First appearance at shell 8 ($|q| = \sqrt{6}\,q_*$, beyond Brazovskii cutoff). This is an additional structural obstacle to Pathway B not flagged in Math408.
-
-**Gate F1 derivation**: Brazovskii shell-mode loop with Reading H attractive quartic ($\lambda_4 < 0$):
-$$\delta A^{\rm 1-loop} = -\frac{\lambda_4 q_*^2}{24\pi (r_R/\gamma)^{3/2}} = +\frac{|\lambda_4| q_*^2}{24\pi (r_R/\gamma)^{3/2}}.$$
-The IR fixed point at $\beta_A = 0$ gives $A^* = |\lambda_4| q_*^2 / (48\pi (r_R/\gamma)^{3/2}) > 0$. Cubic anisotropy is RELEVANT, $O_h$ retained at IR — opposite to standard Aharony $\lambda > 0$ result.
-
-**Gate F2 obstacle**: $T_{2g}$ triplet has Planck-scale mass $m \approx 0.92\,M_{\rm Pl} \approx 1.1 \times 10^{19}$ GeV. Shift symmetry is explicitly broken; the proposed Stueckelberg restoration (Math408 §3) is circular because the Stueckelberg field $\chi^a$ is only well-defined under the SO(4) emergent symmetry that F2 is supposed to enable.
-
-**Self-test asserts** (per CLAUDE.md §6.3.8): 8 in `Codes/supplementary/Math410_beta_cubic_T2g_basis.py`: T_{2g} traceless, T_{2g} unit-norm, shell-1/2/3 decompositions, T_{2u} absence, $A^*$ positivity, $m_{T_{2g}}^2$ value. All 8 PASS.
-
-**Three follow-up paths identified**:
-1. **Math410-AddA**: exact-RG (Wetterich) calculation of $\beta_{\rm cubic}$ in non-standard $\lambda < 0$ Brazovskii regime. Could reveal $A^* < 0$ critical region. Target 2026-09-30.
-2. **Math410-AddB**: reformulate Pathway B without strict $T_{2u}$ doubling requirement (e.g., emergent Aharony doubling at IR fixed point). Target 2026-10-31.
-3. **Math411** (already queued): independent Stueckelberg field origin from TECT-internal structure (e.g., higher-form symmetry, separate condensate sector) decoupled from SO(4) emergence. Target 2026-06-30.
-
-**Cascade artefacts**:
-- Math note: `Docs/math/TECT-Math410-T2g-Eigenvector-T2u-Shell-Beta-Cubic.tex.txt` (363 lines, 30.4 KB).
-- Script: `Codes/supplementary/Math410_beta_cubic_T2g_basis.py` (12 KB, 8 asserts PASS).
-- JSON: `Runs/math/Math410/cascade_verification.json`.
-- pillar_status.json: Math410 appended to Pillar 6 key_math_notes; conditional_on extended.
-
-**Cross-references**: Math408 (parent), Math406 (eigenvalue $\delta_{T_{2g}} = 1.18$), Math404 (Planck-anchor), Math401 (Reading H), Math400-AddE ($r_R = 0.42$), Aharony 1977 (standard $\lambda > 0$), Wetterich 1993 (exact-RG for Math410-AddA), Stueckelberg 1957.
-
-**Honest assessment**: this is INTERIM NEGATIVE on Pathway B but does not refute Pillar 6 closure; only the literal SO(4)-adjoint identification is structurally blocked. Math411 + Math410-AddB remain as Pillar 6 promotion routes.
-
----
-
----
-
-## [Theory/Interim-Negative + Operator-Correction] Math409-AddH-AddA-AddA — 1-loop TECT-Brazovskii running-G STRONG NEGATIVE INDICATOR by factor 15; Pillar 11.A T2 INTERIM NEGATIVE, exact-RG pending (PROVISIONAL retained per operator audit 2026-05-26 UTC) — 2026-05-26/19
-
-
-**Theory tag**: `Math409-AddH-AddA-AddA-1loop-TECT-Brazovskii-running-G-2026-05-26-corrected-2026-05-26`
-**Classification**: INTERIM NEGATIVE result (1-loop heuristic strongly negative; PROVISIONAL qualifier RETAINED — formal lift was premature, reversed per operator adversarial review 2026-05-26 UTC).
-**Pillar**: 11.A.
-**Tier transition**: 11.A T2 PROVISIONAL → **T2 INTERIM NEGATIVE, exact-RG pending** (PROVISIONAL qualifier RETAINED, not formally lifted). Master 11 tier remains `T4|T2-split-PROVISIONAL`. The earlier-same-session wording "PROVISIONAL qualifier LIFTED → T4|T2-split" was reversed per operator audit — premature pending Math409-AddH-AddA-AddA-AddA exact-RG verdict.
-
-**Trigger**: Math409-AddH-AddA §6 identified Path B2 (TECT-Brazovskii asymptotic safety / running G) as principal viable rescue path requiring explicit calculation. Math409-AddH-AddA-AddA executes the 1-loop heuristic estimate.
-
-**Method**: TECT effective action constructed from Math110-AddI base ($G = c^4/(16\pi \rho_{\rm cond} a_{\rm cond}^2)$) + Math200-AddC 1-loop running framework + Math401 Reading H + Brazovskii Goldstone propagator $D(k) = [(k^2 - q_*^2)^2 + r_R/\gamma]^{-1}$. Compute matter-loop contribution to $\beta_{1/G}$ via Wetterich-style functional-RG flow at 1-loop with shell-mode enhancement.
-
-**Shell-mode loop integral** (explicit calculation in note §4):
-$$I^{\rm Brz}_{\rm shell-total} = \frac{C_{\rm shell}}{r_R^{3/2}} \cdot \frac{q_*}{M_{\rm Pl}^4}, \qquad C_{\rm shell} = \frac{\pi^3}{32} \approx 0.969.$$
-
-Brazovskii enhancement factor at canonical $r_R = 0.42$: $1/r_R_{\rm TECT}^{3/2} \approx 3.67$ over unenhanced matter-loop.
-
-**$\omega_{\rm TECT}$ estimate**:
-$$\omega_{\rm TECT}^{\rm 1-loop} = \frac{N_{\rm shell} C_{\rm shell}}{2\pi} \cdot \frac{q_*}{M_{\rm Pl}^2} \cdot \left(\frac{q_*^4}{r_R^{\rm dimful}}\right)^{3/2} = 4.42 \;\;[1.5, 13.3].$$
-
-At texture scale $k_* = 1/r_{\rm tex} = 0.412\,M_{\rm Pl}$:
-$$\frac{G_{\rm eff}^{\rm TECT}(k_*)}{G_{\rm obs}} = \frac{1}{1 + \omega_{\rm TECT}(k_*/M_{\rm Pl})^2} = \frac{1}{1.75} = \boxed{0.572}.$$
-
-**Required for compactness closure**: $G_{\rm ratio} < 1/26 = 0.0385$. **Got 0.572. Shortfall factor 15** (structural, not marginal).
-
-**Effective Schwarzschild check (mandatory POSTMORTEM §8.7)** with $G_{\rm eff}$:
-$$r_{\rm Sch}^{\rm eff}(M_{\rm tex}) = G_{\rm ratio} \cdot r_{\rm Sch}^{\rm standard} = 0.572 \times 63.2\,\ell_{\rm Pl} = 36.1\,\ell_{\rm Pl}.$$
-$$r_{\rm tex}/r_{\rm Sch}^{\rm eff} = 2.43/36.1 = 0.067 < 1 \quad\text{(texture STILL INSIDE Schwarzschild even with full B2 1-loop credit)}.$$
-
-**Required $\omega$ for closure**: $\omega_{\rm req} = (26 - 1)/(k_*/M_{\rm Pl})^2 = 25/0.170 = 148$. Gap factor: **33×** above 1-loop estimate. Higher-order corrections in standard QFT typically give $O(2-3)$ enhancement; factor 30+ would be non-generic.
-
-**Verdict**: Pillar 11.A **T2 PROVISIONAL retained, INTERIM NEGATIVE indicator** (PROVISIONAL qualifier NOT formally lifted — earlier "qualifier LIFTED" wording REVERSED per operator adversarial review 2026-05-26 UTC). The 1-loop heuristic is a STRONG NEGATIVE INDICATOR (factor 15 structural shortfall, NOT a marginal fail). T2 INTERIM NEGATIVE, exact-RG pending is the honest status until Math409-AddH-AddA-AddA-AddA Wetterich definitive verdict (target 2026-12-31). Master 11 tier remains `T4|T2-split-PROVISIONAL`. Most-likely outcome (70-80%): exact-RG confirms 1-loop → Pillar 11.A T1 OPEN terminal → TECT dominant DM defaults to **Pillar 11.B (now LIKELY PRIMARY DM PATH)**.
-
-**Self-test asserts** (per CLAUDE.md §6.3.8 + POSTMORTEM §8.7 binding): 8 assertions in `Codes/supplementary/Math409_AddH_AddA_AddA_running_G.py` covering shell-mode loop integral magnitude, $\omega_{\rm TECT}$ in expected 1-loop range, $G_{\rm ratio}$ in plausible range, mandatory POSTMORTEM §8.7 effective-Schwarzschild check with $G_{\rm eff}$, threshold-comparison FAIL confirmation, structural shortfall factor in [5, 30] range, required $\omega$ vs 1-loop gap factor, and composite verdict. All 8 PASS.
-
-**Probability assessment update (post-AddA-AddA)**:
-- Pillar 11.A T2 retention against future audit: 90% (was 95%).
-- B2 PASS via Math409-AddH-AddA-AddA-AddA exact-RG: **5-10%** (was 25-30% pre-AddA-AddA).
-- 11.A T2 → T3 within 6 months: 5-10% (downgraded from 20-25%).
-- 11.A T2 → T1 OPEN terminal (B2 FAIL definitive): **70-80%** (upgraded from ~50%).
-- Other (new sub-path discovery, axiomatic re-derivation): ~15-20%.
-
-**Most likely scenario** (70-80%): Math409-AddH-AddA-AddA-AddA exact-RG confirms 1-loop shortfall; Pillar 11.A goes T1 OPEN terminal. TECT dominant DM mechanism defaults to Pillar 11.B (subdominant relic + $\nu_R$ via Math408 LRSM cascade, T4 STRONG EVIDENCE).
-
-**Cascade artefacts**:
-- Math note: `Docs/math/TECT-Math409-AddH-AddA-AddA-1-loop-TECT-Brazovskii-Running-G.tex.txt` (510 lines, 24.5 KB).
-- Verification script: `Codes/supplementary/Math409_AddH_AddA_AddA_running_G.py` (276 lines, 11 KB, 8 self-test asserts).
-- JSON artefact: `Runs/math/Math409-AddH-AddA-AddA/cascade_verification.json`.
-- pillar_status.json: 11.A T2-PROVISIONAL RETAINED (label upgraded with "T2 INTERIM NEGATIVE, exact-RG pending" wording per operator audit 2026-05-26 UTC); master 11 tier remains `T4|T2-split-PROVISIONAL` (earlier brief "qualifier-lift → T4|T2-split" REVERSED); Math409-AddH-AddA-AddA appended to key_math_notes; conditional_on extended with INTERIM NEGATIVE paragraph; promotion_history extended (5th entry recorded as T2-PROVISIONAL → T2-PROVISIONAL-INTERIM-NEGATIVE); promotion_target downgraded to 5-10% PASS confidence.
-- STATUS-HISTORY.md: 2026-05-26 §1 entries (11.A T2-PROV → T2 qualifier-lift + 11 parent qualifier-lift).
-- OPEN-QUESTIONS.md: Q-Math409-AddH-AddA-AddA-TECT-RunningG-Calculation PARTIAL CLOSED; Q-Math409-AddH-AddA-AddA-AddA-Exact-RG-Definitive OPENED.
-
-**Honest assessment**: this is the third successive interim-negative move on Pillar 11.A within 24 hours (wall-DM REFUTED → texture-DM PROVISIONAL → texture-DM Hawking T3 ROLLED BACK → texture-DM AddA scoping → texture-DM AddA-AddA 1-loop INTERIM NEGATIVE). The pattern strongly suggests Pillar 11.A texture-DM is heading to T1 OPEN terminal, with TECT dominant DM defaulting to 11.B. This is honest negative progress.
-
-**Cross-references**: Math409-AddH-AddA (Path B2 identification parent), Math409-AddH (AUDIT-FLAGGED), Math409-AddD-AddD (AUDIT-FLAGGED), Math110-AddI (emergent G base), Math200-AddC (1-loop $\hbar_{\rm TECT}$ methodological precedent), Math404 (Planck-anchor units), Math401 (Reading H), Math400-AddE ($r_R = 0.42$), Math403 ($N_{\rm shell} = 6$), R-2026-05-26-Math409-AddH-CompactnessSignError (audit anchor), POSTMORTEM §8.7 (Schwarzschild mandatory), Wetterich 1993 (exact-RG framework), Reuter 1996 (functional RG for $G$), Bonanno-Reuter 2002 (running-$G$ phenomenology), Weinberg 1979 (asymptotic safety).
-
----
-
----
-
-## [Theory/Investigation] Math409-AddH-AddA — Compactness-corrected stability investigation: 5-sub-path analysis; B2 (TECT-Brazovskii running-G) IDENTIFIED as principal viable rescue route — 2026-05-26
-
-
-**Theory tag**: `Math409-AddH-AddA-compactness-corrected-stability-investigation-2026-05-26`
-**Classification**: SCOPING / INVESTIGATION note (no tier promotion; promotion-path identification).
-**Pillar**: 11.A.
-**Tier outcome**: T2 PROVISIONAL **RETAINED** (no promotion). Promotion path narrowed.
-
-**Trigger**: R-2026-05-26-Math409-AddH-CompactnessSignError (operator-audit-rollback) revised the Math409-AddH-AddA scope from "Wheeler-DeWitt QG stability theorem" to "compactness-corrected stability theorem". This note executes the scope-revised programme.
-
-**Method**: systematic enumeration of 5 candidate rescue sub-paths against the corrected compactness inequality $M_{\rm tex} < r_{\rm tex}/(2\,\ell_{\rm Pl})\,M_{\rm Pl}$ (currently violated by factor 26 at canonical TECT).
-
-| Sub-path | Mechanism | Verdict |
-|---|---|---|
-| **A1** | Spherical Belavin-Polyakov canonical TECT, charge-$N$ scaling | **FAIL**: no integer $N$ satisfies; max-N = 0.18; $M \propto N^2$ grows faster than $r \propto N^{1/3}$ |
-| **A2** | Non-canonical $\mu^2$ for smaller Brazovskii $r_R$ | **FAIL**: requires $r_R < 0.023$ vs canonical 0.42 (factor 18 reduction); TECT axioms A0+A1 fix $\mu^2 = +0.005$; Hartree floor $\sim 0.4$ above target |
-| **A3** | Cylindrical hoop-conjecture exploit | **FAIL**: longitudinal hoop escape requires $L_\parallel > 397\,\ell_{\rm Pl}$; resulting $L_\perp = 0.226\,\ell_{\rm Pl}$ is sub-Planck (classical-field description fails) |
-| **B1** | Topological obstruction / Wheeler geon | **NO THEOREM**: 70+ years of GR research has not produced concrete Hopf-class geon construction; speculative |
-| **B2** | Brazovskii running-G / asymptotic safety | **IDENTIFIED** as principal viable path |
-
-**B2 quantitative**: at $k_* = 1/r_{\rm tex} \approx 0.41\,M_{\rm Pl}$, standard Reuter ansatz $G_{\rm eff}(k)/G_{\rm obs} = 1/(1 + \omega(k/M_{\rm Pl})^2)$ with $\omega = 1$ gives $G_{\rm ratio} = 0.855$ — only 14.5% suppression. Required: $G_{\rm eff}/G_{\rm obs} < 1/26 = 0.0385$ to satisfy compactness. **Additional TECT-Brazovskii factor needed: 22.2$\times$ beyond standard Reuter**.
-
-The Brazovskii medium has a distinguished scale $q_* \sim 1$ TECT $\sim 1.3\,M_{\rm Pl}$ where Goldstone-mode dispersion $(k^2 - q_*^2)^2$ vanishes. The same loop-correction mechanism that renormalises the condensate elastic modulus (Math200-AddC 1-loop $\hbar_{\rm TECT}$) should renormalise $G$ analogously. Math409-AddH-AddA-AddA queued to compute $G_{\rm eff}^{\rm TECT}(k)$ from first principles using Math110-AddI base + Math200-AddC loop framework.
-
-**Self-test asserts** (per CLAUDE.md §6.3.8 + POSTMORTEM §8.7 binding): 8 assertions in `Codes/supplementary/Math409_AddH_AddA_path_analysis.py` covering mandatory Schwarzschild check at canonical TECT (anchored to R-2026-05-26), A1 charge-N max scan, A2 r_R reduction factor, A3 sub-Planck $L_\perp$, B1 absence of rigorous theorem, B2 Reuter standard insufficiency, B2 TECT-enhancement factor feasibility, and composite verdict. All 8 PASS.
-
-**Cascade artefacts**:
-- Math note: `Docs/math/TECT-Math409-AddH-AddA-Compactness-Corrected-Stability-Investigation.tex.txt` (524 lines, 28.8 KB).
-- Verification script: `Codes/supplementary/Math409_AddH_AddA_path_analysis.py` (398 lines, 16.2 KB, 8 self-test asserts).
-- JSON artefact: `Runs/math/Math409-AddH-AddA/cascade_verification.json`.
-- pillar_status.json: Math409-AddH-AddA appended to key_math_notes + conditional_on (5-sub-path verdict paragraph) + promotion_history (4th entry: same-tier scope refinement) + promotion_target revised (path narrowed to Math409-AddH-AddA-AddA).
-- OPEN-QUESTIONS.md: Q-Math409-AddH-AddA-Compactness PARTIAL CLOSE; Q-Math409-AddH-AddA-AddA-TECT-RunningG-Calculation + Q-Math409-AddH-AddA-AddB-Wheeler-Geon-Brazovskii OPENED.
-
-**Confidence assessment** (honest):
-- Pillar 11.A T2 PROVISIONAL retention against audit: 95%.
-- B2 PASS via Math409-AddH-AddA-AddA: 25-30%.
-- Composite T2 → T3 within 6 months: 20-25%.
-- T2 → T1 OPEN terminal (B2 FAIL): ~50%.
-- Other (axiom modification / new sub-path discovery): ~20-25%.
-
-**Cross-references**: R-2026-05-26-Math409-AddH-CompactnessSignError (audit trigger), Math409-AddH (AUDIT-FLAGGED parent), Math409-AddD-AddD (AUDIT-FLAGGED upstream), Math110-AddI (emergent G base for B2), Math200-AddC (1-loop $\hbar$ running, methodological precedent for B2), Math413-AddA ($\pi_3 = \mathbb{Z}$ topology), Math404 (Planck-anchor units), Math401 (Reading H), Thorne 1972 (hoop conjecture, A3), Penrose 1965 (singularity theorem, B1), Weinberg 1979 (asymptotic safety, B2), Reuter 1996 (functional RG flow, B2), Bonanno-Reuter 2002 (running-G phenomenology, B2), Wheeler 1955 (geon hypothesis, B1).
-
-**Honest scoping**: this is a SCOPING note, not a closure note. CLAUDE.md §7 T2 = "we conjecture, partial evidence, pre-registered falsification gate"; Math409-AddH-AddA serves the falsification-gate refinement role. The texture-DM hypothesis lives or dies by Math409-AddH-AddA-AddA. If B2 closes positively, Pillar 11.A advances to T3 with explicit dependency on TECT-internal asymptotic safety. If B2 fails, 11.A is permanently demoted and TECT's dominant DM mechanism defaults to 11.B (subdominant relic + $\nu_R$ via LRSM cascade).
 
 ---
 

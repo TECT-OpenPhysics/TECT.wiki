@@ -1,6 +1,6 @@
 # Open questions
 
-*Auto-synced 2026-06-04 UTC. 145 active, 4 archived. Newest first.*
+*Auto-synced 2026-06-05 UTC. 145 active, 3 archived. Newest first.*
 
 Source: `Docs/status/OPEN-QUESTIONS.md` ([raw](https://github.com/TECT-OpenPhysics/TECT/blob/main/status/OPEN-QUESTIONS.md)). Each active item also exists as an open GitHub Issue with prefix `[Q-...]`. Archived items have their issues closed.
 
@@ -163,4 +163,3 @@ Last 30 entries; full archive in source file. Each entry's issue is closed on Gi
 | **Q-2026-04-26-Math157-RHN-singlet-documentation** | RESOLVED 2026-04-27 | — | Document the right-handed neutrino N singlet in the Math157 SO(10) anomaly cancellation explicitly |
 | **Q-2026-04-21-IV-shell-adaptive** | RESOLVED 2026-04-21 late | P8 | Shell-adaptive interval-arithmetic certificate for $c_4(\epsilon)>0$ |
 | **Q-2026-04-20-PR1** | RESOLVED 2026-04-21 later | P6 | Replacement bundle for Pillar 6 after Math49d-R3-v2 physical retraction |
-| **Q-2026-04-15** | RESOLVED | P7 | 12/13 — Triangle anomaly cancellation across 3 generations   [REOPENED 2026-04-20 — closure claim DOWNGRADED to SCAFFOLD] |
